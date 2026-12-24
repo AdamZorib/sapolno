@@ -32,7 +32,7 @@ Na polach Sąpolna był też stary wał, zwany Sommetsch. Miał sto osiemdziesi�
 
 ### Wierny Mirosław
 
-Jesienią 1326 roku wielki mistrz Werner von Orseln wystawił w Malborku dokument dla „wiernego nam Mirosława” i jego braci. Nie zakładał nowej wsi. Nadał im Sąpolno i Konarzyny, które ich przodkowie mieli „od dawna”. Ojciec braci już nie żył. Zaopatrzenie sióstr załatwiono osobno. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Jesienią 1326 roku wielki mistrz Werner von Orseln wystawił w Malborku dokument dla „wiernego nam Mirosława” i jego braci. Nie zakładał nowej wsi. Nadał im Sąpolno i [Konarzyny](https://adamzorib.github.io/konarzyny/), które ich przodkowie mieli „od dawna”. Ojciec braci już nie żył. Zaopatrzenie sióstr załatwiono osobno. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Nie musieli pracować jak chłopi ani dawać świni i krowy. Mogli sądzić swoich ludzi i wskazywać księdza. W zamian stawali na wyprawy z jednym koniem bojowym. Co roku na świętego Marcina oddawali wosk ważący dwie grzywny. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -494,7 +494,7 @@ Dwór, od którego całe dobra nazywano giemelskimi. Tu w 1629 roku podpisano 
 
 W dokumencie z 1326 roku „Glynno”. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**Kroniki okolicy** [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od przystanku do mostu na Brdzie
 
