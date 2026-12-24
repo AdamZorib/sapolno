@@ -68,7 +68,7 @@ Konarski miał tu dziesięciu [gburów](https://adamzorib.github.io/czarne/slown
 
 Dwa fragmenty. Pierwszy opisuje pola księdza, drugi daniny dziesięciu gospodarzy. Druk z 1906 roku. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-Połowę boru sąpolskiego mieli wtedy młynarz Urban Graße z Koczały i Martin Kanthak z Łękini. Starosta dał im ją w 1620 roku. Las nie nadawał się już dla pszczół, więc mogli go wykarczować i orać. Trzy miesiące po spisie pól potwierdził to król. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Połowę boru sąpolskiego mieli wtedy młynarz Urban Graße z [Koczały](https://adamzorib.github.io/koczala/) i Martin Kanthak z [Łękini](https://adamzorib.github.io/lekinia/). Starosta dał im ją w 1620 roku. Las nie nadawał się już dla pszczół, więc mogli go wykarczować i orać. Trzy miesiące po spisie pól potwierdził to król. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Dzień patrona
 
@@ -478,7 +478,7 @@ Dwór, od którego całe dobra nazywano giemelskimi. Tu w 1629 roku podpisano 
 
 W dokumencie z 1326 roku „Glynno”. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**Kroniki okolicy** [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od przystanku do mostu na Brdzie
 
