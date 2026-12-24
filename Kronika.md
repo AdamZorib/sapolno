@@ -54,7 +54,7 @@ Dokument Mirosława znamy z odpisów. Jeden wydano w Warszawie w 1764 roku z
 
 ### Wieś z kościołem
 
-W 1570 roku Sąpolno miało kościół i własną parafię. Należało do niej też sąsiednie Neuguth, dziś Nowa Wieś. Ze spisanych 54 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) cztery miał proboszcz. Był młyn o jednym kole, karczma i rzemieślnik. Większość wsi należała do Michała Konarskiego, sędziego człuchowskiego. [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
+W 1570 roku Sąpolno miało kościół i własną parafię. Należało do niej też sąsiednie Neuguth, dziś [Nowa Wieś](https://adamzorib.github.io/nowa-wies/). Ze spisanych 54 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) cztery miał proboszcz. Był młyn o jednym kole, karczma i rzemieślnik. Większość wsi należała do Michała Konarskiego, sędziego człuchowskiego. [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
 
 Pod koniec XVI wieku kościół trzymali protestanci. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html) [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464) W 1617 roku arcybiskup przyłączył go do parafii w Konarzynach. [4](https://polona.pl/preview/4e93dac3-bdd9-4257-904d-fbe00ca51ec2)
 
@@ -494,7 +494,7 @@ Dwór, od którego całe dobra nazywano giemelskimi. Tu w 1629 roku podpisano 
 
 W dokumencie z 1326 roku „Glynno”. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od przystanku do mostu na Brdzie
 
