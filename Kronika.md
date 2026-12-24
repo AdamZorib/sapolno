@@ -80,7 +80,7 @@ W połowie XVII wieku kościoła już nie było. Spalił się „przed wielu la
 
 ### 123 tysiące złotych
 
-13 kwietnia 1764 roku jego wnuk, też Piotr Tuchołka, [21](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) sprzedał dobra giemelskie, w tym Sąpolno, Michałowi Skórzewskiemu. Cena: 123 tysiące złotych pruskich. W umowie byli też ludzie. Sprzedano „nietylko tych, którzy się na dobrach znajdowali, ale nawet tych jeszcze, którzy już pouciekali”, jak streścił ją po latach ksiądz Kościński. [22](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) Imion zbiegów nie podał.
+13 kwietnia 1764 roku Piotr Tuchołka, wnuk budowniczego kościoła o tym samym imieniu, [21](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) sprzedał dobra giemelskie, w tym Sąpolno, Michałowi Skórzewskiemu. Cena: 123 tysiące złotych pruskich. W umowie byli też ludzie. Sprzedano „nietylko tych, którzy się na dobrach znajdowali, ale nawet tych jeszcze, którzy już pouciekali”, jak streścił ją po latach ksiądz Kościński. [22](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) Imion zbiegów nie podał.
 
 ![Także ci, „którzy już pouciekali”](assets/sprzedaz1764.webp)
 
@@ -194,7 +194,7 @@ W marcu 1901 roku wiatr przyniósł do Europy pył z północnej Afryki. 11 m
 
 ### Teolog
 
-We wrześniu 1901 roku dom szukał przez gazetę teologa, który pomoże zimą uczyć. Zgłosił się Zuleck z Wernigerode i pokazał świadectwo z Berlina. „Uczył dobrze” i bardzo się starał. Kierownik miał czasem wątpliwości, ale je odsuwał. [50](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
+We wrześniu 1901 roku dom dla konfirmantów szukał przez gazetę teologa, który pomoże zimą uczyć. Zgłosił się Zuleck z Wernigerode i pokazał świadectwo z Berlina. „Uczył dobrze” i bardzo się starał. Kierownik miał czasem wątpliwości, ale je odsuwał. [50](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
 
 Po dwóch i pół tygodnia przyszedł papier z wojska. Wynikało z niego, że Zuleck nigdy nie był teologiem. Przyznał się od razu. Był krojczym, a świadectwa sfałszował. Zwolniono go. Przed wyjazdem próbował jeszcze wyciągnąć z miejscowej kasy pięćset marek na fałszywy weksel, czyli pisemne zobowiązanie do zapłaty. Pieniądze już wypłacono, ale oszustwo zauważono w porę i Zulecka zatrzymano. [50](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506) Gazeta z Torunia podała to inaczej. Pieniądze wypłacił młynarz Fischer, a za oszustem ruszyli wójt i pastor. Złapali go w Konarzynkach, gdy wynajął furmankę do Chojnic. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77521192)
 
@@ -204,7 +204,7 @@ O krawcu, który uczył w Sąpolnie, napisała aż gazeta z Bawarii. [50](htt
 
 ### Przystanek
 
-W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [52](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [54](https://de.wikipedia.org/wiki/Przechlewo)
+W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [52](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [54](https://de.wikipedia.org/wiki/Przechlewo)
 
 ![Kto zbuduje przystanek?](assets/przystanek1901.webp)
 
@@ -494,7 +494,7 @@ Dwór, od którego całe dobra nazywano giemelskimi. Tu w 1629 roku podpisano 
 
 W dokumencie z 1326 roku „Glynno”. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od przystanku do mostu na Brdzie
 
