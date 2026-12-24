@@ -216,6 +216,18 @@ W 1905 roku 106 katolików ze wsi podało, że mówi po polsku. Na dworze dwó
 
 W czasie pierwszej wojny kościół oddał trzy dzwony. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
+### Psy w starej wieży
+
+Friedrich Lorentz zapisywał mowę Kaszubów głoska po głosce. W Sąpolnie opowiadała mu kobieta, która miała około sześćdziesięciu lat. Jej nazwiska nie podał. Bajka wyszła drukiem w 1924 roku. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+
+![Bajka z Sąpolna](assets/bajka1924.webp)
+
+„Był jeden człowiek, ten rozumiał, co te zwierzęta gadały”. Znaki nad literami oddają wymowę. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+
+Pewien człowiek rozumiał mowę zwierząt. Przyszedł do zamku i chciał przenocować. Wszystkie izby były zajęte, bo w gości przyjechał król. Wolna była tylko stara wieża. Pan ostrzegał, że są tam dzikie psy i rozerwą każdego. „Dajcie mi chleba i mięsa”, poprosił człowiek. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+
+Psy najadły się i nic mu nie zrobiły. Potem zaczęły wyć, a on zrozumiał, że w wieży zakopano pieniądze. Muszą ich pilnować, dopóki ktoś ich nie wykopie. Pokazały mu miejsce. Wykopał nożem pełny worek i wtedy psy zginęły. Rano oddał wszystko panu, a pan podarował mu połowę. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+
 ## 1918–1945 · Wieś z traktatu
 
 ### „Sampohl” dla Niemiec
@@ -346,6 +358,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 VI 1919** — Traktat zostawia wieś w Niemczech. [57](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
+**1924** — Bajka z Sąpolna ukazuje się drukiem. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+
 **1928** — Podział dworu, przyjeżdżają osadnicy z Nadrenii. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
 **VI 1930** — Polski samolot trzy razy nad wsią. [60](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
@@ -422,6 +436,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Zuleck** — krojczy z Wernigerode, udawał teologa
 
+**Friedrich Lorentz** — językoznawca, zapisał bajkę z Sąpolna
+
 **Ludwika Tesmer** — założyła szkołę w maju 1945 roku
 
 **Andrzej Szwedowski** — uruchomił młyn w 1981 roku
@@ -436,7 +452,7 @@ Szukaj zestawu *Sampohl, Kreis Schlochau*. Uważaj na Sępólno Krajeńskie, po 
 
 Wieś miała własny urząd stanu cywilnego (*Standesamt Sampohl*) i własną parafię ewangelicką. Katolicy należeli do Konarzyn, a po 1920 roku do Przechlewa. [56](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -741,7 +757,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 73. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up) · DE  
    S. 119, nr 30: szkoła wspólna dla wyznań, 2 klasy, 161 uczniów; Emil Dobberstein i August Krüger; patron: właściciel dóbr Honig. — Odczyt ze skanu · XII 2026
 
-74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+74. [F. Lorentz, Teksty pomorskie (kaszubskie), z. 3, 1924](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94) · PL  
+   S. 735, nr 908: bajka opowiedziana w Sąpolnie przez kobietę w wieku około 60 lat. — Sprawdzono na skanie · XII 2026
+
+75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
