@@ -226,7 +226,7 @@ Friedrich Lorentz zapisywał mowę Kaszubów głoska po głosce. W Sąpolnie op
 
 Pewien człowiek rozumiał mowę zwierząt. Przyszedł do zamku i chciał przenocować. Wszystkie izby były zajęte, bo w gości przyjechał król. Wolna była tylko stara wieża. Pan ostrzegał, że są tam dzikie psy i rozerwą każdego. „Dajcie mi chleba i mięsa”, poprosił człowiek. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
-Psy najadły się i nic mu nie zrobiły. Potem zaczęły wyć, a on zrozumiał, że w wieży zakopano pieniądze. Muszą ich pilnować, dopóki ktoś ich nie wykopie. Pokazały mu miejsce. Wykopał nożem pełny worek i wtedy psy zginęły. Rano oddał wszystko panu, a pan podarował mu połowę. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Psy najadły się i nic mu nie zrobiły. Potem zaczęły wyć, a on zrozumiał, że w wieży zakopano pieniądze. Muszą ich pilnować, dopóki ktoś ich nie wykopie. Pokazały mu miejsce. Wykopał nożem pełny worek i wtedy psy przepadły. Rano oddał wszystko panu, a pan podarował mu połowę. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 ## 1918–1945 · Wieś z traktatu
 
