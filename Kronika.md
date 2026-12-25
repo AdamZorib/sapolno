@@ -180,6 +180,8 @@ W grudniu 1896 roku do domu chciał się dostać trzydziestopięcioletni męż
 
 Ogłoszenie pastora Endemanna w gazecie z Grudziądza. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up)
 
+Syn pastora, Ernst Endemann, urodził się w Sąpolnie 23 listopada 1868 roku. W 1889 roku zdał maturę w Chojnicach i też wybrał teologię. [82](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n69) Dwadzieścia cztery lata wcześniej z tej samej szkoły poszedł uczyć się na księdza Leo Masłowski z Sąpolna. [83](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24)
+
 ### Trzy tygodnie później
 
 W styczniu 1897 roku, około trzeciej w nocy, spłonęła plebania. Pastor obudził się, gdy palił się już dach. Uratował akta. Większość mebli, ubrań i naczyń przepadła. Zamieszkał w domu sierot. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up)
@@ -798,6 +800,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
    Volkssturm powiatu Schlochau: Bernhard Zoppa, ur. 23 V 1893, Sampohl, bez daty i miejsca. — Odczyt ze skanu · XII 2026
+
+82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1889](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n69) · DE  
+   S. 70: maturzyści, 19 września 1888 oraz 19 i 20 marca 1889. — Odczyt ze skanu · XII 2026
+
+83. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1865](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24) · DE  
+   S. 25: maturzyści, 1 sierpnia 1864, 21 marca i 31 lipca 1865. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
