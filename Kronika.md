@@ -80,11 +80,11 @@ W połowie XVII wieku kościoła już nie było. Spalił się „przed wielu la
 
 ### 123 tysiące złotych
 
-13 kwietnia 1764 roku Piotr Tuchołka, wnuk budowniczego kościoła o tym samym imieniu, [21](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) sprzedał dobra giemelskie, w tym Sąpolno, Michałowi Skórzewskiemu. Cena: 123 tysiące złotych pruskich. W umowie byli też ludzie. Sprzedano „nietylko tych, którzy się na dobrach znajdowali, ale nawet tych jeszcze, którzy już pouciekali”, jak streścił ją po latach ksiądz Kościński. [22](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) Imion zbiegów nie podał.
+13 kwietnia 1764 roku Piotr Tuchołka, wnuk budowniczego kościoła o tym samym imieniu, [21](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) sprzedał dobra giemelskie, w tym Sąpolno, Michałowi Skórzewskiemu. Cena: 123 tysiące złotych pruskich. W umowie byli też ludzie. Sprzedano „nietylko tych, którzy się na dobrach znajdowali, ale nawet tych jeszcze, którzy już pouciekali”, jak streścił ją po latach Konstanty Kościński. [22](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) Imion zbiegów nie podał.
 
 ![Także ci, „którzy już pouciekali”](assets/sprzedaz1764.webp)
 
-Ksiądz Kościński o sprzedaży dóbr giemelskich. Druk z 1906 roku. [22](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+Konstanty Kościński o sprzedaży dóbr giemelskich. Druk z 1906 roku. [22](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 ## 1772–1871 · Parafia z cennika
 
@@ -204,7 +204,7 @@ O krawcu, który uczył w Sąpolnie, napisała aż gazeta z Bawarii. [50](htt
 
 ### Przystanek
 
-W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [52](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [54](https://de.wikipedia.org/wiki/Przechlewo)
+W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [52](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z [Człuchowa](https://adamzorib.github.io/czluchow/) dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [54](https://de.wikipedia.org/wiki/Przechlewo)
 
 ![Kto zbuduje przystanek?](assets/przystanek1901.webp)
 
