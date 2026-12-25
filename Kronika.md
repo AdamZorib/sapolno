@@ -178,6 +178,8 @@ W sierpniu 1893 roku socjaldemokraci rozrzucali ulotki w Sąpolnie, Przechlew
 
 Niektóre dzieci miały do pastora wiele mil drogi. Dlatego 26 września 1894 roku otwarto w Sąpolnie dom. Konfirmanci mieszkali w nim przez kilka tygodni nauki, a na piętrze sieroty. [42](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=91) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html) W kwietniu 1896 roku przyjechał obejrzeć go sam nadprezydent prowincji. Dzieci śpiewały mu na dwa głosy. Sierot było dwanaście, pięcioro nie miało jeszcze sześciu lat. Miejsca było na dwadzieścia, pieniędzy na dwanaście. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_100_257651)
 
+Już wcześniej, od listopada 1895 do połowy stycznia 1896 roku, miano na niego zbierać pieniądze we wszystkich ewangelickich kościołach Prus Zachodnich. Dom miał jeszcze 2900 marek długu. Utrzymanie kosztowało 2850 marek rocznie, a pewnych było tylko 700. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4)
+
 ### „Kto podaruje nam wózek?”
 
 W grudniu 1896 roku do domu chciał się dostać trzydziestopięcioletni mężczyzna. Od urodzenia nie wstał z łóżka. Chciał uczyć się religii i pójść do konfirmacji. „Dom, tak jak chory, jest za biedny”, żeby kupić wózek, napisał pastor Endemann w gazecie. „Dlatego prosimy i pytamy: kto podaruje nam wózek?” [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up) Czy ktoś odpowiedział, nie wiemy.
@@ -397,6 +399,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 IX 1894** — Otwarcie domu dla konfirmantów i sierot. [42](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=91)
 
 **4 IV 1895** — Bójka w karczmie, ginie Franz Jazdzewski. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n4/mode/1up)
+
+**XI 1895** — Kościoły w całej prowincji mają zbierać na dom w Sąpolnie. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4)
 
 **30 XII 1896** — Pastor prosi o wózek. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up)
 
@@ -878,6 +882,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [Thorner Zeitung, 12 VII 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549603/page/n1) · DE  
    Wiadomość z Chojnic z 10 lipca: wyrok na Konstantina Zarembę. — Odczyt ze skanu · XII 2026
+
+94. [„Der Gesellige”, Grudziądz, nr 260, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4) · DE  
+   Zbiórka w kościołach na dom w Sąpolnie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
