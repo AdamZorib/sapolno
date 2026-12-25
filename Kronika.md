@@ -494,7 +494,7 @@ Dwór, od którego całe dobra nazywano giemelskimi. Tu w 1629 roku podpisano 
 
 W dokumencie z 1326 roku „Glynno”. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Żychce](https://adamzorib.github.io/zychce/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od przystanku do mostu na Brdzie
 
