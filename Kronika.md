@@ -186,9 +186,11 @@ W grudniu 1896 roku do domu chciał się dostać trzydziestopięcioletni męż
 
 Ogłoszenie pastora Endemanna w gazecie z Grudziądza. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up)
 
-Syn pastora, Ernst Endemann, urodził się w Sąpolnie 23 listopada 1868 roku. W 1889 roku zdał maturę w Chojnicach i też wybrał teologię. [82](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n69) Dwadzieścia cztery lata wcześniej z tej samej szkoły poszedł uczyć się na księdza Leo Masłowski z Sąpolna. [83](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24)
+Pastor od wózka miał najpewniej na imię Georg. Urodził się w Sąpolnie 8 kwietnia 1865 roku jako syn poprzedniego pastora. W lutym 1885 roku zdał maturę w Chojnicach. Zapisano przy nim, że wybiera medycynę. [89](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) Już zimą studiował jednak w Greifswaldzie teologię. [90](https://www.digitale-sammlungen.de/de/view/bsb11617775?page=21) W 1899 roku szukał przez gazetę wychowawczyni do trojga dzieci. Miały siedem, pięć i cztery lata. [91](https://www.digitale-sammlungen.de/de/view/bsb12020088?page=1260)
 
-### Trzy tygodnie później
+Ernst Endemann, też syn pastora, urodził się w Sąpolnie 23 listopada 1868 roku. W 1889 roku zdał maturę w Chojnicach i też wybrał teologię. [82](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n69) Dwadzieścia cztery lata wcześniej z tej samej szkoły poszedł uczyć się na księdza Leo Masłowski z Sąpolna. [83](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24)
+
+### Ogień na plebanii
 
 W styczniu 1897 roku, około trzeciej w nocy, spłonęła plebania. Pastor obudził się, gdy palił się już dach. Uratował akta. Większość mebli, ubrań i naczyń przepadła. Zamieszkał w domu sierot. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up)
 
@@ -213,6 +215,18 @@ Po dwóch i pół tygodnia przyszedł papier z wojska. Wynikało z niego, że
 ![Teolog na dwa i pół tygodnia](assets/teolog1901.webp)
 
 O krawcu, który uczył w Sąpolnie, napisała aż gazeta z Bawarii. [51](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
+
+### Ogrodnik i wychowawca
+
+W 1901 roku w domu pastora Endemanna było czternaście miejsc dla sierot i osiemnaście dla dzieci, które uczyły się do konfirmacji. Pracowali w nim pastor, kandydat na pastora, diakonisa, nauczycielka i majster. Do domu należał mały ogród warzywny. [86](https://www.digitale-sammlungen.de/de/view/bsb12089461?page=74)
+
+Okolica była biedna, a niektóre dzieci już zarabiały. Z początku trudno było zatrzymać je na nauce dłużej niż pięć, najwyżej sześć tygodni. W 1903 roku uznano, że to za mało, i postanowiono dom powiększyć. [87](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
+
+![Dom ma być większy](assets/dom1903.webp)
+
+Początek akapitu o domu dla konfirmantów w Sąpolnie. [87](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
+
+W 1911 roku pastor Endemann szukał ogrodnika. Miał uprawiać owoce i warzywa dla domu, ale także wychowywać dzieci. Dawano mieszkanie, jedzenie i 720 marek rocznie. [88](https://archive.org/details/DOZ1911Anzeigen)
 
 ### Przystanek
 
@@ -277,6 +291,12 @@ W czerwcu 1930 roku niemiecka gazeta doniosła o polskim samolocie. W środ�
 ### Kto miał telefon
 
 W 1942 roku telefon był między innymi w młynie Fischera, w karczmie Radela, na plebanii, w gorzelni, u burmistrza Kottwitza i w obozie, w którym młodzież pracowała na roli. [62](https://archive.org/details/rtb-1-aach-berlichingen)
+
+### Ksiądz na dwie strony granicy
+
+Po napaści na Polskę Hitler postanowił zniszczyć polskie duchowieństwo. Na miejsce polskich księży mieli przychodzić niemieccy. W wielu parafiach za dawną granicą brakowało księży. [85](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49) 24 stycznia 1940 roku ksiądz Aloys Skierka z Sąpolna sam zgłosił się do biskupa w Gdańsku, że może pomóc w sąsiedniej parafii. Trzy dni później biskup powierzył mu Swornegacie i jeszcze jedną parafię. Swornegaciami zajmował się z Sąpolna przez całą wojnę, z jedną przerwą. [85](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49)
+
+W czerwcu 1944 roku zabroniono mu tej pracy, bo nie miał zgody namiestnika Rzeszy. Zakaz trwał do stycznia 1945 roku. [85](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49)
 
 ### Rok 1945
 
@@ -382,6 +402,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1902** — Rusza kolej. [55](https://de.wikipedia.org/wiki/Przechlewo)
 
+**1903** — Dom dla konfirmantów ma być większy. [87](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
+
 **28 VI 1919** — Traktat zostawia wieś w Niemczech. [58](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
 **1924** — Bajka z Sąpolna ukazuje się drukiem. [79](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
@@ -391,6 +413,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1930** — Polski samolot trzy razy nad wsią. [61](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
 
 **6 V 1934** — Poświęcenie nowego kościoła katolickiego. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
+
+**27 I 1940** — Ksiądz Skierka dostaje Swornegacie. [85](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49)
 
 **25 V 1945** — Pierwsza szkoła w powiecie po wojnie. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
@@ -463,6 +487,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **G. Endemann** — pastor, prowadził dom sierot
 
 **Zuleck** — krojczy z Wernigerode, udawał teologa
+
+**Aloys Skierka** — ksiądz w czasie wojny
 
 **Friedrich Lorentz** — językoznawca, zapisał bajkę z Sąpolna
 
@@ -817,6 +843,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
    S. XXXI: „Die Dorfschule zu Zampohl”. — Odczyt ze skanu · XII 2026
+
+85. [H.-J. Karp, artykuł w „Zeitschrift für Ostforschung”, 1981, s. 42, 45 i 46](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49) · DE  
+   Kuratus Aloys Skierka z Sąpolna przez całą wojnę obsługiwał parafię w Swornegaciach. — Odczyt ze skanu · XII 2026
+
+86. [Wykaz zakładów wychowawczych w Prusach, 1901, s. 20, nr 60](https://www.digitale-sammlungen.de/de/view/bsb12089461?page=74) · DE  
+   Dom dla konfirmantów i sierot w Sąpolnie: miejsca, opiekunowie, zasady. — Odczyt ze skanu · XII 2026
+
+87. [Die Christliche Welt nr 45, 5 XI 1903, szp. 1069–1070](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6) · DE  
+   Dlaczego dom w Sąpolnie ma być większy. — Odczyt ze skanu · XII 2026
+
+88. [Deutsche Obstbauzeitung, 1911, dział ogłoszeń](https://archive.org/details/DOZ1911Anzeigen) · DE  
+   Pastor G. Endemann szuka ogrodnika, który będzie też wychowawcą. — Tekst rozpoznany maszynowo · XII 2026
+
+89. [Program gimnazjum w Chojnicach, 1885, s. 39](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) · DE  
+   Maturzyści z lutego 1885 roku, wśród nich Georg Endemann z Sąpolna. — Odczyt ze skanu · XII 2026
+
+90. [Spis studentów uniwersytetu w Greifswaldzie, zima 1885/1886](https://www.digitale-sammlungen.de/de/view/bsb11617775?page=21) · DE  
+   Georg Endemann z Sąpolna studiuje teologię. — Odczyt ze skanu · XII 2026
+
+91. [Tygodnik „Daheim”, 1899, dział ogłoszeń](https://www.digitale-sammlungen.de/de/view/bsb12020088?page=1260) · DE  
+   Pastor G. Endemann szuka wychowawczyni do trojga dzieci. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
