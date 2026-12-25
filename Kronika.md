@@ -98,6 +98,12 @@ Mapa Schroettera. Na południe od wsi, za rzeką, stoi „Kalk Bude”. [6](http
 
 Józef Skórzewski zostawił pięciu synów. W 1818 roku podzielili majątek na pięć części i ciągnęli losy. Józef Rajmund wolał pieniądze. Dostał 26 851 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), a swój los oddał Ignacemu. Ignacy ciągnął więc dwa razy i wyciągnął Sąpolno z całym kluczem giemelskim. Około 1830 roku dobra i tak poszły na licytację. Kupił je Jan Leberecht von Joeden. [24](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [25](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=257)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Zampohl”, czyli szkoła wiejska w Sąpolnie. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Według gazety z 2010 roku szkoła powstała tu w 1819 roku. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644)
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Młynarz Fischer
 
 W 1831 roku młyn wodny spalił się razem ze wszystkimi budynkami. [27](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=102) Dwa lata później młynarz Carl Fischer chciał już postawić obok niego tartak o jednej pile. [28](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=638) W styczniu 1839 roku landrat ogłosił następny plan Fischera. Młynarz chciał osobnego koła do mąki i osobnego do kaszy perłowej, a obok tłoczni oleju. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=93) Fischerowie mieli tutejszy młyn jeszcze w 1942 roku. [62](https://archive.org/details/rtb-1-aach-berlichingen)
@@ -341,6 +347,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 IV 1764** — Sprzedaż dóbr razem z poddanymi. [22](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 **1818** — Bracia Skórzewscy dzielą majątek i ciągną losy. [24](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+
+**1823** — Szkoła w Sąpolnie zamawia kronikę wydaną w Królewcu. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
 **1831** — Pali się młyn wodny. [27](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=102)
 
@@ -806,6 +814,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1865](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24) · DE  
    S. 25: maturzyści, 1 sierpnia 1864, 21 marca i 31 lipca 1865. — Odczyt ze skanu · XII 2026
+
+84. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
+   S. XXXI: „Die Dorfschule zu Zampohl”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
