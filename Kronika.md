@@ -114,7 +114,7 @@ Ewangelicy dostali własną parafię. 2 października 1846 roku urząd ogłosi�
 
 Ogłoszenie urzędu z cenami. Trzecia pozycja to stajnia, czwarta wygódka. [30](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=700)
 
-Kościoła nie zbudowano od razu. Pastor Sperling uczył i modlił się z ludźmi w zastępczej izbie. Prosił też parlament o szkołę w osadzie Heidemühl, dla niemieckich dzieci z całej okolicy. Pisał, że „ledwo umieją składać litery”. W styczniu 1850 roku komisja radziła prośbę odrzucić. [31](https://www.digitale-sammlungen.de/de/view/bsb10517736?page=29)
+Kościoła nie zbudowano od razu. Pastor Sperling uczył i modlił się z ludźmi w zastępczej izbie. Prosił też parlament o szkołę w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/), dla niemieckich dzieci z całej okolicy. Pisał, że „ledwo umieją składać litery”. W styczniu 1850 roku komisja radziła prośbę odrzucić. [31](https://www.digitale-sammlungen.de/de/view/bsb10517736?page=29)
 
 ### „Podajcie braterską dłoń”
 
