@@ -160,7 +160,7 @@ Kto miał za to zapłacić? Wieś odpowiadała za swoich ubogich jeszcze dwa lat
 
 ### Szkoła i telegraf
 
-Od 10 sierpnia 1886 roku można było stąd wysłać telegram. [39](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) W 1887 roku do szkoły chodziło 161 dzieci. Uczyli je ewangelik Emil Dobberstein i katolik August Krüger. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+Od 10 sierpnia 1886 roku można było stąd wysłać telegram. [39](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) W 1898 roku można też było zadzwonić, na przykład do [Człuchowa](https://adamzorib.github.io/czluchow/). Trzy minuty kosztowały 25 fenigów. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) W 1887 roku do szkoły chodziło 161 dzieci. Uczyli je ewangelik Emil Dobberstein i katolik August Krüger. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
 ### Pasterz
 
@@ -232,7 +232,7 @@ W 1911 roku pastor Endemann szukał ogrodnika. Miał uprawiać owoce i warzyw
 
 ### Przystanek
 
-W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [53](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z [Człuchowa](https://adamzorib.github.io/czluchow/) dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [55](https://de.wikipedia.org/wiki/Przechlewo)
+W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [53](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [55](https://de.wikipedia.org/wiki/Przechlewo)
 
 ![Kto zbuduje przystanek?](assets/przystanek1901.webp)
 
@@ -885,6 +885,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [„Der Gesellige”, Grudziądz, nr 260, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4) · DE  
    Zbiórka w kościołach na dom w Sąpolnie — Odczyt ze skanu · XII 2026
+
+95. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
