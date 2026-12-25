@@ -154,7 +154,7 @@ Kto miał za to zapłacić? Wieś odpowiadała za swoich ubogich jeszcze dwa lat
 
 ### Szkoła i telegraf
 
-Od 10 sierpnia 1886 roku można było stąd wysłać telegram. [39](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) W 1887 roku do szkoły chodziło 161 dzieci. Uczyli je ewangelik Emil Dobberstein i katolik August Krüger. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+Od 10 sierpnia 1886 roku można było stąd wysłać telegram. [39](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) W 1887 roku do szkoły chodziło 161 dzieci. Uczyli je ewangelik Emil Dobberstein i katolik August Krüger. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
 ### Pasterz
 
@@ -218,15 +218,15 @@ W czasie pierwszej wojny kościół oddał trzy dzwony. [2](https://poewangelic
 
 ### Psy w starej wieży
 
-Friedrich Lorentz zapisywał mowę Kaszubów głoska po głosce. W Sąpolnie opowiadała mu kobieta, która miała około sześćdziesięciu lat. Jej nazwiska nie podał. Bajka wyszła drukiem w 1924 roku. [77](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Friedrich Lorentz zapisywał mowę Kaszubów głoska po głosce. W Sąpolnie opowiadała mu kobieta, która miała około sześćdziesięciu lat. Jej nazwiska nie podał. Bajka wyszła drukiem w 1924 roku. [78](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 ![Bajka z Sąpolna](assets/bajka1924.webp)
 
-„Był jeden człowiek, ten rozumiał, co te zwierzęta gadały”. Znaki nad literami oddają wymowę. [77](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+„Był jeden człowiek, ten rozumiał, co te zwierzęta gadały”. Znaki nad literami oddają wymowę. [78](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
-Pewien człowiek rozumiał mowę zwierząt. Przyszedł do zamku i chciał przenocować. Wszystkie izby były zajęte, bo w gości przyjechał król. Wolna była tylko stara wieża. Pan ostrzegał, że są tam dzikie psy i rozerwą każdego. „Dajcie mi chleba i mięsa”, poprosił człowiek. [77](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Pewien człowiek rozumiał mowę zwierząt. Przyszedł do zamku i chciał przenocować. Wszystkie izby były zajęte, bo w gości przyjechał król. Wolna była tylko stara wieża. Pan ostrzegał, że są tam dzikie psy i rozerwą każdego. „Dajcie mi chleba i mięsa”, poprosił człowiek. [78](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
-Psy najadły się i nic mu nie zrobiły. Potem zaczęły wyć, a on zrozumiał, że w wieży zakopano pieniądze. Muszą ich pilnować, dopóki ktoś ich nie wykopie. Pokazały mu miejsce. Wykopał nożem pełny worek i wtedy psy przepadły. Rano oddał wszystko panu, a pan podarował mu połowę. [77](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Psy najadły się i nic mu nie zrobiły. Potem zaczęły wyć, a on zrozumiał, że w wieży zakopano pieniądze. Muszą ich pilnować, dopóki ktoś ich nie wykopie. Pokazały mu miejsce. Wykopał nożem pełny worek i wtedy psy przepadły. Rano oddał wszystko panu, a pan podarował mu połowę. [78](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 ## 1918–1945 · Wieś z traktatu
 
@@ -241,6 +241,10 @@ Tekst traktatu pokojowego w gazecie wydawanej w Paryżu. [57](https://polona.p
 ### Razem
 
 W 1927 roku do szkoły chodziło 112 dzieci: 78 katolickich i 34 ewangelickie. Miały trzy klasy i dwóch nauczycieli, każdy innego wyznania. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up) W Przechlewie szkoły były osobne. W 1932 roku Sąpolno dostało nową szkołę z salą gimnastyczną. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644)
+
+### Długi we dworze
+
+Najpewniej w 1871 roku majątek kupił Konrad Hönig z Gralewa, z rodziny właścicieli ziemskich. Zapłacił 131 tysięcy talarów. Heros von Borcke z [Żychc](https://adamzorib.github.io/zychce/) żenił się po kolei z dwiema jego siostrami, najpierw z Magdaleną, potem z Tony. Ostatnim właścicielem był Arnold, syn Konrada. Miał wielkie długi i w 1928 roku sprzedał majątek za 600 tysięcy marek. Oddał go w maju 1929 roku. We wsi mówiono półgłosem, że przyczyniły się do tego długi z hazardu. To tylko pogłoska. [73](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-12-2024.pdf)
 
 ### Karnawał z Nadrenii
 
@@ -284,7 +288,7 @@ W lutym 1966 roku młodzież z Sąpolna wygrała konkurs wojewódzki na zawod
 
 ### Ksiądz w kajaku
 
-Latem 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ ruszył 23 sierpnia z Nowej Brdy. Drugi etap prowadził z jeziora Szczytno Wielkie do Sąpolna, a trzeci stąd na Jezioro Charzykowskie. 1 września skończył się w Bydgoszczy. [74](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Ksiądz, który spisał dzieje parafii w Borowym Młynie, pisze o Nowej Brdzie: „to tu zaraził się pasją kajakarstwa”. [73](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) Czy kajakarze nocowali w Sąpolnie i gdzie, źródła nie mówią.
+Latem 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ ruszył 23 sierpnia z Nowej Brdy. Drugi etap prowadził z jeziora Szczytno Wielkie do Sąpolna, a trzeci stąd na Jezioro Charzykowskie. 1 września skończył się w Bydgoszczy. [75](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Ksiądz, który spisał dzieje parafii w Borowym Młynie, pisze o Nowej Brdzie: „to tu zaraził się pasją kajakarstwa”. [74](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) Czy kajakarze nocowali w Sąpolnie i gdzie, źródła nie mówią.
 
 ### Lotnisko
 
@@ -298,9 +302,9 @@ Kościół ewangelicki, na który proszono o datki w gazecie, rozebrano w 198
 
 ### Ślimaki
 
-Stanisław Myzyk był księgowym w urzędzie. W 1982 roku kupił w Słupsku używany radziecki mikroskop, „akurat na moją urzędniczą kieszeń”. Na rentę przeszedł siedem lat później. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) [75](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) Trzema gatunkami małych wodnych ślimaków zajmował się piętnaście lat i zapisał tysiąc stron. Na konferencjach przy innych nazwiskach stały nazwy uniwersytetów. Przy nim: „Sąpolno Człuchowskie”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
+Stanisław Myzyk był księgowym w urzędzie. W 1982 roku kupił w Słupsku używany radziecki mikroskop, „akurat na moją urzędniczą kieszeń”. Na rentę przeszedł siedem lat później. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) [76](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) Trzema gatunkami małych wodnych ślimaków zajmował się piętnaście lat i zapisał tysiąc stron. Na konferencjach przy innych nazwiskach stały nazwy uniwersytetów. Przy nim: „Sąpolno Człuchowskie”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
 
-Na pierwszy zjazd badaczy pojechał w 1988 roku pociągiem, do Krościenka nad Dunajcem. Niewiele zrozumiał. „Niech się Pan nie przejmuje. My na początku też niewiele rozumieliśmy”, usłyszał na koniec. Jeździł na te zjazdy jeszcze 24 lata. W 2015 roku uczeni zrobili go honorowym członkiem swojego stowarzyszenia. Zmarł w Sąpolnie w maju 2026 roku. [75](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+Na pierwszy zjazd badaczy pojechał w 1988 roku pociągiem, do Krościenka nad Dunajcem. Niewiele zrozumiał. „Niech się Pan nie przejmuje. My na początku też niewiele rozumieliśmy”, usłyszał na koniec. Jeździł na te zjazdy jeszcze 24 lata. W 2015 roku uczeni zrobili go honorowym członkiem swojego stowarzyszenia. Zmarł w Sąpolnie w maju 2026 roku. [76](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
 ### „Zostań, Józek”
 
@@ -346,7 +350,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 IX 1886** — Wyrok w sprawie dwojga staruszków. [40](https://www.digitale-sammlungen.de/de/view/bsb11585163?page=49)
 
-**1887** — 161 uczniów i dwóch nauczycieli. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+**1887** — 161 uczniów i dwóch nauczycieli. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
 **26 IX 1894** — Otwarcie domu dla konfirmantów i sierot. [42](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=91)
 
@@ -364,7 +368,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 VI 1919** — Traktat zostawia wieś w Niemczech. [57](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
-**1924** — Bajka z Sąpolna ukazuje się drukiem. [77](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+**1924** — Bajka z Sąpolna ukazuje się drukiem. [78](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 **1928** — Podział dworu, przyjeżdżają osadnicy z Nadrenii. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
@@ -376,7 +380,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1947** — 134 rodziny polskie i pięć ukraińskich. [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**VIII 1953** — Kajakiem przepływa tędy ksiądz Karol Wojtyła. [74](https://biogram.jp2online.pl/en/life-of-john-paul-ii/)
+**VIII 1953** — Kajakiem przepływa tędy ksiądz Karol Wojtyła. [75](https://biogram.jp2online.pl/en/life-of-john-paul-ii/)
 
 **1953** — Wojsko zabiera ziemię pod lotnisko. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551)
 
@@ -460,7 +464,7 @@ Szukaj zestawu *Sampohl, Kreis Schlochau*. Uważaj na Sępólno Krajeńskie, po 
 
 Wieś miała własny urząd stanu cywilnego (*Standesamt Sampohl*) i własną parafię ewangelicką. Katolicy należeli do Konarzyn, a po 1920 roku do Przechlewa. [56](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -492,7 +496,7 @@ W 1570 roku należała do parafii w Sąpolnie. [17](https://archive.org/detai
 
 ### Zychce (Sichts)
 
-W 1887 roku miała własną szkołę. Jej patronem był właściciel Sąpolna. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+W 1887 roku miała własną szkołę. Jej patronem był właściciel Sąpolna. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
 ### Giemły (Gemel)
 
@@ -762,22 +766,25 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 72. [Dziennik Człuchowski, 10 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) · PL  
    Portret wsi: 717 mieszkańców, konie zimnokrwiste, szkoła z salą z 1932 r. — Tekst rozpoznany maszynowo · XII 2026
 
-73. [ks. Jacek Halman, „Historia i kalendarium parafii pw. Ducha Świętego w Borowym Młynie”, cz. III, „Osorya” nr 4 (23) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) · PL  
+73. [Daniel Adamczyk, „Rodzina Hönig z Sampohl”, „Osorya” nr 1 (12) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-12-2024.pdf) · PL  
+   S. 8–10: ostatni właściciele dworu. — Opracowanie wtórne · odczyt XII 2026
+
+74. [ks. Jacek Halman, „Historia i kalendarium parafii pw. Ducha Świętego w Borowym Młynie”, cz. III, „Osorya” nr 4 (23) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) · PL  
    S. 6: spływ Karola Wojtyły z Nowej Brdy do Bydgoszczy we wrześniu 1953 roku. Biografia papieża podaje dokładniej: od 23 sierpnia do 1 września. — Opracowanie wtórne · odczyt XII 2026
 
-74. [The Life of John Paul II. A multimedia biography, rozdział „Friendships”](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) · ANG  
+75. [The Life of John Paul II. A multimedia biography, rozdział „Friendships”](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) · ANG  
    Etapy spływu Brdą od 23 sierpnia do 1 września 1953 roku. Drugi etap: jezioro Szczytno Wielkie – Sąpolno. — Opracowanie wtórne · odczyt XII 2026
 
-75. [Daniel Adamczyk, „Stanisław Myzyk”, „Osorya” nr 3 (22) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) · PL  
+76. [Daniel Adamczyk, „Stanisław Myzyk”, „Osorya” nr 3 (22) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) · PL  
    S. 1–3: sylwetka badacza ślimaków z Sąpolna. — Opracowanie wtórne · odczyt XII 2026
 
-76. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up) · DE  
+77. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up) · DE  
    S. 119, nr 30: szkoła wspólna dla wyznań, 2 klasy, 161 uczniów; Emil Dobberstein i August Krüger; patron: właściciel dóbr Honig. — Odczyt ze skanu · XII 2026
 
-77. [F. Lorentz, Teksty pomorskie (kaszubskie), z. 3, 1924](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94) · PL  
+78. [F. Lorentz, Teksty pomorskie (kaszubskie), z. 3, 1924](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94) · PL  
    S. 735, nr 908: bajka opowiedziana w Sąpolnie przez kobietę w wieku około 60 lat. — Sprawdzono na skanie · XII 2026
 
-78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
