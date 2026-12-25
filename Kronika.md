@@ -274,6 +274,8 @@ W 1942 roku telefon był między innymi w młynie Fischera, w karczmie Radel
 
 Nie znaleźliśmy relacji o tym, jak front przeszedł przez Sąpolno i co stało się z jego mieszkańcami. Jeśli ktoś ją ma, prosimy o wiadomość.
 
+Znamy jedno nazwisko z listy zaginionych, którą po wojnie wydał Niemiecki Czerwony Krzyż. Drogowiec Bernhard Zoppa z Sąpolna na początku 1945 roku miał 51 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Gdzie i kiedy zaginął, lista nie podaje. [81](https://archive.org/details/vc-vermiss/page/n5)
+
 ## Od 1945 · Trzy odrzutowce i jeden mikroskop
 
 ### Pierwsza szkoła w powiecie
@@ -793,6 +795,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+81. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
+   Volkssturm powiatu Schlochau: Bernhard Zoppa, ur. 23 V 1893, Sampohl, bez daty i miejsca. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
