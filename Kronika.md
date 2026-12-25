@@ -236,6 +236,12 @@ W październiku 1901 roku kolej szukała firm, które postawią budynki na prz
 
 Ogłoszenie budowlane kolei. [53](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
 
+### Pociąg o wpół do siódmej
+
+21 maja 1905 roku do Sąpolna przyszedł pieszo młody człowiek i czekał na pociąg do Człuchowa. Rano był w [Przechlewie](https://adamzorib.github.io/przechlewo/#detektyw1905). Podawał się tam za detektywa Flocka z Berlina. Od ojca zamordowanego gimnazjalisty Ernsta Wintera chciał 5600 marek za wyjaśnienie zbrodni. Ojciec zagroził mu aresztem. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
+
+W Przechlewie detektyw kupił bilet do Chojnic, ale nie wsiadł. Wolał przejść około pięciu kilometrów i wsiąść w Sąpolnie, o wpół do siódmej. Tym samym pociągiem jechali jednak Winter i żandarm, żeby go złapać. Znaleźli go w czwartej klasie i zatrzymali. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1) Był to robotnik Konstantin Zaremba. W lipcu dostał trzy lata ciężkiego więzienia. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549603/page/n1)
+
 ### Jaki język?
 
 W 1905 roku 106 katolików ze wsi podało, że mówi po polsku. Na dworze dwóch. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) Pięć lat później we wsi było ich 66. [57](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
@@ -403,6 +409,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1902** — Rusza kolej. [55](https://de.wikipedia.org/wiki/Przechlewo)
 
 **1903** — Dom dla konfirmantów ma być większy. [87](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
+
+**21 V 1905** — W pociągu do Człuchowa łapią fałszywego detektywa. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
 
 **28 VI 1919** — Traktat zostawia wieś w Niemczech. [58](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
@@ -864,6 +872,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Tygodnik „Daheim”, 1899, dział ogłoszeń](https://www.digitale-sammlungen.de/de/view/bsb12020088?page=1260) · DE  
    Pastor G. Endemann szuka wychowawczyni do trojga dzieci. — Odczyt ze skanu · XII 2026
+
+92. [Thorner Zeitung, 25 V 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1) · DE  
+   Wiadomość z Człuchowa z 23 maja: telegram z Berlina, fałszywy detektyw w Przechlewie, zatrzymanie w pociągu. — Odczyt ze skanu · XII 2026
+
+93. [Thorner Zeitung, 12 VII 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549603/page/n1) · DE  
+   Wiadomość z Chojnic z 10 lipca: wyrok na Konstantina Zarembę. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
