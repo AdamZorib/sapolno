@@ -256,7 +256,7 @@ Początek akapitu o domu dla konfirmantów w Sąpolnie. [88](https://archive.o
 
 W 1911 roku pastor Endemann szukał ogrodnika. Miał uprawiać owoce i warzywa dla domu, ale także wychowywać dzieci. Dawano mieszkanie, jedzenie i 720 marek rocznie. [89](https://archive.org/details/DOZ1911Anzeigen)
 
-Na początku 1912 roku w domu mieszkało już 56 dzieci. Byli to konfirmanci z daleka, sieroty i dzieci z niepełnosprawnością. Potrzebna była jadalnia, a pieniędzy brakowało nawet na zwykłe wydatki. Ewangelickie dzieci w całych Niemczech co roku zbierały pieniądze na jeden wybrany cel. Na 1912 rok miał nim być dom w Sąpolnie. Rok wcześniej zebrały dla innego miasta ponad 24 000 marek. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) Dla Sąpolna zebrały 26 000 marek. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) Dar wręczono w 1912 roku na zjeździe Towarzystwa Gustawa Adolfa w Poznaniu. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_088_168334/page/n5) W kwietniu 1913 roku na dom miano jeszcze zbierać we wszystkich ewangelickich kościołach Prus Zachodnich. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_090_168336) Podobną zbiórkę zapowiadano w czasie wojny. Na niedzielę 21 maja 1916 roku miały ją dwa kościoły w Toruniu. [160](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_118_169753/page/n6/mode/1up)
+Na początku 1912 roku w domu mieszkało już 56 dzieci. Byli to konfirmanci z daleka, sieroty i dzieci z niepełnosprawnością. Potrzebna była jadalnia, a pieniędzy brakowało nawet na zwykłe wydatki. Ewangelickie dzieci w całych Niemczech co roku zbierały pieniądze na jeden wybrany cel. Na 1912 rok miał nim być dom w Sąpolnie. Rok wcześniej zebrały dla innego miasta ponad 24 000 marek. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) Dla Sąpolna zebrały 26 000 marek. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) Dar wręczono w 1912 roku na zjeździe Towarzystwa Gustawa Adolfa w Poznaniu. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_088_168334/page/n5) W kwietniu 1913 roku na dom miano jeszcze zbierać we wszystkich ewangelickich kościołach Prus Zachodnich. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_090_168336) Podobną zbiórkę zapowiadano w czasie wojny. Na niedzielę 21 maja 1916 roku miały ją dwa kościoły w Toruniu. [160](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_118_169753/page/n6/mode/1up) Wiosną 1918 roku zapowiedziano ją tam znowu, 28 kwietnia w dwóch kościołach, a tydzień później w trzecim. [165](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_098_170386/page/n2) [166](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_104_170393/page/n2) Pod koniec maja gazeta podała, że pastor Endemann został superintendentem, czyli przełożonym ewangelickich pastorów w okręgu człuchowskim. [167](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_125_170422/page/n2)
 
 ![„26 000 Mark”](assets/u_dar1912.webp)
 
@@ -313,6 +313,16 @@ Oto te nazwiska. Na listach z 1914 roku: Albert Strei, Hermann Gutzmann, Alber
 Paul Braun jest wśród nich dwa razy. Za drugim razem dodano mu rzymską dwójkę, najpewniej żeby odróżnić go od innego Paula Brauna. [100](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 Georg Endemann był synem pastora z Sąpolna. Studiował teologię, w wojsku był porucznikiem rezerwy. Gazeta podała w lipcu 1916 roku, że poległ. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_169_169805/page/n2/mode/1up) W lutym tego samego roku napisała o śmierci porucznika Waltera Hilgendorfa z Płaszczycy koło Sąpolna. [161](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_047_169613/page/n1/mode/1up)
+
+### Jedenaście paczek
+
+W czasie wojny na poczcie w Sąpolnie pomagał robotnik Adolf Maßloch z Zielonej Chociny. Co najmniej jedenaście paczek zabrał do domu i opróżnił. Były to paczki poczty polowej, czyli wysłane do żołnierzy albo od nich. Zatrzymał też kilka przesyłek z pieniędzmi, po 50, 80 i 100 marek. Na pokwitowaniach podrabiał podpis odbiorcy. [168](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_187_170492/page/n1)
+
+W sierpniu 1918 roku gazeta podała, że sąd w Chojnicach skazał go na dziesięć miesięcy więzienia. Chodziło o 23 przywłaszczenia i dwa fałszerstwa. [168](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_187_170492/page/n1) Do kogo szły te paczki, nie wiemy.
+
+![Okradzione paczki](assets/u_masloch1918.webp)
+
+Wiadomość z Chojnic z 9 sierpnia 1918 roku. Pomocnik z poczty w Sąpolnie dostał dziesięć miesięcy więzienia. [168](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_187_170492/page/n1)
 
 ## 1918–1945 · Wieś z traktatu
 
@@ -609,6 +619,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 31 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
 
 **VII 1916** — Gazeta: poległ Georg Endemann, syn pastora. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_169_169805/page/n2/mode/1up)
+
+**V 1918** — Gazeta podaje, że pastor Endemann został superintendentem. [167](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_125_170422/page/n2)
+
+**VIII 1918** — Gazeta podaje wyrok na pomocnika z poczty, który okradał paczki. [168](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_187_170492/page/n1)
 
 **28 VI 1919** — Traktat zostawia wieś w Niemczech. [59](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
@@ -1335,6 +1349,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 164. [„Głos Koszaliński”, nr 145 (4282), 18-19 VI 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246) · PL  
    S. 5: „Wieś przyszłości”, reportaż z Sąpolna, w druku „Sąpólno”. — Odczyt ze skanu · XII 2026
+
+165. [„Die Presse”, Toruń, nr 98, kwiecień 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_098_170386/page/n2) · DE  
+   Wiadomości kościelne: zbiórka 28 kwietnia w dwóch kościołach Torunia. — Odczyt ze skanu · XII 2026
+
+166. [„Die Presse”, Toruń, nr 104, maj 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_104_170393/page/n2) · DE  
+   Wiadomości kościelne: zbiórka 5 maja w kościele św. Jerzego w Toruniu. — Odczyt ze skanu · XII 2026
+
+167. [„Die Presse”, Toruń, nr 125, maj 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_125_170422/page/n2) · DE  
+   Pastor Endemann z Sąpolna mianowany superintendentem okręgu Schlochau. — Odczyt ze skanu · XII 2026
+
+168. [„Die Presse”, Toruń, nr 187, sierpień 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_187_170492/page/n1) · DE  
+   Wiadomość z Chojnic z 9 sierpnia: „Einen Posträuber”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
