@@ -54,7 +54,7 @@ Dokument Mirosława znamy z odpisów. Jeden wydano w Warszawie w 1764 roku z
 
 ### Wieś z kościołem
 
-W 1570 roku Sąpolno miało kościół i własną parafię. Należało do niej też sąsiednie Neuguth, dziś [Nowa Wieś](https://adamzorib.github.io/nowa-wies/). Ze spisanych 54 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) cztery miał proboszcz. Był młyn o jednym kole, karczma i rzemieślnik. Większość wsi należała do Michała Konarskiego, sędziego człuchowskiego. [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
+W 1570 roku Sąpolno miało kościół i własną parafię. Należało do niej też sąsiednie Neuguth, dziś Nowa Wieś. Ze spisanych 54 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) cztery miał proboszcz. Był młyn o jednym kole, karczma i rzemieślnik. Większość wsi należała do Michała Konarskiego, sędziego człuchowskiego. [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
 
 Pod koniec XVI wieku kościół trzymali protestanci. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html) [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464) W 1617 roku arcybiskup przyłączył go do parafii w Konarzynach. [4](https://polona.pl/preview/4e93dac3-bdd9-4257-904d-fbe00ca51ec2)
 
@@ -255,6 +255,12 @@ Na początku 1912 roku w domu mieszkało już 56 dzieci. Byli to konfirmanci z
 Dar dzieci na dom w Sąpolnie. Sampohl to dawna nazwa Sąpolna. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1)
 
 ### Przystanek
+
+Najpierw mówiono o małej, taniej kolejce. Jesienią 1892 roku sejmik powiatowy postanowił zapytać o nią firmę Orenstein i Koppel. Tory miały iść z Chojnic albo z Człuchowa przez [Polnicę](https://adamzorib.github.io/polnica/), Sąpolno, [Nową Wieś](https://adamzorib.github.io/nowa-wies/), Przechlewko i Nową Brdę do Słosinka, wtedy Reinfeld. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Co firma odpowiedziała, nie wiemy.
+
+![„Pollnitz, Sampohl, Neuguth, Prechlauermühle”](assets/u_tory1892.webp)
+
+Po polsku: Polnica, Sąpolno, Nowa Wieś, Przechlewko. Tędy miała iść mała kolejka. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4)
 
 W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [54](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [56](https://de.wikipedia.org/wiki/Przechlewo)
 
@@ -1012,6 +1018,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [„Der Gesellige”, Grudziądz, nr 123, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_123_260230/page/n4) · DE  
    Terminy kursów dla konfirmantów w Sąpolnie — Odczyt ze skanu · XII 2026
+
+112. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
+   Wiadomość z 23 października: sejmik powiatowy o małych kolejach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
