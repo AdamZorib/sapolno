@@ -100,17 +100,23 @@ Józef Skórzewski zostawił pięciu synów. W 1818 roku podzielili majątek n
 
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Zampohl”, czyli szkoła wiejska w Sąpolnie. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Według gazety z 2010 roku szkoła powstała tu w 1819 roku. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644)
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Zampohl”, czyli szkoła wiejska w Sąpolnie. [85](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Według gazety z 2010 roku szkoła powstała tu w 1819 roku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644)
 
-Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [85](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
 ### Młynarz Fischer
 
-W 1831 roku młyn wodny spalił się razem ze wszystkimi budynkami. [27](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=102) Dwa lata później młynarz Carl Fischer chciał już postawić obok niego tartak o jednej pile. [28](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=638) W styczniu 1839 roku landrat ogłosił następny plan Fischera. Młynarz chciał osobnego koła do mąki i osobnego do kaszy perłowej, a obok tłoczni oleju. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=93) Fischerowie mieli tutejszy młyn jeszcze w 1942 roku. [62](https://archive.org/details/rtb-1-aach-berlichingen)
+W 1831 roku młyn wodny spalił się razem ze wszystkimi budynkami. [27](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=102) Dwa lata później młynarz Carl Fischer chciał już postawić obok niego tartak o jednej pile. [28](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=638) W styczniu 1839 roku landrat ogłosił następny plan Fischera. Młynarz chciał osobnego koła do mąki i osobnego do kaszy perłowej, a obok tłoczni oleju. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=93) Fischerowie mieli tutejszy młyn jeszcze w 1942 roku. [63](https://archive.org/details/rtb-1-aach-berlichingen)
 
 ### Opuszczony kościół
 
 Katolicki kościół z 1685 roku niszczał. Gazeta podała, że służył wiernym do 1797 roku, a w 1817 roku zarządca dóbr konarzyńskich prosił o zgodę na rozbiórkę. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464) Kiedy dokładnie zniknął, nie wiadomo. [4](https://polona.pl/preview/4e93dac3-bdd9-4257-904d-fbe00ca51ec2)
+
+### Jeden duchowny na osiemset osób
+
+Ewangelicy z tych stron należeli do ogromnej parafii w [Człuchowie](https://adamzorib.github.io/czluchow/). Wielu przez całe lata nie widziało ewangelickiego kościoła. Dlatego w 1842 roku w Sąpolnie zatrudniono duchownego. Miał pod opieką ośmiuset ludzi, rozproszonych po okolicy. [102](https://www.digitale-sammlungen.de/de/view/bsb11621521?page=81)
+
+Książka z 1883 roku pisze o nim krótko. Pokonały go tutejsze warunki i wysiłek. Może to znaczyć, że umarł, ale wprost tego nie napisano. Nazwiska książka nie podaje. [102](https://www.digitale-sammlungen.de/de/view/bsb11621521?page=81) W 1847 roku pastorem w Sąpolnie został Johann Carl Lebrecht Sperling. [31](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=527)
 
 ### Od kościoła po wygódkę
 
@@ -120,185 +126,193 @@ Ewangelicy dostali własną parafię. 2 października 1846 roku urząd ogłosi�
 
 Ogłoszenie urzędu z cenami. Trzecia pozycja to stajnia, czwarta wygódka. [30](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=700)
 
-Kościoła nie zbudowano od razu. Pastor Sperling uczył i modlił się z ludźmi w zastępczej izbie. Prosił też parlament o szkołę w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/), dla niemieckich dzieci z całej okolicy. Pisał, że „ledwo umieją składać litery”. W styczniu 1850 roku komisja radziła prośbę odrzucić. [31](https://www.digitale-sammlungen.de/de/view/bsb10517736?page=29)
+Kościoła nie zbudowano od razu. Pastor Sperling uczył i modlił się z ludźmi w zastępczej izbie. Prosił też parlament o szkołę w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/), dla niemieckich dzieci z całej okolicy. Pisał, że „ledwo umieją składać litery”. W styczniu 1850 roku komisja radziła prośbę odrzucić. [32](https://www.digitale-sammlungen.de/de/view/bsb10517736?page=29)
 
 ### „Podajcie braterską dłoń”
 
-9 czerwca 1858 roku zarząd parafii napisał do gazety w Berlinie. W dwudziestu czterech miejscowościach mieszka 1697 ewangelików, a izba mieści dwieście osób. Nowy kościół stoi już pod dachem, ale na wykończenie, organy i dzwony brakuje dwóch tysięcy talarów. „Podajcie biednej gminie z Sampohl braterską dłoń”. [32](https://www.digitale-sammlungen.de/de/view/bsb10692253?page=312) Rok później, 6 listopada 1859 roku, kościół poświęcono. [33](https://www.digitale-sammlungen.de/de/view/bsb10448395?page=26)
+9 czerwca 1858 roku zarząd parafii napisał do gazety w Berlinie. W dwudziestu czterech miejscowościach mieszka 1697 ewangelików, a izba mieści dwieście osób. Nowy kościół stoi już pod dachem, ale na wykończenie, organy i dzwony brakuje dwóch tysięcy talarów. „Podajcie biednej gminie z Sampohl braterską dłoń”. [33](https://www.digitale-sammlungen.de/de/view/bsb10692253?page=312) Rok później, 6 listopada 1859 roku, kościół poświęcono. [34](https://www.digitale-sammlungen.de/de/view/bsb10448395?page=26)
 
 ![„Sampohl. Prośba”](assets/prosba1858.webp)
 
-Dwa fragmenty z berlińskiej gazety kościelnej. [32](https://www.digitale-sammlungen.de/de/view/bsb10692253?page=312)
+Dwa fragmenty z berlińskiej gazety kościelnej. [33](https://www.digitale-sammlungen.de/de/view/bsb10692253?page=312)
+
+Gmina składała się głównie z robotników najemnych. Miała dać na kościół 2500 talarów. Ośmiu patronów miało dać 7500. Patron to właściciel ziemski, który opiekował się kościołem i do niego dopłacał. Towarzystwa Gustawa Adolfa, które wspierały biedne parafie, dołożyły 1200 talarów i sprzęty na ołtarz. Władze kościelne dały 700. [102](https://www.digitale-sammlungen.de/de/view/bsb11621521?page=81)
 
 ### Theophila
 
-10 lipca 1862 roku zniknęła dziewięcioletnia Theophila Kalkstein-Oslowski, „małe i słabe dziecko”. Jej ojciec nie miał własnego gospodarstwa. Wychowywał ją gospodarz Burg z Sąpolna. Osiem dni później landrat ogłosił, że kto ją znajdzie, ma ją odesłać do Burga. [34](https://www.digitale-sammlungen.de/de/view/bsb10687615?page=249) Czy się znalazła, nie wiemy.
+10 lipca 1862 roku zniknęła dziewięcioletnia Theophila Kalkstein-Oslowski, „małe i słabe dziecko”. Jej ojciec nie miał własnego gospodarstwa. Wychowywał ją gospodarz Burg z Sąpolna. Osiem dni później landrat ogłosił, że kto ją znajdzie, ma ją odesłać do Burga. [35](https://www.digitale-sammlungen.de/de/view/bsb10687615?page=249) Czy się znalazła, nie wiemy.
 
 ![„Małe i słabe dziecko”](assets/theophila1862.webp)
 
-Ogłoszenie landrata w piśmie policyjnym. [34](https://www.digitale-sammlungen.de/de/view/bsb10687615?page=249)
+Ogłoszenie landrata w piśmie policyjnym. [35](https://www.digitale-sammlungen.de/de/view/bsb10687615?page=249)
 
 ### Sześć par pończoch
 
-W marcu 1864 roku trwała wojna z Danią. Gazeta drukowała listę darów dla żołnierzy. Pod numerem 1311 jest G. A. W. Hacken z Sąpolna i sześć par pończoch. [35](https://www.digitale-sammlungen.de/de/view/bsb10486484?page=644)
+W marcu 1864 roku trwała wojna z Danią. Gazeta drukowała listę darów dla żołnierzy. Pod numerem 1311 jest G. A. W. Hacken z Sąpolna i sześć par pończoch. [36](https://www.digitale-sammlungen.de/de/view/bsb10486484?page=644)
 
 ### Nauczyciel Weidemann
 
-W 1866 roku nauczyciel Weidemann dostał nagrodę. Z powodzeniem uczył dzieci głuchonieme. [36](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=155) Pięć lat później spis liczył we wsi troje głuchoniemych. [37](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Czy to jego uczniowie, nie wiemy.
+W 1866 roku nauczyciel Weidemann dostał nagrodę. Z powodzeniem uczył dzieci głuchonieme. [37](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=155) Pięć lat później spis liczył we wsi troje głuchoniemych. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Czy to jego uczniowie, nie wiemy.
 
 ## 1871–1918 · Wózek, pożar i krawiec
 
 ### Wieś i dwór
 
-W grudniu 1871 roku we wsi mieszkało 331 osób, na dworze 176. We wsi większość starszych niż dziesięć lat umiała czytać i pisać: 137 tak, 94 nie. Na dworze było odwrotnie: 39 umiało, 97 nie. [37](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+W grudniu 1871 roku we wsi mieszkało 331 osób, na dworze 176. We wsi większość starszych niż dziesięć lat umiała czytać i pisać: 137 tak, 94 nie. Na dworze było odwrotnie: 39 umiało, 97 nie. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 ### Trzynaście dni
 
-Pewien robotnik wyprowadził się z Sąpolna 12 kwietnia 1883 roku. Dwa lata później miał 78 lat, a jego żona 73. Potem zięć, który pracował w majątku Eichenfelde, wyprowadził się i starzy zostali bez niczego. Dach i jedzenie dał im właściciel majątku. [40](https://www.digitale-sammlungen.de/de/view/bsb11585163?page=49)
+Pewien robotnik wyprowadził się z Sąpolna 12 kwietnia 1883 roku. Dwa lata później miał 78 lat, a jego żona 73. Potem zięć, który pracował w majątku Eichenfelde, wyprowadził się i starzy zostali bez niczego. Dach i jedzenie dał im właściciel majątku. [41](https://www.digitale-sammlungen.de/de/view/bsb11585163?page=49)
 
-Kto miał za to zapłacić? Wieś odpowiadała za swoich ubogich jeszcze dwa lata po ich odejściu. Ten czas minął 12 kwietnia. Gmina Kelpin, dziś Kiełpin koło Konarzyn, dowiedziała się o nich dopiero 25 kwietnia. Sprawa „Sampohl przeciw Kelpin” trafiła aż do sądu w Berlinie. Sąpolno najpierw przegrało, ale tam wygrało. [40](https://www.digitale-sammlungen.de/de/view/bsb11585163?page=49) Nazwiska staruszków w wyroku nie ma.
+Kto miał za to zapłacić? Wieś odpowiadała za swoich ubogich jeszcze dwa lata po ich odejściu. Ten czas minął 12 kwietnia. Gmina Kelpin, dziś Kiełpin koło Konarzyn, dowiedziała się o nich dopiero 25 kwietnia. Sprawa „Sampohl przeciw Kelpin” trafiła aż do sądu w Berlinie. Sąpolno najpierw przegrało, ale tam wygrało. [41](https://www.digitale-sammlungen.de/de/view/bsb11585163?page=49) Nazwiska staruszków w wyroku nie ma.
 
 ### Szkoła i telegraf
 
-Od 10 sierpnia 1886 roku można było stąd wysłać telegram. [39](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) W 1898 roku można też było zadzwonić, na przykład do [Człuchowa](https://adamzorib.github.io/czluchow/). Trzy minuty kosztowały 25 fenigów. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) W 1887 roku do szkoły chodziło 161 dzieci. Uczyli je ewangelik Emil Dobberstein i katolik August Krüger. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+Od 10 sierpnia 1886 roku można było stąd wysłać telegram. [40](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) W 1898 roku można też było zadzwonić, na przykład do Człuchowa. Trzy minuty kosztowały 25 fenigów. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) W 1887 roku do szkoły chodziło 161 dzieci. Uczyli je ewangelik Emil Dobberstein i katolik August Krüger. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
 ### Pasterz
 
-We wrześniu 1892 roku piorun zabił w Sąpolnie siedemnastoletniego pasterza. Doniosła o tym nawet gazeta z Monachium. Imienia nie podała. [41](https://www.digitale-sammlungen.de/de/view/bsb11457756?page=268)
+We wrześniu 1892 roku piorun zabił w Sąpolnie siedemnastoletniego pasterza. Doniosła o tym nawet gazeta z Monachium. Imienia nie podała. [42](https://www.digitale-sammlungen.de/de/view/bsb11457756?page=268)
 
-Osiemnaście lat później było podobnie. Na początku lata 1910 roku piorun zabił na polu pod Sąpolnem dziewięcioletniego chłopca. Był synem gospodarza Bernharda Otta. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_155_165282/page/n4)
+Osiemnaście lat później było podobnie. Na początku lata 1910 roku piorun zabił na polu pod Sąpolnem dziewięcioletniego chłopca. Był synem gospodarza Bernharda Otta. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_155_165282/page/n4)
 
 ### Ulotki
 
-W sierpniu 1893 roku socjaldemokraci rozrzucali ulotki w Sąpolnie, Przechlewie i Konarzynach. Zapraszały na zebranie w Przechlewie. Księża ostrzegali z ambon, żeby tam nie iść. Mimo to po nabożeństwie setki robotników ruszyły do Przechlewa. Zebrania według urzędnika nie było. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273)
+W sierpniu 1893 roku socjaldemokraci rozrzucali ulotki w Sąpolnie, Przechlewie i Konarzynach. Zapraszały na zebranie w Przechlewie. Księża ostrzegali z ambon, żeby tam nie iść. Mimo to po nabożeństwie setki robotników ruszyły do Przechlewa. Zebrania według urzędnika nie było. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273)
 
 ### Po komisji
 
-4 kwietnia 1895 roku młodzi wracali z komisji wojskowej w [Przechlewie](https://adamzorib.github.io/przechlewo/). Po drodze wstąpili do karczmy w Sąpolnie. Zaczęło się wesoło, skończyło bójką. Stangret August Stanislawski z Ciecholew miał w jednej ręce kij, w drugiej otwarty nóż. Trafił Franza Jazdzewskiego w serce. Dostał rok i siedem miesięcy więzienia. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n4/mode/1up)
+4 kwietnia 1895 roku młodzi wracali z komisji wojskowej w [Przechlewie](https://adamzorib.github.io/przechlewo/). Po drodze wstąpili do karczmy w Sąpolnie. Zaczęło się wesoło, skończyło bójką. Stangret August Stanislawski z Ciecholew miał w jednej ręce kij, w drugiej otwarty nóż. Trafił Franza Jazdzewskiego w serce. Dostał rok i siedem miesięcy więzienia. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n4/mode/1up)
 
 ### Dom dla dzieci z daleka
 
-Niektóre dzieci miały do pastora wiele mil drogi. Dlatego 26 września 1894 roku otwarto w Sąpolnie dom. Konfirmanci mieszkali w nim przez kilka tygodni nauki, a na piętrze sieroty. [42](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=91) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html) W kwietniu 1896 roku przyjechał obejrzeć go sam nadprezydent prowincji. Dzieci śpiewały mu na dwa głosy. Sierot było dwanaście, pięcioro nie miało jeszcze sześciu lat. Miejsca było na dwadzieścia, pieniędzy na dwanaście. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_100_257651)
+Niektóre dzieci miały do pastora wiele mil drogi. Dlatego 26 września 1894 roku otwarto w Sąpolnie dom. Konfirmanci mieszkali w nim przez kilka tygodni nauki, a na piętrze sieroty. [43](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=91) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html) W kwietniu 1896 roku przyjechał obejrzeć go sam nadprezydent prowincji. Dzieci śpiewały mu na dwa głosy. Sierot było dwanaście, pięcioro nie miało jeszcze sześciu lat. Miejsca było na dwadzieścia, pieniędzy na dwanaście. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_100_257651)
 
-Już wcześniej, od listopada 1895 do połowy stycznia 1896 roku, miano na niego zbierać pieniądze we wszystkich ewangelickich kościołach Prus Zachodnich. Dom miał jeszcze 2900 marek długu. Utrzymanie kosztowało 2850 marek rocznie, a pewnych było tylko 700. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4)
+Już wcześniej, od listopada 1895 do połowy stycznia 1896 roku, miano na niego zbierać pieniądze we wszystkich ewangelickich kościołach Prus Zachodnich. Dom miał jeszcze 2900 marek długu. Utrzymanie kosztowało 2850 marek rocznie, a pewnych było tylko 700. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4)
 
 ### „Kto podaruje nam wózek?”
 
-W grudniu 1896 roku do domu chciał się dostać trzydziestopięcioletni mężczyzna. Od urodzenia nie wstał z łóżka. Chciał uczyć się religii i pójść do konfirmacji. „Dom, tak jak chory, jest za biedny”, żeby kupić wózek, napisał pastor Endemann w gazecie. „Dlatego prosimy i pytamy: kto podaruje nam wózek?” [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up) Czy ktoś odpowiedział, nie wiemy.
+W grudniu 1896 roku do domu chciał się dostać trzydziestopięcioletni mężczyzna. Od urodzenia nie wstał z łóżka. Chciał uczyć się religii i pójść do konfirmacji. „Dom, tak jak chory, jest za biedny”, żeby kupić wózek, napisał pastor Endemann w gazecie. „Dlatego prosimy i pytamy: kto podaruje nam wózek?” [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up) Czy ktoś odpowiedział, nie wiemy.
 
 ![„Kto podaruje nam wózek?”](assets/fotel1896.webp)
 
-Ogłoszenie pastora Endemanna w gazecie z Grudziądza. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up)
+Ogłoszenie pastora Endemanna w gazecie z Grudziądza. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up)
 
-Pastor od wózka miał najpewniej na imię Georg. Urodził się w Sąpolnie 8 kwietnia 1865 roku jako syn poprzedniego pastora. W lutym 1885 roku zdał maturę w Chojnicach. Zapisano przy nim, że wybiera medycynę. [89](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) Już zimą studiował jednak w Greifswaldzie teologię. [90](https://www.digitale-sammlungen.de/de/view/bsb11617775?page=21) W 1899 roku szukał przez gazetę wychowawczyni do trojga dzieci. Miały siedem, pięć i cztery lata. [91](https://www.digitale-sammlungen.de/de/view/bsb12020088?page=1260)
+Pastor od wózka miał najpewniej na imię Georg. Urodził się w Sąpolnie 8 kwietnia 1865 roku jako syn poprzedniego pastora. W lutym 1885 roku zdał maturę w Chojnicach. Zapisano przy nim, że wybiera medycynę. [90](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) Już zimą studiował jednak w Greifswaldzie teologię. [91](https://www.digitale-sammlungen.de/de/view/bsb11617775?page=21) W 1899 roku szukał przez gazetę wychowawczyni do trojga dzieci. Miały siedem, pięć i cztery lata. [92](https://www.digitale-sammlungen.de/de/view/bsb12020088?page=1260)
 
-Ernst Endemann, też syn pastora, urodził się w Sąpolnie 23 listopada 1868 roku. W 1889 roku zdał maturę w Chojnicach i też wybrał teologię. [82](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n69) Dwadzieścia cztery lata wcześniej z tej samej szkoły poszedł uczyć się na księdza Leo Masłowski z Sąpolna. [83](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24)
+Ernst Endemann, też syn pastora, urodził się w Sąpolnie 23 listopada 1868 roku. W 1889 roku zdał maturę w Chojnicach i też wybrał teologię. [83](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n69) Dwadzieścia cztery lata wcześniej z tej samej szkoły poszedł uczyć się na księdza Leo Masłowski z Sąpolna. [84](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24)
 
 ### Ogień na plebanii
 
-W styczniu 1897 roku, około trzeciej w nocy, spłonęła plebania. Pastor obudził się, gdy palił się już dach. Uratował akta. Większość mebli, ubrań i naczyń przepadła. Zamieszkał w domu sierot. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up)
+W styczniu 1897 roku, około trzeciej w nocy, spłonęła plebania. Pastor obudził się, gdy palił się już dach. Uratował akta. Większość mebli, ubrań i naczyń przepadła. Zamieszkał w domu sierot. [49](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up)
 
 ![Osiem wierszy](assets/pozarplebanii1897.webp)
 
-Wiadomość o pożarze plebanii. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up)
+Wiadomość o pożarze plebanii. [49](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up)
+
+Parafia rosła. Od 1 października 1897 roku mieli do niej należeć także ewangelicy ze Swornegaci. Wcześniej należeli do Chojnic. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n4)
 
 ### Łąki pod wodą
 
-Państwo zbudowało na Brdzie jaz w Mühlhof, dziś Mylofie. Woda podniosła się aż po Sąpolno, czterdzieści pięć kilometrów w górę rzeki. Tak przynajmniej twierdzili właściciele łąk. Dawniej kosili je suchą stopą, a teraz rosła na nich trzcina. W grudniu 1897 roku proces z państwem trwał już około pięciu lat. Skarżyło się trzydziestu ośmiu, w tym dwór i czterech gospodarzy z Sąpolna. Latem fotograf robił zdjęcia brzegów, żeby pokazać je w sądzie. [49](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_305_264846/page/n4/mode/1up) Wyroku nie znaleźliśmy.
+Państwo zbudowało na Brdzie jaz w Mühlhof, dziś Mylofie. Woda podniosła się aż po Sąpolno, czterdzieści pięć kilometrów w górę rzeki. Tak przynajmniej twierdzili właściciele łąk. Dawniej kosili je suchą stopą, a teraz rosła na nich trzcina. W grudniu 1897 roku proces z państwem trwał już około pięciu lat. Skarżyło się trzydziestu ośmiu, w tym dwór i czterech gospodarzy z Sąpolna. Latem fotograf robił zdjęcia brzegów, żeby pokazać je w sądzie. [50](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_305_264846/page/n4/mode/1up) Wyroku nie znaleźliśmy.
 
 ### Gospoda Hinza
 
-W nocy na wtorek 25 lipca 1899 roku spaliła się gospoda Hinza. Spłonął dom, zabudowania i wszystkie zwierzęta. Kilka osób poparzyło się przy ratowaniu. Ubezpieczenie było niewysokie. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1)
+W nocy na wtorek 25 lipca 1899 roku spaliła się gospoda Hinza. Spłonął dom, zabudowania i wszystkie zwierzęta. Kilka osób poparzyło się przy ratowaniu. Ubezpieczenie było niewysokie. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1)
 
 ### Pył z Afryki
 
-W marcu 1901 roku wiatr przyniósł do Europy pył z północnej Afryki. 11 marca, między trzecią a piątą po południu, zauważono go także w Sąpolnie. [50](https://www.digitale-sammlungen.de/de/view/bsb12059894?page=33)
+W marcu 1901 roku wiatr przyniósł do Europy pył z północnej Afryki. 11 marca, między trzecią a piątą po południu, zauważono go także w Sąpolnie. [51](https://www.digitale-sammlungen.de/de/view/bsb12059894?page=33)
 
 ### Teolog
 
-We wrześniu 1901 roku dom dla konfirmantów szukał przez gazetę teologa, który pomoże zimą uczyć. Zgłosił się Zuleck z Wernigerode i pokazał świadectwo z Berlina. „Uczył dobrze” i bardzo się starał. Kierownik miał czasem wątpliwości, ale je odsuwał. [51](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
+We wrześniu 1901 roku dom dla konfirmantów szukał przez gazetę teologa, który pomoże zimą uczyć. Zgłosił się Zuleck z Wernigerode i pokazał świadectwo z Berlina. „Uczył dobrze” i bardzo się starał. Kierownik miał czasem wątpliwości, ale je odsuwał. [52](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
 
-Po dwóch i pół tygodnia przyszedł papier z wojska. Wynikało z niego, że Zuleck nigdy nie był teologiem. Przyznał się od razu. Był krojczym, a świadectwa sfałszował. Zwolniono go. Przed wyjazdem próbował jeszcze wyciągnąć z miejscowej kasy pięćset marek na fałszywy weksel, czyli pisemne zobowiązanie do zapłaty. Pieniądze już wypłacono, ale oszustwo zauważono w porę i Zulecka zatrzymano. [51](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506) Gazeta z Torunia podała to inaczej. Pieniądze wypłacił młynarz Fischer, a za oszustem ruszyli wójt i pastor. Złapali go w Konarzynkach, gdy wynajął furmankę do Chojnic. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77521192)
+Po dwóch i pół tygodnia przyszedł papier z wojska. Wynikało z niego, że Zuleck nigdy nie był teologiem. Przyznał się od razu. Był krojczym, a świadectwa sfałszował. Zwolniono go. Przed wyjazdem próbował jeszcze wyciągnąć z miejscowej kasy pięćset marek na fałszywy weksel, czyli pisemne zobowiązanie do zapłaty. Pieniądze już wypłacono, ale oszustwo zauważono w porę i Zulecka zatrzymano. [52](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506) Gazeta z Torunia podała to inaczej. Pieniądze wypłacił młynarz Fischer, a za oszustem ruszyli wójt i pastor. Złapali go w Konarzynkach, gdy wynajął furmankę do Chojnic. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77521192)
 
 ![Teolog na dwa i pół tygodnia](assets/teolog1901.webp)
 
-O krawcu, który uczył w Sąpolnie, napisała aż gazeta z Bawarii. [51](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
+O krawcu, który uczył w Sąpolnie, napisała aż gazeta z Bawarii. [52](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
 
 ### Ogrodnik i wychowawca
 
-W 1901 roku w domu pastora Endemanna było czternaście miejsc dla sierot i osiemnaście dla dzieci, które uczyły się do konfirmacji. Pracowali w nim pastor, kandydat na pastora, diakonisa, nauczycielka i majster. Do domu należał mały ogród warzywny. [86](https://www.digitale-sammlungen.de/de/view/bsb12089461?page=74)
+W 1901 roku w domu pastora Endemanna było czternaście miejsc dla sierot i osiemnaście dla dzieci, które uczyły się do konfirmacji. Pracowali w nim pastor, kandydat na pastora, diakonisa, nauczycielka i majster. Do domu należał mały ogród warzywny. [87](https://www.digitale-sammlungen.de/de/view/bsb12089461?page=74)
 
-Okolica była biedna, a niektóre dzieci już zarabiały. Z początku trudno było zatrzymać je na nauce dłużej niż pięć, najwyżej sześć tygodni. W 1903 roku uznano, że to za mało, i postanowiono dom powiększyć. [87](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
+Okolica była biedna, a niektóre dzieci już zarabiały. Z początku trudno było zatrzymać je na nauce dłużej niż pięć, najwyżej sześć tygodni. W 1903 roku uznano, że to za mało, i postanowiono dom powiększyć. [88](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
 
 ![Dom ma być większy](assets/dom1903.webp)
 
-Początek akapitu o domu dla konfirmantów w Sąpolnie. [87](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
+Początek akapitu o domu dla konfirmantów w Sąpolnie. [88](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
 
-W 1911 roku pastor Endemann szukał ogrodnika. Miał uprawiać owoce i warzywa dla domu, ale także wychowywać dzieci. Dawano mieszkanie, jedzenie i 720 marek rocznie. [88](https://archive.org/details/DOZ1911Anzeigen)
+W 1911 roku pastor Endemann szukał ogrodnika. Miał uprawiać owoce i warzywa dla domu, ale także wychowywać dzieci. Dawano mieszkanie, jedzenie i 720 marek rocznie. [89](https://archive.org/details/DOZ1911Anzeigen)
 
-Na początku 1912 roku w domu mieszkało już 56 dzieci. Byli to konfirmanci z daleka, sieroty i dzieci z niepełnosprawnością. Potrzebna była jadalnia, a pieniędzy brakowało nawet na zwykłe wydatki. Ewangelickie dzieci w całych Niemczech co roku zbierały pieniądze na jeden wybrany cel. Na 1912 rok miał nim być dom w Sąpolnie. Rok wcześniej zebrały dla innego miasta ponad 24 000 marek. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) Ile dostało Sąpolno, nie wiemy.
+Na początku 1912 roku w domu mieszkało już 56 dzieci. Byli to konfirmanci z daleka, sieroty i dzieci z niepełnosprawnością. Potrzebna była jadalnia, a pieniędzy brakowało nawet na zwykłe wydatki. Ewangelickie dzieci w całych Niemczech co roku zbierały pieniądze na jeden wybrany cel. Na 1912 rok miał nim być dom w Sąpolnie. Rok wcześniej zebrały dla innego miasta ponad 24 000 marek. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) Dla Sąpolna zebrały 26 000 marek. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) Dar wręczono w 1912 roku na zjeździe Towarzystwa Gustawa Adolfa w Poznaniu. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_088_168334/page/n5) W kwietniu 1913 roku na dom miano jeszcze zbierać we wszystkich ewangelickich kościołach Prus Zachodnich. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_090_168336)
+
+![„26 000 Mark”](assets/u_dar1912.webp)
+
+Dar dzieci na dom w Sąpolnie. Sampohl to dawna nazwa Sąpolna. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1)
 
 ### Przystanek
 
-W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [53](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [55](https://de.wikipedia.org/wiki/Przechlewo)
+W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [54](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [56](https://de.wikipedia.org/wiki/Przechlewo)
 
 ![Kto zbuduje przystanek?](assets/przystanek1901.webp)
 
-Ogłoszenie budowlane kolei. [53](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
+Ogłoszenie budowlane kolei. [54](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
 
 ### Pociąg o wpół do siódmej
 
-21 maja 1905 roku do Sąpolna przyszedł pieszo młody człowiek i czekał na pociąg do Człuchowa. Rano był w [Przechlewie](https://adamzorib.github.io/przechlewo/#detektyw1905). Podawał się tam za detektywa Flocka z Berlina. Od ojca zamordowanego gimnazjalisty Ernsta Wintera chciał 5600 marek za wyjaśnienie zbrodni. Ojciec zagroził mu aresztem. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
+21 maja 1905 roku do Sąpolna przyszedł pieszo młody człowiek i czekał na pociąg do Człuchowa. Rano był w [Przechlewie](https://adamzorib.github.io/przechlewo/#detektyw1905). Podawał się tam za detektywa Flocka z Berlina. Od ojca zamordowanego gimnazjalisty Ernsta Wintera chciał 5600 marek za wyjaśnienie zbrodni. Ojciec zagroził mu aresztem. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
 
-W Przechlewie detektyw kupił bilet do Chojnic, ale nie wsiadł. Wolał przejść około pięciu kilometrów i wsiąść w Sąpolnie, o wpół do siódmej. Tym samym pociągiem jechali jednak Winter i żandarm, żeby go złapać. Znaleźli go w czwartej klasie i zatrzymali. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1) Był to robotnik Konstantin Zaremba. W lipcu dostał trzy lata ciężkiego więzienia. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549603/page/n1)
+W Przechlewie detektyw kupił bilet do Chojnic, ale nie wsiadł. Wolał przejść około pięciu kilometrów i wsiąść w Sąpolnie, o wpół do siódmej. Tym samym pociągiem jechali jednak Winter i żandarm, żeby go złapać. Znaleźli go w czwartej klasie i zatrzymali. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1) Był to robotnik Konstantin Zaremba. W lipcu dostał trzy lata ciężkiego więzienia. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549603/page/n1)
 
 ### Jaki język?
 
-W 1905 roku 106 katolików ze wsi podało, że mówi po polsku. Na dworze dwóch. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) Pięć lat później we wsi było ich 66. [57](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+W 1905 roku 106 katolików ze wsi podało, że mówi po polsku. Na dworze dwóch. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) Pięć lat później we wsi było ich 66. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 W czasie pierwszej wojny kościół oddał trzy dzwony. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
 ### Psy w starej wieży
 
-Friedrich Lorentz zapisywał mowę Kaszubów głoska po głosce. W Sąpolnie opowiadała mu kobieta, która miała około sześćdziesięciu lat. Jej nazwiska nie podał. Bajka wyszła drukiem w 1924 roku. [79](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Friedrich Lorentz zapisywał mowę Kaszubów głoska po głosce. W Sąpolnie opowiadała mu kobieta, która miała około sześćdziesięciu lat. Jej nazwiska nie podał. Bajka wyszła drukiem w 1924 roku. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 ![Bajka z Sąpolna](assets/bajka1924.webp)
 
-„Był jeden człowiek, ten rozumiał, co te zwierzęta gadały”. Znaki nad literami oddają wymowę. [79](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+„Był jeden człowiek, ten rozumiał, co te zwierzęta gadały”. Znaki nad literami oddają wymowę. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
-Pewien człowiek rozumiał mowę zwierząt. Przyszedł do zamku i chciał przenocować. Wszystkie izby były zajęte, bo w gości przyjechał król. Wolna była tylko stara wieża. Pan ostrzegał, że są tam dzikie psy i rozerwą każdego. „Dajcie mi chleba i mięsa”, poprosił człowiek. [79](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Pewien człowiek rozumiał mowę zwierząt. Przyszedł do zamku i chciał przenocować. Wszystkie izby były zajęte, bo w gości przyjechał król. Wolna była tylko stara wieża. Pan ostrzegał, że są tam dzikie psy i rozerwą każdego. „Dajcie mi chleba i mięsa”, poprosił człowiek. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
-Psy najadły się i nic mu nie zrobiły. Potem zaczęły wyć, a on zrozumiał, że w wieży zakopano pieniądze. Muszą ich pilnować, dopóki ktoś ich nie wykopie. Pokazały mu miejsce. Wykopał nożem pełny worek i wtedy psy przepadły. Rano oddał wszystko panu, a pan podarował mu połowę. [79](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Psy najadły się i nic mu nie zrobiły. Potem zaczęły wyć, a on zrozumiał, że w wieży zakopano pieniądze. Muszą ich pilnować, dopóki ktoś ich nie wykopie. Pokazały mu miejsce. Wykopał nożem pełny worek i wtedy psy przepadły. Rano oddał wszystko panu, a pan podarował mu połowę. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 ### Medal dla Ruppa
 
-W styczniu 1914 roku gazeta wydrukowała listę odznaczonych. Był na niej Rupp z Sąpolna. Pilnował majątku, lasu i pól. Dostał brązową Powszechną Odznakę Honorową, bo przez wiele lat bez przerwy wiernie służył w jednym dworze. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5) Imienia gazeta nie podała. Na listach strat z 1917 roku są Fritz i Hermann Rupp z Sąpolna. [99](https://doi.org/10.5281/zenodo.18330751) Czy byli jego krewnymi, nie wiemy.
+W styczniu 1914 roku gazeta wydrukowała listę odznaczonych. Był na niej Rupp z Sąpolna. Pilnował majątku, lasu i pól. Dostał brązową Powszechną Odznakę Honorową, bo przez wiele lat bez przerwy wiernie służył w jednym dworze. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5) Imienia gazeta nie podała. Na listach strat z 1917 roku są Fritz i Hermann Rupp z Sąpolna. [100](https://doi.org/10.5281/zenodo.18330751) Czy byli jego krewnymi, nie wiemy.
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 113 wpisów z miejscem Sampohl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Lampohl. To 101 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 31 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 113 wpisów z miejscem Sampohl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Lampohl. To 101 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 31 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Albert Strei, Hermann Gutzmann, Albert Zillka. Z 1915 roku: August Selke, Paul Lenz, Richard Bonnin, Paul Jarschewski, Paul Heyer, Otto Balkow, Gustav Senger. Z 1916 roku: Paul Braun, Georg Endemann. Z 1917 roku: Max Dobberstein, Paul Braun II, Jacob Gabriel, Fritz Rupp, Franz Senger, Max Witt, Hermann Rupp, Martin Werner, Eduard Dupik. Z 1918 roku: Albert Nickel, Friedrich Masloch, Georg Dallmer, Bernard Lipinski, Leo Taudetzki, Josef Jaschewski, Hermann Papke, Franz Ziemann. Z 1919 roku: Paul Reißte, Otto Wrobbel. Przy nazwisku Albert Zillka stoi „tot”, ale na liście z grudnia 1916 roku podano, że wrócił. Pułk jest ten sam, 61. pułk piechoty. Najpewniej przeżył. [99](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: Albert Strei, Hermann Gutzmann, Albert Zillka. Z 1915 roku: August Selke, Paul Lenz, Richard Bonnin, Paul Jarschewski, Paul Heyer, Otto Balkow, Gustav Senger. Z 1916 roku: Paul Braun, Georg Endemann. Z 1917 roku: Max Dobberstein, Paul Braun II, Jacob Gabriel, Fritz Rupp, Franz Senger, Max Witt, Hermann Rupp, Martin Werner, Eduard Dupik. Z 1918 roku: Albert Nickel, Friedrich Masloch, Georg Dallmer, Bernard Lipinski, Leo Taudetzki, Josef Jaschewski, Hermann Papke, Franz Ziemann. Z 1919 roku: Paul Reißte, Otto Wrobbel. Przy nazwisku Albert Zillka stoi „tot”, ale na liście z grudnia 1916 roku podano, że wrócił. Pułk jest ten sam, 61. pułk piechoty. Najpewniej przeżył. [100](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
-Paul Braun jest wśród nich dwa razy. Za drugim razem dodano mu rzymską dwójkę, najpewniej żeby odróżnić go od innego Paula Brauna. [99](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Paul Braun jest wśród nich dwa razy. Za drugim razem dodano mu rzymską dwójkę, najpewniej żeby odróżnić go od innego Paula Brauna. [100](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Wieś z traktatu
 
 ### „Sampohl” dla Niemiec
 
-Traktat pokojowy z czerwca 1919 roku wymienia wieś z nazwy. Konarzyny miały przypaść Polsce, Sąpolno Niemcom. [58](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) Kościół parafialny katolików z Sąpolna znalazł się więc za granicą. Zapisano ich do parafii w Przechlewie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
+Traktat pokojowy z czerwca 1919 roku wymienia wieś z nazwy. Konarzyny miały przypaść Polsce, Sąpolno Niemcom. [59](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) Kościół parafialny katolików z Sąpolna znalazł się więc za granicą. Zapisano ich do parafii w Przechlewie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
 ![Wieś w traktacie](assets/granica1919.webp)
 
-Tekst traktatu pokojowego w gazecie wydawanej w Paryżu. [58](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
+Tekst traktatu pokojowego w gazecie wydawanej w Paryżu. [59](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
 ### Razem
 
-W 1927 roku do szkoły chodziło 112 dzieci: 78 katolickich i 34 ewangelickie. Miały trzy klasy i dwóch nauczycieli, każdy innego wyznania. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up) W Przechlewie szkoły były osobne. W 1932 roku Sąpolno dostało nową szkołę z salą gimnastyczną. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644)
+W 1927 roku do szkoły chodziło 112 dzieci: 78 katolickich i 34 ewangelickie. Miały trzy klasy i dwóch nauczycieli, każdy innego wyznania. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up) W Przechlewie szkoły były osobne. W 1932 roku Sąpolno dostało nową szkołę z salą gimnastyczną. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644)
 
 ### Długi we dworze
 
-Najpewniej w 1871 roku majątek kupił Konrad Hönig z Gralewa, z rodziny właścicieli ziemskich. Zapłacił 131 tysięcy talarów. Heros von Borcke z [Żychc](https://adamzorib.github.io/zychce/) żenił się po kolei z dwiema jego siostrami, najpierw z Magdaleną, potem z Tony. Ostatnim właścicielem był Arnold, syn Konrada. Miał wielkie długi i w 1928 roku sprzedał majątek za 600 tysięcy marek. Oddał go w maju 1929 roku. We wsi mówiono półgłosem, że przyczyniły się do tego długi z hazardu. To tylko pogłoska. [74](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-12-2024.pdf)
+Najpewniej w 1871 roku majątek kupił Konrad Hönig z Gralewa, z rodziny właścicieli ziemskich. Zapłacił 131 tysięcy talarów. Heros von Borcke z [Żychc](https://adamzorib.github.io/zychce/) żenił się po kolei z dwiema jego siostrami, najpierw z Magdaleną, potem z Tony. Ostatnim właścicielem był Arnold, syn Konrada. Miał wielkie długi i w 1928 roku sprzedał majątek za 600 tysięcy marek. Oddał go w maju 1929 roku. We wsi mówiono półgłosem, że przyczyniły się do tego długi z hazardu. To tylko pogłoska. [75](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-12-2024.pdf)
 
 ### Karnawał z Nadrenii
 
@@ -310,7 +324,7 @@ Okolica Sąpolna z lotu, październik 1940 roku. Długie, wąskie pasy to pola
 
 ### Trzy razy
 
-W czerwcu 1930 roku niemiecka gazeta doniosła o polskim samolocie. W środę przed południem przeleciał nad wsią, zawrócił do granicy i wrócił. Trzy razy. [61](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
+W czerwcu 1930 roku niemiecka gazeta doniosła o polskim samolocie. W środę przed południem przeleciał nad wsią, zawrócił do granicy i wrócił. Trzy razy. [62](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
 
 ### Znowu Wawrzyniec
 
@@ -318,45 +332,57 @@ W czerwcu 1930 roku niemiecka gazeta doniosła o polskim samolocie. W środ�
 
 ### Kto miał telefon
 
-W 1942 roku telefon był między innymi w młynie Fischera, w karczmie Radela, na plebanii, w gorzelni, u burmistrza Kottwitza i w obozie, w którym młodzież pracowała na roli. [62](https://archive.org/details/rtb-1-aach-berlichingen)
+W 1942 roku telefon był między innymi w młynie Fischera, w karczmie Radela, na plebanii, w gorzelni, u burmistrza Kottwitza i w obozie, w którym młodzież pracowała na roli. [63](https://archive.org/details/rtb-1-aach-berlichingen)
 
 ### Ksiądz na dwie strony granicy
 
-Po napaści na Polskę Hitler postanowił zniszczyć polskie duchowieństwo. Na miejsce polskich księży mieli przychodzić niemieccy. W wielu parafiach za dawną granicą brakowało księży. [85](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49) 24 stycznia 1940 roku ksiądz Aloys Skierka z Sąpolna sam zgłosił się do biskupa w Gdańsku, że może pomóc w sąsiedniej parafii. Trzy dni później biskup powierzył mu Swornegacie i jeszcze jedną parafię. Swornegaciami zajmował się z Sąpolna przez całą wojnę, z jedną przerwą. [85](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49)
+Po napaści na Polskę Hitler postanowił zniszczyć polskie duchowieństwo. Na miejsce polskich księży mieli przychodzić niemieccy. W wielu parafiach za dawną granicą brakowało księży. [86](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49) 24 stycznia 1940 roku ksiądz Aloys Skierka z Sąpolna sam zgłosił się do biskupa w Gdańsku, że może pomóc w sąsiedniej parafii. Trzy dni później biskup powierzył mu Swornegacie i jeszcze jedną parafię. Swornegaciami zajmował się z Sąpolna przez całą wojnę, z jedną przerwą. [86](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49)
 
-W czerwcu 1944 roku zabroniono mu tej pracy, bo nie miał zgody namiestnika Rzeszy. Zakaz trwał do stycznia 1945 roku. [85](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49)
+W czerwcu 1944 roku zabroniono mu tej pracy, bo nie miał zgody namiestnika Rzeszy. Zakaz trwał do stycznia 1945 roku. [86](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49)
+
+### Więźniowie w zaspach
+
+W Dziemianach na Kaszubach był obóz, którego pilnowało SS. 5 lutego 1945 roku Niemcy zaczęli go opróżniać, bo zbliżał się front. Grupę więźniów z Warszawy popędzono zaśnieżonymi drogami przez Swornegacie do Sąpolna. Na dziesięciu więźniów przypadał jeden esesman. Za kolumną jechał wóz z karabinem maszynowym. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68175)
+
+Opowiedział o tym w 2002 roku jeden z więźniów. Wyczerpani wpadali w zaspy głębokie nawet na pół metra. Spali po drodze w zimnych stodołach i oborach. Wieczorem dostawali kilka ziemniaków w mundurkach, a rano czarną kawę bez chleba. Z Sąpolna zawrócono ich do Dziemian, bo wokół zamykał się pierścień wojsk radzieckich. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68175) Jak długo byli w Sąpolnie, nie wiemy. Znamy tylko tę jedną relację.
 
 ### Rok 1945
 
 Nie znaleźliśmy relacji o tym, jak front przeszedł przez Sąpolno i co stało się z jego mieszkańcami. Jeśli ktoś ją ma, prosimy o wiadomość.
 
-Znamy jedno nazwisko z listy zaginionych, którą po wojnie wydał Niemiecki Czerwony Krzyż. Drogowiec Bernhard Zoppa z Sąpolna na początku 1945 roku miał 51 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Gdzie i kiedy zaginął, lista nie podaje. [81](https://archive.org/details/vc-vermiss/page/n5)
+Znamy jedno nazwisko z listy zaginionych, którą po wojnie wydał Niemiecki Czerwony Krzyż. Drogowiec Bernhard Zoppa z Sąpolna na początku 1945 roku miał 51 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Gdzie i kiedy zaginął, lista nie podaje. [82](https://archive.org/details/vc-vermiss/page/n5)
 
 ## Od 1945 · Trzy odrzutowce i jeden mikroskop
 
 ### Pierwsza szkoła w powiecie
 
-25 maja 1945 roku, dwa tygodnie po końcu wojny, Ludwika Tesmer otworzyła w Sąpolnie szkołę. Była to pierwsza szkoła w powiecie, jak podała po latach gazeta. Poczta działała tu już od kwietnia. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+25 maja 1945 roku, dwa tygodnie po końcu wojny, Ludwika Tesmer otworzyła w Sąpolnie szkołę. Była to pierwsza szkoła w powiecie, jak podała po latach gazeta. Poczta działała tu już od kwietnia. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
-We wrześniu 1947 roku we wsi mieszkały 134 rodziny polskie i pięć ukraińskich. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+We wrześniu 1947 roku we wsi mieszkały 134 rodziny polskie i pięć ukraińskich. [65](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 ### Młyn wraca do życia
 
-W 1947 roku na liście majątków przejętych przez państwo był młyn Williego Fischera. [65](https://polona.pl/preview/6b1ef635-ed90-4285-bfc4-c1188c773a69) W 1976 roku przyjechał z Chorzowa Andrzej Szwedowski. Po dziadkach zostało kilka hektarów i zrujnowany młyn. „Padło na mnie, choć nie miałem żadnego pojęcia o rolnictwie”. Naprawiał go pięć lat. W 1981 roku młyn ruszył. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630) To najpewniej ten sam, który miał Fischer.
+W 1947 roku na liście majątków przejętych przez państwo był młyn Williego Fischera. [66](https://polona.pl/preview/6b1ef635-ed90-4285-bfc4-c1188c773a69) W 1976 roku przyjechał z Chorzowa Andrzej Szwedowski. Po dziadkach zostało kilka hektarów i zrujnowany młyn. „Padło na mnie, choć nie miałem żadnego pojęcia o rolnictwie”. Naprawiał go pięć lat. W 1981 roku młyn ruszył. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630) To najpewniej ten sam, który miał Fischer.
 
 ### Pierwsza nagroda
 
-W lutym 1966 roku młodzież z Sąpolna wygrała konkurs wojewódzki na zawody i wycieczki dla dziewcząt. Dostała proporczyk, piłkę i siatkę. Pucharu nie przyznano nikomu, bo ze 114 zarządów zgłosiły się tylko 34. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141)
+W lutym 1966 roku młodzież z Sąpolna wygrała konkurs wojewódzki na zawody i wycieczki dla dziewcząt. Dostała proporczyk, piłkę i siatkę. Pucharu nie przyznano nikomu, bo ze 114 zarządów zgłosiły się tylko 34. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141)
+
+### Trzydzieści dwa budynki
+
+W maju 1969 roku gazeta opisała spotkanie posła z rolnikami w Sąpolnie. Było to przed wyborami. Podała przy tym, co się we wsi zmieniło. W ostatnich latach postawiono 32 budynki gospodarskie i 12 domów. Zrobiono też 72 remonty. Z każdego hektara zbierano o pięć i pół kwintala więcej, czyli o 550 kilogramów. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69855)
+
+Rolnicy pytali posła, co robi w sejmie. Rozmawiano też o Brdzie. Na innym spotkaniu proszono posła o pomoc w regulacji rzeki, żeby można było osuszyć łąki. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69855)
 
 ### Ksiądz w kajaku
 
-Latem 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ ruszył 23 sierpnia z Nowej Brdy. Drugi etap prowadził z jeziora Szczytno Wielkie do Sąpolna, a trzeci stąd na Jezioro Charzykowskie. 1 września skończył się w Bydgoszczy. [76](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Ksiądz, który spisał dzieje parafii w Borowym Młynie, pisze o Nowej Brdzie: „to tu zaraził się pasją kajakarstwa”. [75](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) Czy kajakarze nocowali w Sąpolnie i gdzie, źródła nie mówią.
+Latem 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ ruszył 23 sierpnia z Nowej Brdy. Drugi etap prowadził z jeziora Szczytno Wielkie do Sąpolna, a trzeci stąd na Jezioro Charzykowskie. 1 września skończył się w Bydgoszczy. [77](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Ksiądz, który spisał dzieje parafii w Borowym Młynie, pisze o Nowej Brdzie: „to tu zaraził się pasją kajakarstwa”. [76](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) Czy kajakarze nocowali w Sąpolnie i gdzie, źródła nie mówią.
 
 ### Lotnisko
 
-W 1953 roku wojsko zabrało ziemię na swoje potrzeby. Część pól stracił wtedy co najmniej jeden osadnik. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) W latach 1972–1973 wylano na lotnisku tyle asfaltu, że, jak wspominał sołtys, „można byłoby zrobić drogę z Sąpolna do Człuchowa”. Wylądowały „może 3–4 odrzutowce”. Gdy okolicę oglądał gość z Niemiec, „potraktowano go jak szpiega”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774)
+W 1953 roku wojsko zabrało ziemię na swoje potrzeby. Część pól stracił wtedy co najmniej jeden osadnik. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) W latach 1972–1973 wylano na lotnisku tyle asfaltu, że, jak wspominał sołtys, „można byłoby zrobić drogę z Sąpolna do Człuchowa”. Wylądowały „może 3–4 odrzutowce”. Gdy okolicę oglądał gość z Niemiec, „potraktowano go jak szpiega”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774)
 
-Na początku XXI wieku miały tu stanąć wiatraki. Potem mówiono o hotelach i małych samolotach. Tymczasem zniknęły zbiorniki na paliwo, brama i drzwi. Wiosną 2005 roku przetarg wygrała zagraniczna firma, ale się wycofała. Jesienią wygrał miejscowy hodowca koni. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
+Na początku XXI wieku miały tu stanąć wiatraki. Potem mówiono o hotelach i małych samolotach. Tymczasem zniknęły zbiorniki na paliwo, brama i drzwi. Wiosną 2005 roku przetarg wygrała zagraniczna firma, ale się wycofała. Jesienią wygrał miejscowy hodowca koni. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774) [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
 
 ### Fundamenty
 
@@ -364,17 +390,23 @@ Kościół ewangelicki, na który proszono o datki w gazecie, rozebrano w 198
 
 ### Ślimaki
 
-Stanisław Myzyk był księgowym w urzędzie. W 1982 roku kupił w Słupsku używany radziecki mikroskop, „akurat na moją urzędniczą kieszeń”. Na rentę przeszedł siedem lat później. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) [77](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) Trzema gatunkami małych wodnych ślimaków zajmował się piętnaście lat i zapisał tysiąc stron. Na konferencjach przy innych nazwiskach stały nazwy uniwersytetów. Przy nim: „Sąpolno Człuchowskie”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
+Stanisław Myzyk był księgowym w urzędzie. W 1982 roku kupił w Słupsku używany radziecki mikroskop, „akurat na moją urzędniczą kieszeń”. Na rentę przeszedł siedem lat później. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) [78](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) Trzema gatunkami małych wodnych ślimaków zajmował się piętnaście lat i zapisał tysiąc stron. Na konferencjach przy innych nazwiskach stały nazwy uniwersytetów. Przy nim: „Sąpolno Człuchowskie”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
 
-Na pierwszy zjazd badaczy pojechał w 1988 roku pociągiem, do Krościenka nad Dunajcem. Niewiele zrozumiał. „Niech się Pan nie przejmuje. My na początku też niewiele rozumieliśmy”, usłyszał na koniec. Jeździł na te zjazdy jeszcze 24 lata. W 2015 roku uczeni zrobili go honorowym członkiem swojego stowarzyszenia. Zmarł w Sąpolnie w maju 2026 roku. [77](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+Na pierwszy zjazd badaczy pojechał w 1988 roku pociągiem, do Krościenka nad Dunajcem. Niewiele zrozumiał. „Niech się Pan nie przejmuje. My na początku też niewiele rozumieliśmy”, usłyszał na koniec. Jeździł na te zjazdy jeszcze 24 lata. W 2015 roku uczeni zrobili go honorowym członkiem swojego stowarzyszenia. Zmarł w Sąpolnie w maju 2026 roku. [78](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+
+### Stacja z opowiadania
+
+W lutym 2002 roku pismo dla kobiet wydrukowało romantyczną opowieść „Stacja spełnionych marzeń”. Obok był rysunek stacji, a na budynku napis: Sąpolno Człuchowskie. W opowieści było małe miasteczko, do którego nie jeździły już pociągi. Byli też gangsterzy i podpalony dom. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
+
+Gazeta z Człuchowa wyjaśniła, że to fikcja. Sąpolno nigdy nie było miasteczkiem, a pociągi towarowe wtedy jeszcze tędy jeździły. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) Dlaczego rysownik wybrał właśnie tę nazwę, nie wiemy.
 
 ### „Zostań, Józek”
 
-W 2006 roku sołtys Józef Ginter miał dość. Zarzucał gminie, że zwleka z remontem mostu na Lipczynce i świetlicy, więc złożył urząd. Wójt odpowiadał, że Sąpolno i tak dostało więcej niż inne wsie. Mieszkańcy prosili, żeby został. Takiego sołtysa „nie było od wojny”, mówili. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635)
+W 2006 roku sołtys Józef Ginter miał dość. Zarzucał gminie, że zwleka z remontem mostu na Lipczynce i świetlicy, więc złożył urząd. Wójt odpowiadał, że Sąpolno i tak dostało więcej niż inne wsie. Mieszkańcy prosili, żeby został. Takiego sołtysa „nie było od wojny”, mówili. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635)
 
 ### Dziś
 
-W 2010 roku gazeta chwaliła tutejszą hodowlę koni zimnokrwistych, czyli ciężkich koni pociągowych. Było ich ponad sto. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) W 2021 roku mieszkało tu 710 osób. [1](https://pl.wikipedia.org/wiki/S%C4%85polno) Pociągi osobowe przestały tu jeździć w 1991 roku. [55](https://de.wikipedia.org/wiki/Przechlewo) W kwietniu 2024 roku ktoś sfotografował jednak pociąg na moście nad Brdą. [9](https://commons.wikimedia.org/wiki/File:Most_kolejowy_w_S%C4%85p%C3%B3lnie.jpg)
+W 2010 roku gazeta chwaliła tutejszą hodowlę koni zimnokrwistych, czyli ciężkich koni pociągowych. Było ich ponad sto. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) W 2021 roku mieszkało tu 710 osób. [1](https://pl.wikipedia.org/wiki/S%C4%85polno) Pociągi osobowe przestały tu jeździć w 1991 roku. [56](https://de.wikipedia.org/wiki/Przechlewo) W kwietniu 2024 roku ktoś sfotografował jednak pociąg na moście nad Brdą. [9](https://commons.wikimedia.org/wiki/File:Most_kolejowy_w_S%C4%85p%C3%B3lnie.jpg)
 
 ## Kalendarium
 
@@ -396,83 +428,95 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1818** — Bracia Skórzewscy dzielą majątek i ciągną losy. [24](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-**1823** — Szkoła w Sąpolnie zamawia kronikę wydaną w Królewcu. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
+**1823** — Szkoła w Sąpolnie zamawia kronikę wydaną w Królewcu. [85](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
 **1831** — Pali się młyn wodny. [27](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=102)
 
+**1842** — W Sąpolnie zatrudniono ewangelickiego duchownego. [102](https://www.digitale-sammlungen.de/de/view/bsb11621521?page=81)
+
 **2 X 1846** — Przetarg na budowę całej parafii. [30](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=700)
 
-**9 VI 1858** — Prośba o pieniądze na kościół. [32](https://www.digitale-sammlungen.de/de/view/bsb10692253?page=312)
+**9 VI 1858** — Prośba o pieniądze na kościół. [33](https://www.digitale-sammlungen.de/de/view/bsb10692253?page=312)
 
-**6 XI 1859** — Poświęcenie kościoła ewangelickiego. [33](https://www.digitale-sammlungen.de/de/view/bsb10448395?page=26)
+**6 XI 1859** — Poświęcenie kościoła ewangelickiego. [34](https://www.digitale-sammlungen.de/de/view/bsb10448395?page=26)
 
-**10 VII 1862** — Znika Theophila Kalkstein-Oslowski. [34](https://www.digitale-sammlungen.de/de/view/bsb10687615?page=249)
+**10 VII 1862** — Znika Theophila Kalkstein-Oslowski. [35](https://www.digitale-sammlungen.de/de/view/bsb10687615?page=249)
 
-**1866** — Nagroda dla nauczyciela głuchoniemych dzieci. [36](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=155)
+**1866** — Nagroda dla nauczyciela głuchoniemych dzieci. [37](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=155)
 
 **1871** — W grobie nad Brdą znaleziono większą urnę z twarzą. [12](https://www.digitale-sammlungen.de/de/view/bsb11353259?page=179)
 
-**11 IX 1886** — Wyrok w sprawie dwojga staruszków. [40](https://www.digitale-sammlungen.de/de/view/bsb11585163?page=49)
+**11 IX 1886** — Wyrok w sprawie dwojga staruszków. [41](https://www.digitale-sammlungen.de/de/view/bsb11585163?page=49)
 
-**1887** — 161 uczniów i dwóch nauczycieli. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+**1887** — 161 uczniów i dwóch nauczycieli. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
-**26 IX 1894** — Otwarcie domu dla konfirmantów i sierot. [42](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=91)
+**26 IX 1894** — Otwarcie domu dla konfirmantów i sierot. [43](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=91)
 
-**4 IV 1895** — Bójka w karczmie, ginie Franz Jazdzewski. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n4/mode/1up)
+**4 IV 1895** — Bójka w karczmie, ginie Franz Jazdzewski. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n4/mode/1up)
 
-**XI 1895** — Kościoły w całej prowincji mają zbierać na dom w Sąpolnie. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4)
+**XI 1895** — Kościoły w całej prowincji mają zbierać na dom w Sąpolnie. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4)
 
-**30 XII 1896** — Pastor prosi o wózek. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up)
+**30 XII 1896** — Pastor prosi o wózek. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up)
 
-**I 1897** — Pali się plebania. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up)
+**I 1897** — Pali się plebania. [49](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up)
 
-**XII 1897** — Proces o zalane łąki. [49](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_305_264846/page/n4/mode/1up)
+**1 X 1897** — Ewangelicy ze Swornegaci mają przejść do parafii w Sąpolnie. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n4)
 
-**25 VII 1899** — Płonie gospoda Hinza. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1)
+**XII 1897** — Proces o zalane łąki. [50](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_305_264846/page/n4/mode/1up)
 
-**X 1901** — Krawiec Zuleck zdemaskowany. [51](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
+**25 VII 1899** — Płonie gospoda Hinza. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1)
 
-**1902** — Rusza kolej. [55](https://de.wikipedia.org/wiki/Przechlewo)
+**X 1901** — Krawiec Zuleck zdemaskowany. [52](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
 
-**1903** — Dom dla konfirmantów ma być większy. [87](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
+**1902** — Rusza kolej. [56](https://de.wikipedia.org/wiki/Przechlewo)
 
-**21 V 1905** — W pociągu do Człuchowa łapią fałszywego detektywa. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
+**1903** — Dom dla konfirmantów ma być większy. [88](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
 
-**I 1912** — W domu dla konfirmantów i sierot mieszka 56 dzieci. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1)
+**21 V 1905** — W pociągu do Człuchowa łapią fałszywego detektywa. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
 
-**I 1914** — Rupp dostaje odznakę za długą służbę w majątku. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5)
+**I 1912** — W domu dla konfirmantów i sierot mieszka 56 dzieci. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1)
 
-**1914–1919** — Listy strat z wojny. Przy 31 nazwiskach słowo „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
+**1912** — Dzieci zebrały dla domu w Sąpolnie 26 000 marek. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1)
 
-**28 VI 1919** — Traktat zostawia wieś w Niemczech. [58](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
+**I 1914** — Rupp dostaje odznakę za długą służbę w majątku. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5)
 
-**1924** — Bajka z Sąpolna ukazuje się drukiem. [79](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+**1914–1919** — Listy strat z wojny. Przy 31 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
+
+**28 VI 1919** — Traktat zostawia wieś w Niemczech. [59](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
+
+**1924** — Bajka z Sąpolna ukazuje się drukiem. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 **1928** — Podział dworu, przyjeżdżają osadnicy z Nadrenii. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
-**VI 1930** — Polski samolot trzy razy nad wsią. [61](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
+**VI 1930** — Polski samolot trzy razy nad wsią. [62](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
 
 **6 V 1934** — Poświęcenie nowego kościoła katolickiego. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
-**27 I 1940** — Ksiądz Skierka dostaje Swornegacie. [85](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49)
+**27 I 1940** — Ksiądz Skierka dostaje Swornegacie. [86](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49)
 
-**25 V 1945** — Pierwsza szkoła w powiecie po wojnie. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+**II 1945** — Esesmani pędzą przez śnieg do Sąpolna więźniów z Dziemian. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68175)
 
-**IX 1947** — 134 rodziny polskie i pięć ukraińskich. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**25 V 1945** — Pierwsza szkoła w powiecie po wojnie. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
-**VIII 1953** — Kajakiem przepływa tędy ksiądz Karol Wojtyła. [76](https://biogram.jp2online.pl/en/life-of-john-paul-ii/)
+**IX 1947** — 134 rodziny polskie i pięć ukraińskich. [65](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**1953** — Wojsko zabiera ziemię pod lotnisko. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551)
+**VIII 1953** — Kajakiem przepływa tędy ksiądz Karol Wojtyła. [77](https://biogram.jp2online.pl/en/life-of-john-paul-ii/)
 
-**II 1966** — Młodzież wygrywa konkurs wojewódzki. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141)
+**1953** — Wojsko zabiera ziemię pod lotnisko. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551)
+
+**II 1966** — Młodzież wygrywa konkurs wojewódzki. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141)
+
+**V 1969** — Gazeta pisze o 32 nowych budynkach gospodarskich i 12 domach. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69855)
 
 **1980** — Rozbiórka kościoła ewangelickiego. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
-**1981** — Stary młyn znowu pracuje. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630)
+**1981** — Stary młyn znowu pracuje. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630)
 
-**XI 2005** — Przetarg na lotnisko wygrywa hodowca koni. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
+**II 2002** — Stacja Sąpolno Człuchowskie na rysunku w piśmie dla kobiet. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
-**2006** — Odchodzi sołtys Józef Ginter. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635)
+**XI 2005** — Przetarg na lotnisko wygrywa hodowca koni. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
+
+**2006** — Odchodzi sołtys Józef Ginter. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635)
 
 ## Liczby, nazwy, osoby
 
@@ -483,14 +527,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1818 | 126 | 28 domów. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html) |
-| 1867 | 504 | Wieś 314, dwór 190. [37](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1871 | 507 | Wieś 331, dwór 176. [37](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1885 | 548 | Wieś 336, dwór 212. [38](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
-| 1895 | 568 | Wieś 336, dwór 232. [45](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
-| 1905 | 591 | Wieś 333, dwór 258. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
-| 1910 | 629 | Wieś 315, dwór 314. [57](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
-| 1933 | 979 | Po podziale dworu i dołączeniu Ulrichsdorf. [60](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
-| 1939 | 1011 | [60](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1867 | 504 | Wieś 314, dwór 190. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 507 | Wieś 331, dwór 176. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1885 | 548 | Wieś 336, dwór 212. [39](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 568 | Wieś 336, dwór 232. [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 591 | Wieś 333, dwór 258. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
+| 1910 | 629 | Wieś 315, dwór 314. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1933 | 979 | Po podziale dworu i dołączeniu Ulrichsdorf. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
+| 1939 | 1011 | [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2007 | 707 | [3](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno-cmentarz.html) |
 | 2021 | 710 | Spis powszechny. [1](https://pl.wikipedia.org/wiki/S%C4%85polno) |
 
@@ -544,9 +588,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 Szukaj zestawu *Sampohl, Kreis Schlochau*. Uważaj na Sępólno Krajeńskie, po niemiecku Zempelburg. W starych polskich pismach są też formy Sampoln, Szampolin i Sompolna. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up) [21](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-Wieś miała własny urząd stanu cywilnego (*Standesamt Sampohl*) i własną parafię ewangelicką. Katolicy należeli do Konarzyn, a po 1920 roku do Przechlewa. [57](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
+Wieś miała własny urząd stanu cywilnego (*Standesamt Sampohl*) i własną parafię ewangelicką. Katolicy należeli do Konarzyn, a po 1920 roku do Przechlewa. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [80](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [81](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -566,7 +610,7 @@ Od 1617 do 1920 roku tu był kościół parafialny katolików z Sąpolna. Pote
 
 ### Przechlewo (Prechlau)
 
-Stąd wracali młodzi po komisji wojskowej w 1895 roku. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n4/mode/1up)
+Stąd wracali młodzi po komisji wojskowej w 1895 roku. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n4/mode/1up)
 
 ### Dąbrowa (Damerau)
 
@@ -578,7 +622,7 @@ W 1570 roku należała do parafii w Sąpolnie. [17](https://archive.org/detai
 
 ### Zychce (Sichts)
 
-W 1887 roku miała własną szkołę. Jej patronem był właściciel Sąpolna. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+W 1887 roku miała własną szkołę. Jej patronem był właściciel Sąpolna. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
 ### Giemły (Gemel)
 
@@ -596,7 +640,7 @@ Mapa z lat trzydziestych i czterdziestych. Zaczynamy przy torach, idziemy prze
 
 ### Przystanek (Bf. Sampohl)
 
-W 1901 roku kolej szukała firmy, która go zbuduje. [53](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
+W 1901 roku kolej szukała firmy, która go zbuduje. [54](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
 
 ### Nad Lipczynką (Lepczin)
 
@@ -622,11 +666,11 @@ Most kolejowy. Brda płynie stąd na północ, pod wieś, a potem skręca ku Ko
 
 Sąpolno, bis 1945 Sampohl, liegt an der Brahe, östlich von Prechlau. 1326 verlieh Hochmeister Werner von Orseln dem „getreuen Myroslaus“ und seinen Brüdern die Güter Sampohl und Konarzyn, die schon ihre Vorfahren besessen hatten. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Hier wurden zwei Gesichtsurnen gefunden. [12](https://www.digitale-sammlungen.de/de/view/bsb11353259?page=179)
 
-1859 wurde die evangelische Kirche geweiht. [33](https://www.digitale-sammlungen.de/de/view/bsb10448395?page=26) Pfarrer Endemann leitete ein Konfirmanden- und Waisenhaus. Am 30. Dezember 1896 fragte er in der Zeitung: „Wer schenkt uns einen fahrbaren Krankenstuhl?“ [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up) 1901 unterrichtete dort zweieinhalb Wochen lang ein Zuschneider, der sich als Theologe ausgegeben hatte. [51](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506) Nach der Aufteilung des Gutes 1928 kamen vor allem Siedler aus dem Rheinland. So wurde hier rheinischer Karneval gefeiert. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+1859 wurde die evangelische Kirche geweiht. [34](https://www.digitale-sammlungen.de/de/view/bsb10448395?page=26) Pfarrer Endemann leitete ein Konfirmanden- und Waisenhaus. Am 30. Dezember 1896 fragte er in der Zeitung: „Wer schenkt uns einen fahrbaren Krankenstuhl?“ [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up) 1901 unterrichtete dort zweieinhalb Wochen lang ein Zuschneider, der sich als Theologe ausgegeben hatte. [52](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506) Nach der Aufteilung des Gutes 1928 kamen vor allem Siedler aus dem Rheinland. So wurde hier rheinischer Karneval gefeiert. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
-Einwohner (Dorf und Gut): 507 im Jahr 1871, 629 im Jahr 1910, 1011 im Jahr 1939. [37](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [57](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [60](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Einwohner (Dorf und Gut): 507 im Jahr 1871, 629 im Jahr 1910, 1011 im Jahr 1939. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
-Zur Familienforschung: Standesamt und evangelische Pfarrei Sampohl, katholische Pfarrei Konarzyn, nach 1920 Prechlau. Über das Jahr 1945 fehlen uns Berichte. [57](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
+Zur Familienforschung: Standesamt und evangelische Pfarrei Sampohl, katholische Pfarrei Konarzyn, nach 1920 Prechlau. Über das Jahr 1945 fehlen uns Berichte. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
 ## Źródła i opracowania
 
@@ -722,215 +766,242 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 30. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1846, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=700) · DE  
    Obraz 700: przetarg na kościół, plebanię, stajnię, wygódkę, studnię i płoty, 2 X 1846; termin 2 XII 1846. — Odczyt ze skanu · XII 2026
 
-31. [Verhandlungen der Zweiten Kammer, sprawozdanie komisji petycji, 4 I 1850](https://www.digitale-sammlungen.de/de/view/bsb10517736?page=29) · DE  
+31. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=527) · DE  
+   Obraz 527: Johann Carl Lebrecht Sperling pastorem w Sampohl. — Tekst rozpoznany maszynowo · XII 2026
+
+32. [Verhandlungen der Zweiten Kammer, sprawozdanie komisji petycji, 4 I 1850](https://www.digitale-sammlungen.de/de/view/bsb10517736?page=29) · DE  
    Obraz 29: pastor Sperling prosi o szkołę w Heidemühl; początek petycji obejrzany na wycinku, reszta z tekstu maszynowego. — Tekst rozpoznany maszynowo · XII 2026
 
-32. [Protestantische Kirchenzeitung, Berlin 1858](https://www.digitale-sammlungen.de/de/view/bsb10692253?page=312) · DE  
+33. [Protestantische Kirchenzeitung, Berlin 1858](https://www.digitale-sammlungen.de/de/view/bsb10692253?page=312) · DE  
    Szp. 599–600 (obraz 312), „Sampohl. Bitte.”, 9 VI 1858: 24 miejscowości, 1697 ewangelików, brakuje 2000 talarów. — Odczyt ze skanu · XII 2026
 
-33. [Bericht über die Hauptversammlung des Evangelischen Vereins der Gustav-Adolf-Stiftung, 1860](https://www.digitale-sammlungen.de/de/view/bsb10448395?page=26) · DE  
+34. [Bericht über die Hauptversammlung des Evangelischen Vereins der Gustav-Adolf-Stiftung, 1860](https://www.digitale-sammlungen.de/de/view/bsb10448395?page=26) · DE  
    Obraz 26: kościół w Sampohl poświęcony 6 XI 1859 r. — Odczyt ze skanu · XII 2026
 
-34. [Preußisches Zentral-Polizei-Blatt, t. 44, 1862](https://www.digitale-sammlungen.de/de/view/bsb10687615?page=249) · DE  
+35. [Preußisches Zentral-Polizei-Blatt, t. 44, 1862](https://www.digitale-sammlungen.de/de/view/bsb10687615?page=249) · DE  
    S. 247 (obraz 249), nr 34: zaginiona dziewięcioletnia Theophila Kalkstein-Oslowski, Schlochau 18 VII 1862. — Odczyt ze skanu · XII 2026
 
-35. [Königlich Preußischer Staats-Anzeiger, 12 III 1864, wykaz darów dla wojska](https://www.digitale-sammlungen.de/de/view/bsb10486484?page=644) · DE  
+36. [Königlich Preußischer Staats-Anzeiger, 12 III 1864, wykaz darów dla wojska](https://www.digitale-sammlungen.de/de/view/bsb10486484?page=644) · DE  
    Obraz 644, poz. 1311: G. A. W. Hacken z Sampohl koło Prechlau, sześć par pończoch. — Odczyt ze skanu · XII 2026
 
-36. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1866](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=155) · DE  
+37. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1866](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=155) · DE  
    Obraz 155: nagroda dla nauczyciela Weidemanna za naukę dzieci głuchoniemych, 13 V 1866. — Odczyt ze skanu · XII 2026
 
-37. [Die Gemeinden und Gutsbezirke des Preussischen Staates, t. 1, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+38. [Die Gemeinden und Gutsbezirke des Preussischen Staates, t. 1, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    Obrazy 500–501 (wieś) i 504–505 (dobra): domy, wyznania, umiejętność czytania, głuchoniemi; także liczby z 1867 r. — Odczyt ze skanu · XII 2026
 
-38. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+39. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
    Obrazy 174–175, nr 71 (wieś) i 178–179, nr 132 (dobra). — Odczyt ze skanu · XII 2026
 
-39. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886, obwieszczenie poczty z Bydgoszczy, 7 VIII 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) · DE  
+40. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886, obwieszczenie poczty z Bydgoszczy, 7 VIII 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) · DE  
    Obraz 434: urząd telegraficzny przy agencji pocztowej w Sampohl od 10 VIII 1886. — Odczyt ze skanu · XII 2026
 
-40. [Entscheidungen des Bundesamtes für das Heimatwesen, z. 19, 1886/87, sprawa „Sampohl ./. Kelpin”, 11 IX 1886](https://www.digitale-sammlungen.de/de/view/bsb11585163?page=49) · DE  
+41. [Entscheidungen des Bundesamtes für das Heimatwesen, z. 19, 1886/87, sprawa „Sampohl ./. Kelpin”, 11 IX 1886](https://www.digitale-sammlungen.de/de/view/bsb11585163?page=49) · DE  
    Obrazy 49–50 (pierwszy obejrzany): kto ma utrzymywać robotnika lat 78 i jego żonę lat 73. — Odczyt ze skanu · XII 2026
 
-41. [Neues Münchener Tagblatt, IX 1892, doniesienia o burzach](https://www.digitale-sammlungen.de/de/view/bsb11457756?page=268) · DE  
+42. [Neues Münchener Tagblatt, IX 1892, doniesienia o burzach](https://www.digitale-sammlungen.de/de/view/bsb11457756?page=268) · DE  
    Obraz 268: w Sampohl piorun zabił siedemnastoletniego pasterza. — Tekst rozpoznany maszynowo · XII 2026
 
-42. [Bericht über die Hauptversammlung des Evangelischen Vereins der Gustav-Adolf-Stiftung, 1895](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=91) · DE  
+43. [Bericht über die Hauptversammlung des Evangelischen Vereins der Gustav-Adolf-Stiftung, 1895](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=91) · DE  
    Obraz 91: poświęcenie domu dla konfirmantów i sierot, 26 IX 1894. — Tekst rozpoznany maszynowo · XII 2026
 
-43. [Der Gesellige (Grudziądz), nr 204, VIII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273) · DE  
+44. [Der Gesellige (Grudziądz), nr 204, VIII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273) · DE  
    Sprostowanie wójta obwodu: ulotki socjaldemokratów w Konarzynach, Sampohl i Prechlau, ostrzeżenia z ambon, setki robotników w drodze do Prechlau. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Der Gesellige (Grudziądz), nr 142, 20 VI 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n4/mode/1up) · DE  
+45. [Der Gesellige (Grudziądz), nr 142, 20 VI 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n4/mode/1up) · DE  
    Rozprawa o zabójstwo Franza Jazdzewskiego w karczmie w Sampohl, 4 IV 1895 (obrazy n4–n5). — Odczyt ze skanu · XII 2026
 
-45. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+46. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
    Obrazy 174–175, nr 71 (wieś) i 178–179, nr 132 (dobra). — Odczyt ze skanu · XII 2026
 
-46. [Der Gesellige (Grudziądz), nr 100, IV 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_100_257651) · DE  
+47. [Der Gesellige (Grudziądz), nr 100, IV 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_100_257651) · DE  
    Nadprezydent v. Goßler zwiedza zakłady w Sampohl 26 IV 1896: 9 konfirmantek, 12 sierot, śpiew na dwa głosy. — Tekst rozpoznany maszynowo · XII 2026
 
-47. [Der Gesellige (Grudziądz), nr 305, 30 XII 1896, ogłoszenie nr 4770](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up) · DE  
+48. [Der Gesellige (Grudziądz), nr 305, 30 XII 1896, ogłoszenie nr 4770](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up) · DE  
    Pastor G. Endemann prosi o wózek dla trzydziestopięciolatka, który od urodzenia nie wstał z łóżka. — Odczyt ze skanu · XII 2026
 
-48. [Der Gesellige (Grudziądz), nr 19, I 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up) · DE  
+49. [Der Gesellige (Grudziądz), nr 19, I 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up) · DE  
    Korespondencja ze Schlochau z 21 I 1897: plebania spłonęła około trzeciej w nocy. — Odczyt ze skanu · XII 2026
 
-49. [Der Gesellige (Grudziądz), nr 305, 30 XII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_305_264846/page/n4/mode/1up) · DE  
+50. [Der Gesellige (Grudziądz), nr 305, 30 XII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_305_264846/page/n4/mode/1up) · DE  
    Proces 38 właścicieli z fiskusem o jaz na Brdzie w Mühlhof: cofka do Sampohl, zalane łąki. Początek artykułu obejrzany, dalej tekst maszynowy. — Odczyt ze skanu · XII 2026
 
-50. [Der grosse Staubfall vom 9. bis 12. März 1901 in Nordafrika, Süd- und Mitteleuropa, 1901](https://www.digitale-sammlungen.de/de/view/bsb12059894?page=33) · DE  
+51. [Der grosse Staubfall vom 9. bis 12. März 1901 in Nordafrika, Süd- und Mitteleuropa, 1901](https://www.digitale-sammlungen.de/de/view/bsb12059894?page=33) · DE  
    Obraz 33: w Sampohl pył widziano 11 III 1901 między trzecią a piątą po południu. — Tekst rozpoznany maszynowo · XII 2026
 
-51. [Neuer Anzeiger (Ichenhausen), jesień 1901](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506) · DE  
+52. [Neuer Anzeiger (Ichenhausen), jesień 1901](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506) · DE  
    Obraz 506: krawiec Zuleck z Wernigerode przez dwa i pół tygodnia uczy konfirmantów jako teolog. — Odczyt ze skanu · XII 2026
 
-52. [Thorner Zeitung, nr 256, 31 X 1901](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77521192) · DE  
+53. [Thorner Zeitung, nr 256, 31 X 1901](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77521192) · DE  
    Ta sama sprawa z Torunia: kandydat ma około 21 lat, zatrzymany w Kl. Konarczyn. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Zentralblatt der Bauverwaltung, Anzeiger, r. 21, X 1901](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) · DE  
+54. [Zentralblatt der Bauverwaltung, Anzeiger, r. 21, X 1901](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) · DE  
    Obraz 1762: budynki na przystankach Sampohl, Prechlau i Neuguth, oferty do 5 XI 1901. — Odczyt ze skanu · XII 2026
 
-54. [„Thorner Ostdeutsche Zeitung”, 24 VIII 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) · DE  
+55. [„Thorner Ostdeutsche Zeitung”, 24 VIII 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) · DE  
    Od 1 IX 1902 otwarty odcinek Schlochau–Zechlau, na razie tylko dla ładunków wagonowych. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Przechlewo, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Przechlewo) · DE  
+56. [Przechlewo, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Przechlewo) · DE  
    Linia Schlochau–Reinfeld otwarta w 1902 r., stacje w kolejności: Ulrichsdorf, Sampohl, Prechlau, Neuguth, Neubraa; pociągi osobowe do 1991 r. — Opracowanie wtórne · odczyt XII 2026
 
-56. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
+57. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
    S. 114–117, nr 74 (wieś, n69) i 134 (dobra, n70): wyznania, język, parafie. — Odczyt ze skanu · XII 2026
 
-57. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+58. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
    S. 54–57, nr 74 i 134 (n63–n66): domy, język, wyznania, parafie, urzędy. — Odczyt ze skanu · XII 2026
 
-58. [L’Indépendance Polonaise (Paryż), 28 VI 1919](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) · FR  
+59. [L’Indépendance Polonaise (Paryż), 28 VI 1919](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) · FR  
    S. 9: art. 27 traktatu po francusku, Konarzyny dla Polski, Sampohl dla Niemiec. Na s. 8 mapa granicy. — Odczyt ze skanu · XII 2026
 
-59. [Spis szkół ludowych w Prusach, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up) · DE  
+60. [Spis szkół ludowych w Prusach, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up) · DE  
    S. 77: szkoła symultanna w Sampohl, trzy klasy, 112 dzieci, dwaj nauczyciele, ewangelik i katolik. — Odczyt ze skanu · XII 2026
 
-60. [M. Rademacher, wykaz gmin powiatu Schlochau, kopia w serwisie Eirenicon](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+61. [M. Rademacher, wykaz gmin powiatu Schlochau, kopia w serwisie Eirenicon](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Ludność gminy 1925, 1933 i 1939. — Opracowanie wtórne · odczyt XII 2026
 
-61. [Coburger Zeitung, 21 VI 1930](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131) · DE  
+62. [Coburger Zeitung, 21 VI 1930](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131) · DE  
    Obraz 1131: polski samolot trzy razy nad Sampohl w środę rano, depesza z Piły. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Reichs-Telefonbuch, 1942, centrala Prechlau](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
+63. [Reichs-Telefonbuch, 1942, centrala Prechlau](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
    Numery w Sampohl: młyn wodny Fischera, karczma Radela, Landjahrlager, plebania, towarzystwo gorzelnicze, burmistrz Kottwitz. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Dziennik Bałtycki (dodatek regionalny), 15 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) · PL  
+64. [Dziennik Bałtycki (dodatek regionalny), 15 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) · PL  
    Pierwsza szkoła w powiecie w Sąpolnie, 25 V 1945, Ludwika Tesmer; wójt Stefan Zblewski. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [R. Drozd, Ludność ukraińska na Ziemiach Odzyskanych, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+65. [R. Drozd, Ludność ukraińska na Ziemiach Odzyskanych, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236–237: Sąpolno, stan 14 IX 1947: 134 rodziny polskie, 5 ukraińskich. — Opracowanie wtórne · odczyt XII 2026
 
-65. [Szczeciński Dziennik Wojewódzki, 1947, nr 5](https://polona.pl/preview/6b1ef635-ed90-4285-bfc4-c1188c773a69) · PL  
+66. [Szczeciński Dziennik Wojewódzki, 1947, nr 5](https://polona.pl/preview/6b1ef635-ed90-4285-bfc4-c1188c773a69) · PL  
    Wykaz majątków opuszczonych (s. 59 egzemplarza): „Fischer Willi, Sampol – młyn”. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [Dziennik Człuchowski, 9 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) · PL  
+67. [Dziennik Człuchowski, 9 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) · PL  
    Osadnik, któremu w 1953 r. zabrano ziemię „na potrzeby wojska”; akty nadania z 1 XII 1961. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [Dziennik Człuchowski, 18 III 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774) · PL  
+68. [Dziennik Człuchowski, 18 III 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774) · PL  
    Lotnisko: asfalt z lat 1972–1973, kilka lądowań, gość z Niemiec wzięty za szpiega, kradzieże, plany firmy. — Tekst rozpoznany maszynowo · XII 2026
 
-68. [Dziennik Człuchowski, 10 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965) · PL  
+69. [Dziennik Człuchowski, 10 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965) · PL  
    „Nie wiatraki ale konie”: lotnisko kupuje miejscowy hodowca. — Tekst rozpoznany maszynowo · XII 2026
 
-69. [Głos Słupski, nr 34, 9 II 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141) · PL  
+70. [Głos Słupski, nr 34, 9 II 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141) · PL  
    Zespół ZMW z Sąpolna pierwszy w konkursie: proporczyk, piłka do siatkówki, siatka. — Tekst rozpoznany maszynowo · XII 2026
 
-70. [Dziennik Człuchowski, 25 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630) · PL  
+71. [Dziennik Człuchowski, 25 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630) · PL  
    Andrzej Szwedowski, stary młyn uruchomiony w 1981 r., piekarnia „Rogalik”. — Tekst rozpoznany maszynowo · XII 2026
 
-71. [Dziennik Człuchowski, 29 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635) · PL  
+72. [Dziennik Człuchowski, 29 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635) · PL  
    Sołtys odchodzi z powodu mostu na Lipczynce; mieszkańcy: „Zostań – Józek”. — Tekst rozpoznany maszynowo · XII 2026
 
-72. [Dziennik Człuchowski, 16 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) · PL  
+73. [Dziennik Człuchowski, 16 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) · PL  
    Malakolog amator z Sąpolna opisał ponad sto gatunków ślimaków i małży. — Tekst rozpoznany maszynowo · XII 2026
 
-73. [Dziennik Człuchowski, 10 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) · PL  
+74. [Dziennik Człuchowski, 10 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) · PL  
    Portret wsi: 717 mieszkańców, konie zimnokrwiste, szkoła z salą z 1932 r. — Tekst rozpoznany maszynowo · XII 2026
 
-74. [Daniel Adamczyk, „Rodzina Hönig z Sampohl”, „Osorya” nr 1 (12) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-12-2024.pdf) · PL  
+75. [Daniel Adamczyk, „Rodzina Hönig z Sampohl”, „Osorya” nr 1 (12) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-12-2024.pdf) · PL  
    S. 8–10: ostatni właściciele dworu. — Opracowanie wtórne · odczyt XII 2026
 
-75. [ks. Jacek Halman, „Historia i kalendarium parafii pw. Ducha Świętego w Borowym Młynie”, cz. III, „Osorya” nr 4 (23) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) · PL  
+76. [ks. Jacek Halman, „Historia i kalendarium parafii pw. Ducha Świętego w Borowym Młynie”, cz. III, „Osorya” nr 4 (23) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) · PL  
    S. 6: spływ Karola Wojtyły z Nowej Brdy do Bydgoszczy we wrześniu 1953 roku. Biografia papieża podaje dokładniej: od 23 sierpnia do 1 września. — Opracowanie wtórne · odczyt XII 2026
 
-76. [The Life of John Paul II. A multimedia biography, rozdział „Friendships”](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) · ANG  
+77. [The Life of John Paul II. A multimedia biography, rozdział „Friendships”](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) · ANG  
    Etapy spływu Brdą od 23 sierpnia do 1 września 1953 roku. Drugi etap: jezioro Szczytno Wielkie – Sąpolno. — Opracowanie wtórne · odczyt XII 2026
 
-77. [Daniel Adamczyk, „Stanisław Myzyk”, „Osorya” nr 3 (22) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) · PL  
+78. [Daniel Adamczyk, „Stanisław Myzyk”, „Osorya” nr 3 (22) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) · PL  
    S. 1–3: sylwetka badacza ślimaków z Sąpolna. — Opracowanie wtórne · odczyt XII 2026
 
-78. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up) · DE  
+79. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up) · DE  
    S. 119, nr 30: szkoła wspólna dla wyznań, 2 klasy, 161 uczniów; Emil Dobberstein i August Krüger; patron: właściciel dóbr Honig. — Odczyt ze skanu · XII 2026
 
-79. [F. Lorentz, Teksty pomorskie (kaszubskie), z. 3, 1924](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94) · PL  
+80. [F. Lorentz, Teksty pomorskie (kaszubskie), z. 3, 1924](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94) · PL  
    S. 735, nr 908: bajka opowiedziana w Sąpolnie przez kobietę w wieku około 60 lat. — Sprawdzono na skanie · XII 2026
 
-80. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+81. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-81. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
+82. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
    Volkssturm powiatu Schlochau: Bernhard Zoppa, ur. 23 V 1893, Sampohl, bez daty i miejsca. — Odczyt ze skanu · XII 2026
 
-82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1889](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n69) · DE  
+83. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1889](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n69) · DE  
    S. 70: maturzyści, 19 września 1888 oraz 19 i 20 marca 1889. — Odczyt ze skanu · XII 2026
 
-83. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1865](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24) · DE  
+84. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1865](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24) · DE  
    S. 25: maturzyści, 1 sierpnia 1864, 21 marca i 31 lipca 1865. — Odczyt ze skanu · XII 2026
 
-84. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
+85. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
    S. XXXI: „Die Dorfschule zu Zampohl”. — Odczyt ze skanu · XII 2026
 
-85. [H.-J. Karp, artykuł w „Zeitschrift für Ostforschung”, 1981, s. 42, 45 i 46](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49) · DE  
+86. [H.-J. Karp, artykuł w „Zeitschrift für Ostforschung”, 1981, s. 42, 45 i 46](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49) · DE  
    Kuratus Aloys Skierka z Sąpolna przez całą wojnę obsługiwał parafię w Swornegaciach. — Odczyt ze skanu · XII 2026
 
-86. [Wykaz zakładów wychowawczych w Prusach, 1901, s. 20, nr 60](https://www.digitale-sammlungen.de/de/view/bsb12089461?page=74) · DE  
+87. [Wykaz zakładów wychowawczych w Prusach, 1901, s. 20, nr 60](https://www.digitale-sammlungen.de/de/view/bsb12089461?page=74) · DE  
    Dom dla konfirmantów i sierot w Sąpolnie: miejsca, opiekunowie, zasady. — Odczyt ze skanu · XII 2026
 
-87. [Die Christliche Welt nr 45, 5 XI 1903, szp. 1069–1070](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6) · DE  
+88. [Die Christliche Welt nr 45, 5 XI 1903, szp. 1069–1070](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6) · DE  
    Dlaczego dom w Sąpolnie ma być większy. — Odczyt ze skanu · XII 2026
 
-88. [Deutsche Obstbauzeitung, 1911, dział ogłoszeń](https://archive.org/details/DOZ1911Anzeigen) · DE  
+89. [Deutsche Obstbauzeitung, 1911, dział ogłoszeń](https://archive.org/details/DOZ1911Anzeigen) · DE  
    Pastor G. Endemann szuka ogrodnika, który będzie też wychowawcą. — Tekst rozpoznany maszynowo · XII 2026
 
-89. [Program gimnazjum w Chojnicach, 1885, s. 39](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) · DE  
+90. [Program gimnazjum w Chojnicach, 1885, s. 39](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) · DE  
    Maturzyści z lutego 1885 roku, wśród nich Georg Endemann z Sąpolna. — Odczyt ze skanu · XII 2026
 
-90. [Spis studentów uniwersytetu w Greifswaldzie, zima 1885/1886](https://www.digitale-sammlungen.de/de/view/bsb11617775?page=21) · DE  
+91. [Spis studentów uniwersytetu w Greifswaldzie, zima 1885/1886](https://www.digitale-sammlungen.de/de/view/bsb11617775?page=21) · DE  
    Georg Endemann z Sąpolna studiuje teologię. — Odczyt ze skanu · XII 2026
 
-91. [Tygodnik „Daheim”, 1899, dział ogłoszeń](https://www.digitale-sammlungen.de/de/view/bsb12020088?page=1260) · DE  
+92. [Tygodnik „Daheim”, 1899, dział ogłoszeń](https://www.digitale-sammlungen.de/de/view/bsb12020088?page=1260) · DE  
    Pastor G. Endemann szuka wychowawczyni do trojga dzieci. — Odczyt ze skanu · XII 2026
 
-92. [Thorner Zeitung, 25 V 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1) · DE  
+93. [Thorner Zeitung, 25 V 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1) · DE  
    Wiadomość z Człuchowa z 23 maja: telegram z Berlina, fałszywy detektyw w Przechlewie, zatrzymanie w pociągu. — Odczyt ze skanu · XII 2026
 
-93. [Thorner Zeitung, 12 VII 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549603/page/n1) · DE  
+94. [Thorner Zeitung, 12 VII 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549603/page/n1) · DE  
    Wiadomość z Chojnic z 10 lipca: wyrok na Konstantina Zarembę. — Odczyt ze skanu · XII 2026
 
-94. [„Der Gesellige”, Grudziądz, nr 260, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4) · DE  
+95. [„Der Gesellige”, Grudziądz, nr 260, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4) · DE  
    Zbiórka w kościołach na dom w Sąpolnie — Odczyt ze skanu · XII 2026
 
-95. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+96. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
-96. [„Der Gesellige”, Grudziądz, nr 176, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1) · DE  
+97. [„Der Gesellige”, Grudziądz, nr 176, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 27 lipca: spłonęła gospoda Hinza — Odczyt ze skanu · XII 2026
 
-97. [„Die Presse”, Toruń, nr 155, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_155_165282/page/n4) · DE  
+98. [„Die Presse”, Toruń, nr 155, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_155_165282/page/n4) · DE  
    Wiadomość z 3 lipca: piorun pod Sąpolnem — Odczyt ze skanu · XII 2026
 
-98. [„Die Presse”, Toruń, nr 3, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) · DE  
+99. [„Die Presse”, Toruń, nr 3, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) · DE  
    Dary dzieci ewangelickich na dom w Sąpolnie — Odczyt ze skanu · XII 2026
 
-99. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+100. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 113 wpisów z miejscem Sampohl, Kreis Schlochau, 101 różnych nazwisk z imieniem, 31 ze słowem „tot”. Także z przekręconą nazwą, na przykład Lampohl. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
-100. [„Die Presse”, Toruń, nr 4, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5) · DE  
+101. [„Die Presse”, Toruń, nr 4, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5) · DE  
    Lista odznaczonych, wśród nich Rupp z Sąpolna — Odczyt ze skanu · XII 2026
+
+102. [Tischer, Zur Geschichte des Evangeliums in Westpreußen und Ermland, 1883](https://www.digitale-sammlungen.de/de/view/bsb11621521?page=81) · DE  
+   Duchowny w Sąpolnie od 1842 roku i pieniądze na kościół z 1859 roku — Tekst rozpoznany maszynowo · XII 2026
+
+103. [„Der Gesellige”, Grudziądz, nr 219, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n4) · DE  
+   Zapowiedź: od 1 października ewangelicy ze Swornegaci przechodzą z parafii w Chojnicach do parafii w Sąpolnie — Odczyt ze skanu · XII 2026
+
+104. [„Die Presse”, Toruń, nr 248, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) · DE  
+   Dar dzieci, 26 000 marek, na dom dla konfirmantów w „Sampohl (Westpreußen)” — Odczyt ze skanu · XII 2026
+
+105. [„Die Presse”, Toruń, nr 88, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_088_168334/page/n5) · DE  
+   Dar dzieci wręczono na zjeździe Towarzystwa Gustawa Adolfa w Poznaniu — Odczyt ze skanu · XII 2026
+
+106. [„Die Presse”, Toruń, nr 90, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_090_168336) · DE  
+   Zapowiedź zbiórki 20 kwietnia we wszystkich kościołach ewangelickich Prus Zachodnich na dom w „Sampohl, Kreis Schlochau” — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Dziennik Bałtycki, dodatek „Mierzeja”, nr 9/401 z 1 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68175) · PL  
+   Wspomnienie więźnia obozu w Dziemianach — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Głos Słupski, nr 119 (5162) z 13 V 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69855) · PL  
+   Spotkania posła z rolnikami w powiecie człuchowskim, także w Sąpolnie — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 8/173 z 22 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) · PL  
+   Notatka „Niespełnione marzenia” — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
