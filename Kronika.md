@@ -276,9 +276,9 @@ W styczniu 1914 roku gazeta wydrukowała listę odznaczonych. Był na niej Rup
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 109 wpisów z miejscem Sampohl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Lampohl. To 97 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 31 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 113 wpisów z miejscem Sampohl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Lampohl. To 101 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 31 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Albert Strei, Hermann Gutzmann, Albert Zillka. Z 1915 roku: August Selke, Paul Lenz, Richard Bonnin, Paul Jarschewski, Paul Heyer, Otto Balkow, Gustav Senger. Z 1916 roku: Paul Braun, Georg Endemann. Z 1917 roku: Max Dobberstein, Paul Braun II, Jacob Gabriel, Fritz Rupp, Franz Senger, Max Witt, Hermann Rupp, Martin Werner, Eduard Dupik. Z 1918 roku: Albert Nickel, Friedrich Masloch, Georg Dallmer, Bernard Lipinski, Leo Taudetzki, Josef Jaschewski, Hermann Papke, Franz Ziemann. Z 1919 roku: Paul Reißte, Otto Wrobbel. [99](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: Albert Strei, Hermann Gutzmann, Albert Zillka. Z 1915 roku: August Selke, Paul Lenz, Richard Bonnin, Paul Jarschewski, Paul Heyer, Otto Balkow, Gustav Senger. Z 1916 roku: Paul Braun, Georg Endemann. Z 1917 roku: Max Dobberstein, Paul Braun II, Jacob Gabriel, Fritz Rupp, Franz Senger, Max Witt, Hermann Rupp, Martin Werner, Eduard Dupik. Z 1918 roku: Albert Nickel, Friedrich Masloch, Georg Dallmer, Bernard Lipinski, Leo Taudetzki, Josef Jaschewski, Hermann Papke, Franz Ziemann. Z 1919 roku: Paul Reißte, Otto Wrobbel. Przy nazwisku Albert Zillka stoi „tot”, ale na liście z grudnia 1916 roku podano, że wrócił. Pułk jest ten sam, 61. pułk piechoty. Najpewniej przeżył. [99](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Paul Braun jest wśród nich dwa razy. Za drugim razem dodano mu rzymską dwójkę, najpewniej żeby odróżnić go od innego Paula Brauna. [99](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -927,7 +927,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Dary dzieci ewangelickich na dom w Sąpolnie — Odczyt ze skanu · XII 2026
 
 99. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks niemieckich list strat: 109 wpisów z miejscem Sampohl, Kreis Schlochau, 97 różnych nazwisk z imieniem, 31 ze słowem „tot”. Także z przekręconą nazwą, na przykład Lampohl. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 113 wpisów z miejscem Sampohl, Kreis Schlochau, 101 różnych nazwisk z imieniem, 31 ze słowem „tot”. Także z przekręconą nazwą, na przykład Lampohl. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 100. [„Die Presse”, Toruń, nr 4, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5) · DE  
    Lista odznaczonych, wśród nich Rupp z Sąpolna — Odczyt ze skanu · XII 2026
