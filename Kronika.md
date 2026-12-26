@@ -314,6 +314,14 @@ Traktat pokojowy z czerwca 1919 roku wymienia wieś z nazwy. Konarzyny miały
 
 Tekst traktatu pokojowego w gazecie wydawanej w Paryżu. [59](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
+### Kury tylko w poniedziałek
+
+W listopadzie 1920 roku niemiecki urząd ogłosił, którędy wolno przywozić drób z Polski. Jednym z przejść było Sąpolno. Ptaki wpuszczano tu tylko w poniedziałki, od dziesiątej do dwunastej. W [Nieżywięciu](https://adamzorib.github.io/niezywiec/) robiono to w piątki, a w [Wierzchowie](https://adamzorib.github.io/wierzchowo/) w środy. Przepis miał chronić przed chorobami zwierząt. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
+
+### Pół miliona marek
+
+Dom dla konfirmantów przy parafii ewangelickiej nadal szukał pomocy. Latem 1923 roku towarzystwo Gustawa Adolfa z Saksonii wybierało między trzema takimi domami na wschodzie. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJ5VS43BCHOG76V2MJ5NOKWYJXXGBP3Y?issuepage=5) Największy dar, milion marek, dostał dom na Górnym Śląsku. Sąpolno dostało pół miliona. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SKN4CXZKX7VGPHRPQ7ZBBB6CGNUU3IJZ?issuepage=5) To było mniej, niż się wydaje. Był rok wielkiej inflacji i pieniądze szybko traciły wartość.
+
 ### Razem
 
 W 1927 roku do szkoły chodziło 112 dzieci: 78 katolickich i 34 ewangelickie. Miały trzy klasy i dwóch nauczycieli, każdy innego wyznania. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up) W Przechlewie szkoły były osobne. W 1932 roku Sąpolno dostało nową szkołę z salą gimnastyczną. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644)
@@ -330,6 +338,24 @@ W 1928 roku dwór kupiła spółka i podzieliła na 37 gospodarstw chłopskic
 
 Okolica Sąpolna z lotu, październik 1940 roku. Długie, wąskie pasy to pola z podziału dworu. Bundesarchiv, Bild 196-02170, autor nieznany, CC BY-SA 3.0 de. [8](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02170,_Sampohl.jpg)
 
+### Mistrz młynarski
+
+W sierpniu 1929 roku gazeta wydrukowała listę nowych mistrzów młynarskich. Był na niej Willi Fischer z Sąpolna, uczeń szkoły młynarskiej w Dippoldiswalde w Saksonii. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JWGNC6YUXGOJAXPVFUCKKOCOTNPWOXHP?issuepage=1) W 1947 roku młyn Williego Fischera był na liście majątków przejętych przez państwo. [66](https://polona.pl/preview/6b1ef635-ed90-4285-bfc4-c1188c773a69) To najpewniej ten sam człowiek.
+
+### Osiemnastu z południa
+
+Osadników szukano nie tylko w Nadrenii. W grudniu 1929 roku organizacja Caritas ze Stuttgartu ogłosiła, że w Sąpolnie powstanie pierwsza wieś katolików ze Szwabii. Domy miały być gotowe do lipca. Za 50–60 mórg, czyli około 15 hektarów, trzeba było od razu wpłacić około 4000 marek. Resztę spłacało się co roku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EZMZL5OODVCKY5FI6A2VPJXWJXTHFBMF?issuepage=3)
+
+Od 22 do 26 marca 1930 roku jechało na wschód osiemnastu rolników z południa Niemiec. Prowadził ich doktor J. Mayer. Obejrzeli [Barkowo](https://adamzorib.github.io/barkowo/#wycieczka1930), [Bińcze](https://adamzorib.github.io/bincze/#osadnicy29) i najdokładniej Sąpolno. Według gazety mniej więcej połowa od razu kupiła tu ziemię. Ta sama notatka zapraszała na następne wyjazdy. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TZSA7SRZC4LBLSJ6E64ATQ4WCJ5GWWL?issuepage=3) W maju inna gazeta pisała już prawie o tuzinie. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VKL5D7K3SYIJ6ORORPNJRMHKGUZHNUOQ?issuepage=9)
+
+![Osiemnastu rolników](assets/u_szwabi1930.webp)
+
+Notatka o wyjeździe rolników z południa Niemiec. Sampohl to Sąpolno. 5 kwietnia 1930 roku. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TZSA7SRZC4LBLSJ6E64ATQ4WCJ5GWWL?issuepage=3)
+
+Zachęcano też w Westfalii. W grudniu 1929 roku gazeta z Beckum chwaliła ziemię dobrą pod pszenicę i buraki oraz „cudownie położone jeziora”. Pomyliła się za to z kościołem. Miał być w „miasteczku Sąpolno”, sześć kilometrów od Sąpolna. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WBFJMENYKAL3BYKL6W23KMZV4PMHOL3Z?issuepage=6) Chodziło o [Przechlewo](https://adamzorib.github.io/przechlewo/). Inna gazeta podała, że kościół katolicki jest tam, sześć kilometrów dalej. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) Redakcja dodała w nawiasie, żeby najpierw zapytać w urzędzie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WBFJMENYKAL3BYKL6W23KMZV4PMHOL3Z?issuepage=6)
+
+Największe gospodarstwa miały mieć do 120 mórg, a działki robotników 6–8 mórg. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) W czerwcu 1930 roku za zwykłe gospodarstwo trzeba było od razu wpłacić już 6000–7000 marek. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55RC55ZBPGYIABC3PFCONIRCR255ZXXW?issuepage=8) Ilu Szwabów zostało, nie wiemy. Nazwa wsi wraca za to w rodzinnych ogłoszeniach w gazecie z Oldenburga. W październiku 1944 roku jedna rodzina podała, że mszę za poległego żołnierza odprawiono w Sąpolnie. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6ZZHDTIRLJS3H4JZMT3QPMURZLFQ4GZ?issuepage=4) Pod koniec marca 1945 roku inna rodzina z Sąpolna była już w Steinfeld w Oldenburgu. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDYR7WNCZNXVNFXHVB6FCRCKFDGXWR3J?issuepage=2) Najpewniej uciekła przed frontem.
+
 ### Trzy razy
 
 W czerwcu 1930 roku niemiecka gazeta doniosła o polskim samolocie. W środę przed południem przeleciał nad wsią, zawrócił do granicy i wrócił. Trzy razy. [62](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
@@ -337,6 +363,16 @@ W czerwcu 1930 roku niemiecka gazeta doniosła o polskim samolocie. W środ�
 ### Znowu Wawrzyniec
 
 6 maja 1934 roku poświęcono nowy kościół katolicki. Jego patronem został święty Wawrzyniec, tak jak w dawnym kościele. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html) [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464) [4](https://polona.pl/preview/4e93dac3-bdd9-4257-904d-fbe00ca51ec2) Kościół stoi do dziś.
+
+### Dziewczyny z miast
+
+W kwietniu 1936 roku do Sąpolna miało przyjechać sześćdziesiąt dziewcząt, po dwadzieścia z Bielefeldu, Paderborn i Harburga. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JVLNYJZPMDONTTQW64NGTDIAPVU3Q5LT?issuepage=5) Czekał je „Landjahr”, czyli „rok na wsi”. Państwo nazistowskie wysyłało tak do obozów dzieci z miast, które skończyły szkołę. Kogo powołano, ten musiał jechać. W obozach uczono też nazistowskiej polityki. [126](https://de.wikipedia.org/wiki/Landjahr) Kierowniczka prowadziła obóz już trzeci raz, więc najpewniej działał od 1934 roku. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JVLNYJZPMDONTTQW64NGTDIAPVU3Q5LT?issuepage=5)
+
+Gazeta należała do partii nazistowskiej i to była jej propaganda. Obiecywała rodzicom „lekką pracę” i „najpiękniejsze koleżeństwo”. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JVLNYJZPMDONTTQW64NGTDIAPVU3Q5LT?issuepage=5) Jak było naprawdę, nie wiemy. Obóz ze spisu telefonów z 1942 roku to najpewniej to samo miejsce. [63](https://archive.org/details/rtb-1-aach-berlichingen)
+
+### Firma dla pszczelarzy
+
+W maju 1941 roku do rejestru w Człuchowie wpisano firmę „Bienen-Gehrke” z Sąpolna. „Bienen” to pszczoły. Kupiec Walter Gehrke robił i sprzedawał sprzęt dla pszczelarzy. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZWWTKHOCQYXNOWD6FE5A3ESDYOUP3WIO?issuepage=26)
 
 ### Kto miał telefon
 
@@ -494,15 +530,27 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 VI 1919** — Traktat zostawia wieś w Niemczech. [59](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
+**XI 1920** — Drób z Polski wolno tu przywozić tylko w poniedziałki. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
+
+**VII 1923** — Dom dla konfirmantów dostaje pół miliona marek w czasie inflacji. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SKN4CXZKX7VGPHRPQ7ZBBB6CGNUU3IJZ?issuepage=5)
+
 **1924** — Bajka z Sąpolna ukazuje się drukiem. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 **1928** — Podział dworu, przyjeżdżają osadnicy z Nadrenii. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+**VIII 1929** — Gazeta: Willi Fischer jest mistrzem młynarskim. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JWGNC6YUXGOJAXPVFUCKKOCOTNPWOXHP?issuepage=1)
+
+**22–26 III 1930** — Osiemnastu rolników z południa Niemiec jedzie oglądać ziemię. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TZSA7SRZC4LBLSJ6E64ATQ4WCJ5GWWL?issuepage=3)
 
 **VI 1930** — Polski samolot trzy razy nad wsią. [62](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
 
 **6 V 1934** — Poświęcenie nowego kościoła katolickiego. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
+**IV 1936** — Sześćdziesiąt dziewcząt z miast ma przyjechać do obozu „Landjahr”. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JVLNYJZPMDONTTQW64NGTDIAPVU3Q5LT?issuepage=5)
+
 **27 I 1940** — Ksiądz Skierka dostaje Swornegacie. [86](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=49)
+
+**V 1941** — Do rejestru trafia firma dla pszczelarzy. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZWWTKHOCQYXNOWD6FE5A3ESDYOUP3WIO?issuepage=26)
 
 **II 1945** — Esesmani pędzą przez śnieg do Sąpolna więźniów z Dziemian. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68175)
 
@@ -1021,6 +1069,51 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
    Wiadomość z 23 października: sejmik powiatowy o małych kolejach — Odczyt ze skanu · XII 2026
+
+113. [„Deutscher Reichsanzeiger”, 18 XI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2) · DE  
+   S. 2: przepis o przywozie drobiu z Polski, przejścia i godziny — Odczyt ze skanu · XII 2026
+
+114. [„Der sächsische Erzähler”, 6 VII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SKN4CXZKX7VGPHRPQ7ZBBB6CGNUU3IJZ?issuepage=5) · DE  
+   S. 5: zjazd saskiego towarzystwa Gustawa Adolfa, podział darów — Odczyt ze skanu · XII 2026
+
+115. [„Dresdner Nachrichten”, 27 VI 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJ5VS43BCHOG76V2MJ5NOKWYJXXGBP3Y?issuepage=5) · DE  
+   S. 5: program zjazdu, trzy domy dla konfirmantów do wyboru — Odczyt tekstu maszynowego · XII 2026
+
+116. [„Weißeritz-Zeitung”, 16 VIII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JWGNC6YUXGOJAXPVFUCKKOCOTNPWOXHP?issuepage=1) · DE  
+   S. 1: lista nowych mistrzów młynarskich — Odczyt ze skanu · XII 2026
+
+117. [„Beckumer Volks-Zeitung”, 6 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WBFJMENYKAL3BYKL6W23KMZV4PMHOL3Z?issuepage=6) · DE  
+   S. 6: zapowiedź wyjazdu do majątku Sampohl — Odczyt ze skanu · XII 2026
+
+118. [„Laupheimer Verkündiger”, 18 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EZMZL5OODVCKY5FI6A2VPJXWJXTHFBMF?issuepage=3) · DE  
+   S. 3: plan wsi szwabskich katolików w Sampohl — Odczyt ze skanu · XII 2026
+
+119. [„Oldenburgische Volkszeitung”, 22 I 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) · DE  
+   S. 3: podział majątku Sampohl: wielkość i ceny gospodarstw — Odczyt tekstu maszynowego · XII 2026
+
+120. [„Verbo Schussen-Bote”, 5 IV 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TZSA7SRZC4LBLSJ6E64ATQ4WCJ5GWWL?issuepage=3) · DE  
+   S. 3: wyjazd osiemnastu rolników z południa Niemiec, 22–26 marca. Tę samą notatkę wydrukowały inne gazety z Wirtembergii — Odczyt ze skanu · XII 2026
+
+121. [„Anzeiger vom Oberland”, 12 V 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VKL5D7K3SYIJ6ORORPNJRMHKGUZHNUOQ?issuepage=9) · DE  
+   S. 9: artykuł o osadnictwie, zakupy w Sampohl — Odczyt ze skanu · XII 2026
+
+122. [„Sächsische Volkszeitung”, 13 VI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55RC55ZBPGYIABC3PFCONIRCR255ZXXW?issuepage=8) · DE  
+   S. 8: ogłoszenie o gospodarstwach w Barkenfelde i Sampohl, ceny i warunki — Odczyt ze skanu · XII 2026
+
+123. [„Oldenburgische Volkszeitung”, 23 X 1944](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6ZZHDTIRLJS3H4JZMT3QPMURZLFQ4GZ?issuepage=4) · DE  
+   S. 4: ogłoszenie o poległym i o mszy w Sampohl. Nazwa wsi jest też w ogłoszeniach z 30 IV 1934, 27 XII 1938 i 1 II 1940 — Odczyt tekstu maszynowego · XII 2026
+
+124. [„Oldenburgische Volkszeitung”, 28 III 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDYR7WNCZNXVNFXHVB6FCRCKFDGXWR3J?issuepage=2) · DE  
+   S. 2: ogłoszenie rodziny z Sampohl, która jest w Steinfeld — Odczyt tekstu maszynowego · XII 2026
+
+125. [„Westfälische neueste Nachrichten”, 15 IV 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JVLNYJZPMDONTTQW64NGTDIAPVU3Q5LT?issuepage=5) · DE  
+   S. 5: wyjazd dzieci z Bielefeldu na „Landjahr”. Gazeta partii nazistowskiej — Odczyt ze skanu · XII 2026
+
+126. [Landjahr, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Landjahr) · DE  
+   Obozy „Landjahr” od 1934 roku i nazistowska nauka w nich — Opracowanie wtórne · odczyt XII 2026
+
+127. [„Deutscher Reichsanzeiger”, 29 V 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZWWTKHOCQYXNOWD6FE5A3ESDYOUP3WIO?issuepage=26) · DE  
+   S. 26: rejestr handlowy, firma „Bienen-Gehrke” — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
