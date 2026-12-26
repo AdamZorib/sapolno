@@ -264,7 +264,7 @@ Najpierw mówiono o małej, taniej kolejce. Jesienią 1892 roku sejmik powiato
 
 Po polsku: Polnica, Sąpolno, Nowa Wieś, Przechlewko. Tędy miała iść mała kolejka. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4)
 
-W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [54](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [56](https://de.wikipedia.org/wiki/Przechlewo)
+W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [54](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [56](https://de.wikipedia.org/wiki/Przechlewo) Kolej zapowiedziała otwarcie stacji w Sąpolnie na 1 listopada. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
 
 ![Kto zbuduje przystanek?](assets/przystanek1901.webp)
 
@@ -356,7 +356,7 @@ Notatka o wyjeździe rolników z południa Niemiec. Sampohl to Sąpolno. 5 kwi
 
 Zachęcano też w Westfalii. W grudniu 1929 roku gazeta z Beckum chwaliła ziemię dobrą pod pszenicę i buraki oraz „cudownie położone jeziora”. Pomyliła się za to z kościołem. Miał być w „miasteczku Sąpolno”, sześć kilometrów od Sąpolna. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WBFJMENYKAL3BYKL6W23KMZV4PMHOL3Z?issuepage=6) Chodziło o [Przechlewo](https://adamzorib.github.io/przechlewo/). Inna gazeta podała, że kościół katolicki jest tam, sześć kilometrów dalej. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) Redakcja dodała w nawiasie, żeby najpierw zapytać w urzędzie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WBFJMENYKAL3BYKL6W23KMZV4PMHOL3Z?issuepage=6)
 
-Największe gospodarstwa miały mieć do 120 mórg, a działki robotników 6–8 mórg. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) W czerwcu 1930 roku za zwykłe gospodarstwo trzeba było od razu wpłacić już 6000–7000 marek. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55RC55ZBPGYIABC3PFCONIRCR255ZXXW?issuepage=8) Ilu Szwabów zostało, nie wiemy. Nazwa wsi wraca za to w rodzinnych ogłoszeniach w gazecie z Oldenburga. W październiku 1944 roku jedna rodzina podała, że mszę za poległego żołnierza odprawiono w Sąpolnie. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6ZZHDTIRLJS3H4JZMT3QPMURZLFQ4GZ?issuepage=4) Pod koniec marca 1945 roku inna rodzina z Sąpolna była już w Steinfeld w Oldenburgu. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDYR7WNCZNXVNFXHVB6FCRCKFDGXWR3J?issuepage=2) Najpewniej uciekła przed frontem.
+Największe gospodarstwa miały mieć do 120 mórg, a działki robotników 6–8 mórg. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRYPGZ6KYNHEJOC7737N6HBF5A6PV6J5?issuepage=3) W czerwcu 1930 roku za zwykłe gospodarstwo trzeba było od razu wpłacić już 6000–7000 marek. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55RC55ZBPGYIABC3PFCONIRCR255ZXXW?issuepage=8) W tym samym miesiącu nowe osiedla objechało ośmiu księży z zachodu Niemiec. Towarzyszył im prałat Maximilian Kaller z Piły, zwierzchnik tutejszych katolików. Byli też w Sąpolnie. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) Więcej o tym jest w [kronice Bińcza](https://adamzorib.github.io/bincze/#osadnicy29). Ilu Szwabów zostało, nie wiemy. Nazwa wsi wraca za to w rodzinnych ogłoszeniach w gazecie z Oldenburga. W październiku 1944 roku jedna rodzina podała, że mszę za poległego żołnierza odprawiono w Sąpolnie. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6ZZHDTIRLJS3H4JZMT3QPMURZLFQ4GZ?issuepage=4) Pod koniec marca 1945 roku inna rodzina z Sąpolna była już w Steinfeld w Oldenburgu. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDYR7WNCZNXVNFXHVB6FCRCKFDGXWR3J?issuepage=2) Najpewniej uciekła przed frontem.
 
 ### Trzy razy
 
@@ -552,6 +552,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1902** — Rusza kolej. [56](https://de.wikipedia.org/wiki/Przechlewo)
 
+**1 XI 1902** — Zapowiedziane otwarcie stacji w Sąpolnie. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+
 **1903** — Dom dla konfirmantów ma być większy. [88](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
 
 **21 V 1905** — W pociągu do Człuchowa łapią fałszywego detektywa. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
@@ -577,6 +579,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1929** — Gazeta: Willi Fischer jest mistrzem młynarskim. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JWGNC6YUXGOJAXPVFUCKKOCOTNPWOXHP?issuepage=1)
 
 **22–26 III 1930** — Osiemnastu rolników z południa Niemiec jedzie oglądać ziemię. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TZSA7SRZC4LBLSJ6E64ATQ4WCJ5GWWL?issuepage=3)
+
+**VI 1930** — Ośmiu księży i prałat Kaller oglądają nowe osiedle. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5)
 
 **VI 1930** — Polski samolot trzy razy nad wsią. [62](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
 
@@ -1213,6 +1217,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 144. [„Die Presse”, Toruń, nr 78, 2 IV 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_078_164230/page/n5) · DE  
    Zebranie związku misji wewnętrznej w Gdańsku 30 marca: dom sierot w Sąpolnie — Odczyt ze skanu · XII 2026
+
+145. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
+   S. 28: zapowiedź. Od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
+
+146. [Bürener Zeitung, 19 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) · DE  
+   S. 5: relacja z objazdu ośmiu księży z prałatem Kallerem po nowych osiedlach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
