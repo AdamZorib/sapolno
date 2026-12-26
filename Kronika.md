@@ -242,6 +242,8 @@ W 1901 roku w domu pastora Endemanna było czternaście miejsc dla sierot i 
 
 Okolica była biedna, a niektóre dzieci już zarabiały. Z początku trudno było zatrzymać je na nauce dłużej niż pięć, najwyżej sześć tygodni. W 1903 roku uznano, że to za mało, i postanowiono dom powiększyć. [88](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
 
+W marcu 1903 roku dom zgłosił się jeszcze do innego zadania. Do Prus Zachodnich przywożono sieroty z wielkich miast środkowych Niemiec. Sąpolno też chciało je przyjmować. Część dzieci miała potem trafiać do niemieckich rodzin w okolicy. [144](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_078_164230/page/n5) Czy jakieś przyjechały do Sąpolna, nie wiemy.
+
 ![Dom ma być większy](assets/dom1903.webp)
 
 Początek akapitu o domu dla konfirmantów w Sąpolnie. [88](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
@@ -1208,6 +1210,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 143. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
    Sąpolno: wykaz robót. — Strona internetowa · XII 2026
+
+144. [„Die Presse”, Toruń, nr 78, 2 IV 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_078_164230/page/n5) · DE  
+   Zebranie związku misji wewnętrznej w Gdańsku 30 marca: dom sierot w Sąpolnie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
