@@ -152,7 +152,7 @@ W marcu 1864 roku trwała wojna z Danią. Gazeta drukowała listę darów dla
 
 ### Nauczyciel Weidemann
 
-W 1866 roku nauczyciel Weidemann dostał nagrodę. Z powodzeniem uczył dzieci głuchonieme. [37](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=155) Pięć lat później spis liczył we wsi troje głuchoniemych. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Czy to jego uczniowie, nie wiemy.
+W 1866 roku nauczyciel Weidemann dostał nagrodę. Z powodzeniem uczył dzieci głuchonieme. [37](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=155) Najpóźniej w 1869 roku pracował już w [Dębnicy](https://adamzorib.github.io/debnica/#weidemann1869). [156](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) Pięć lat później spis liczył we wsi troje głuchoniemych. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Czy to jego uczniowie, nie wiemy.
 
 ## 1871–1918 · Wózek, pożar i krawiec
 
@@ -1272,6 +1272,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 155. [Szczeciński Dziennik Wojewódzki, nr 13 z 5 VIII 1948, poz. 103](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n18) · PL  
    S. 183: gromada Sąpolno w gminie Przechlewo. Kornlage nazwano Konarzynki, Ulrichsdorf „Czpośnowo”. — Odczyt ze skanu · XII 2026
+
+156. [Pruska Izba Poselska, wykaz petycji, 1869](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) · DE  
+   II. 2316: nauczyciel Weidemann z Damnitz prosi o zwrot pensji utraconej przez odłączenie Damerau od gminy szkolnej Sampohl. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
