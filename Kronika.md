@@ -204,6 +204,10 @@ Wiadomość o pożarze plebanii. [48](https://archive.org/details/kpbc.umk.pl.K
 
 Państwo zbudowało na Brdzie jaz w Mühlhof, dziś Mylofie. Woda podniosła się aż po Sąpolno, czterdzieści pięć kilometrów w górę rzeki. Tak przynajmniej twierdzili właściciele łąk. Dawniej kosili je suchą stopą, a teraz rosła na nich trzcina. W grudniu 1897 roku proces z państwem trwał już około pięciu lat. Skarżyło się trzydziestu ośmiu, w tym dwór i czterech gospodarzy z Sąpolna. Latem fotograf robił zdjęcia brzegów, żeby pokazać je w sądzie. [49](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_305_264846/page/n4/mode/1up) Wyroku nie znaleźliśmy.
 
+### Gospoda Hinza
+
+W nocy na wtorek 25 lipca 1899 roku spaliła się gospoda Hinza. Spłonął dom, zabudowania i wszystkie zwierzęta. Kilka osób poparzyło się przy ratowaniu. Ubezpieczenie było niewysokie. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1)
+
 ### Pył z Afryki
 
 W marcu 1901 roku wiatr przyniósł do Europy pył z północnej Afryki. 11 marca, między trzecią a piątą po południu, zauważono go także w Sąpolnie. [50](https://www.digitale-sammlungen.de/de/view/bsb12059894?page=33)
@@ -407,6 +411,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1897** — Pali się plebania. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_019_263989/page/n4/mode/1up)
 
 **XII 1897** — Proces o zalane łąki. [49](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_305_264846/page/n4/mode/1up)
+
+**25 VII 1899** — Płonie gospoda Hinza. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1)
 
 **X 1901** — Krawiec Zuleck zdemaskowany. [51](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
 
@@ -888,6 +894,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+96. [„Der Gesellige”, Grudziądz, nr 176, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 27 lipca: spłonęła gospoda Hinza — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
