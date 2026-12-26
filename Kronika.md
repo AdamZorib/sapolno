@@ -232,6 +232,8 @@ We wrześniu 1901 roku dom dla konfirmantów szukał przez gazetę teologa, kt�
 
 Po dwóch i pół tygodnia przyszedł papier z wojska. Wynikało z niego, że Zuleck nigdy nie był teologiem. Przyznał się od razu. Był krojczym, a świadectwa sfałszował. Zwolniono go. Przed wyjazdem próbował jeszcze wyciągnąć z miejscowej kasy pięćset marek na fałszywy weksel, czyli pisemne zobowiązanie do zapłaty. Pieniądze już wypłacono, ale oszustwo zauważono w porę i Zulecka zatrzymano. [52](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506) Gazeta z Torunia podała to inaczej. Pieniądze wypłacił młynarz Fischer, a za oszustem ruszyli wójt i pastor. Złapali go w Konarzynkach, gdy wynajął furmankę do Chojnic. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77521192)
 
+10 marca 1902 roku stanął przed sądem w Chojnicach. Miał 22 lata. Wcześniej udawał sekretarza ambasady francuskiej i rosyjskiej. Kierownik domu przestał w niego wątpić po pewnej konferencji. Rozmawiano tam o dożynkowych kazaniach dwóch pastorów, z Sąpolna i z [Przechlewa](https://adamzorib.github.io/przechlewo/). Zuleck ocenił je bardzo zręcznie. Sąd udowodnił mu jedenaście przestępstw i skazał go na pięć lat ciężkiego więzienia. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_061_163876/page/n1)
+
 ![Teolog na dwa i pół tygodnia](assets/teolog1901.webp)
 
 O krawcu, który uczył w Sąpolnie, napisała aż gazeta z Bawarii. [52](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
@@ -264,7 +266,7 @@ Najpierw mówiono o małej, taniej kolejce. Jesienią 1892 roku sejmik powiato
 
 Po polsku: Polnica, Sąpolno, Nowa Wieś, Przechlewko. Tędy miała iść mała kolejka. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4)
 
-W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [54](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię, także przez Sąpolno, otwarto jeszcze w tym samym roku. [56](https://de.wikipedia.org/wiki/Przechlewo) Kolej zapowiedziała otwarcie stacji w Sąpolnie na 1 listopada. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [54](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię otwarto jeszcze w tym samym roku. [56](https://de.wikipedia.org/wiki/Przechlewo) Pociągi przez Sąpolno ruszyły 1 listopada, od razu także dla pasażerów. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
 ![Kto zbuduje przystanek?](assets/przystanek1901.webp)
 
@@ -339,6 +341,12 @@ W 1928 roku dwór kupiła spółka i podzieliła na 37 gospodarstw chłopskic
 ![Pasy osadników](assets/zlotu1940.webp)
 
 Okolica Sąpolna z lotu, październik 1940 roku. Długie, wąskie pasy to pola z podziału dworu. Bundesarchiv, Bild 196-02170, autor nieznany, CC BY-SA 3.0 de. [8](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02170,_Sampohl.jpg)
+
+### Wieś od nazwiska
+
+Na południe od Sąpolna leżał majątek Zechlau, dziś Ciecholewy, ze stacją kolejową i folwarkiem Zoßnow. Właściciel, August Ulrich, chciał zmienić ich nazwę. 5 stycznia 1928 roku stały się Ulrichsdorf, czyli wsią Ulricha. W tym samym roku dołączono je do Sąpolna. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+W maju 1931 roku gazeta spod Hamburga napisała, że majątki w tych stronach idą za bezcen. Dała dwa przykłady. Jednym było [Stołczno](https://adamzorib.github.io/stolczno/#licytacja1931), drugim Ulrichsdorf. Za ponad 1000 mórg ziemi, w tym 180 mórg łąk, zapłacono tylko 22 000 marek. Kupił ją człowiek z Gdańska, szef straży, która pilnowała wałów przeciwpowodziowych. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7) Czy sprzedał ją jeszcze Ulrich, gazeta nie napisała.
 
 ### Mistrz młynarski
 
@@ -550,9 +558,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1901** — Krawiec Zuleck zdemaskowany. [52](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
 
+**10 III 1902** — Zuleck skazany na pięć lat ciężkiego więzienia. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_061_163876/page/n1)
+
 **1902** — Rusza kolej. [56](https://de.wikipedia.org/wiki/Przechlewo)
 
-**1 XI 1902** — Zapowiedziane otwarcie stacji w Sąpolnie. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+**1 XI 1902** — Otwarcie stacji w Sąpolnie. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
 **1903** — Dom dla konfirmantów ma być większy. [88](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
 
@@ -574,6 +584,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1924** — Bajka z Sąpolna ukazuje się drukiem. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
+**5 I 1928** — Zechlau, dziś Ciecholewy, dostaje nazwę Ulrichsdorf. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
 **1928** — Podział dworu, przyjeżdżają osadnicy z Nadrenii. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
 **VIII 1929** — Gazeta: Willi Fischer jest mistrzem młynarskim. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JWGNC6YUXGOJAXPVFUCKKOCOTNPWOXHP?issuepage=1)
@@ -583,6 +595,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1930** — Ośmiu księży i prałat Kaller oglądają nowe osiedle. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5)
 
 **VI 1930** — Polski samolot trzy razy nad wsią. [62](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
+
+**V 1931** — Gazeta: majątek Ulrichsdorf sprzedano za 22 000 marek. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7)
 
 **6 V 1934** — Poświęcenie nowego kościoła katolickiego. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
@@ -1223,6 +1237,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 146. [Bürener Zeitung, 19 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) · DE  
    S. 5: relacja z objazdu ośmiu księży z prałatem Kallerem po nowych osiedlach. — Odczyt ze skanu · XII 2026
+
+147. [Billstedter Zeitung, 21 V 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7) · DE  
+   S. 7: majątek Ulrichsdorf sprzedany za 22 000 marek. — Odczyt ze skanu · XII 2026
+
+148. [„Die Presse”, Toruń, nr 61, 13 III 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_061_163876/page/n1) · DE  
+   Wiadomość z Chojnic z 11 marca: proces i wyrok. Nazwisko zapisano tu „Zulek” — Odczyt ze skanu · XII 2026
+
+149. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
+   S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
+
+150. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
+   S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli Ciecholewy–Nowa Brda: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
