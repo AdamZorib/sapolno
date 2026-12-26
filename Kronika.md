@@ -190,6 +190,8 @@ Niektóre dzieci miały do pastora wiele mil drogi. Dlatego 26 września 1894 r
 
 Już wcześniej, od listopada 1895 do połowy stycznia 1896 roku, miano na niego zbierać pieniądze we wszystkich ewangelickich kościołach Prus Zachodnich. Dom miał jeszcze 2900 marek długu. Utrzymanie kosztowało 2850 marek rocznie, a pewnych było tylko 700. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_260_257578/page/n4)
 
+W maju 1900 roku dom znowu prosił o pomoc. Przyjmował dzieci z okolic, w których ewangelików było mało, i dzieci z niepełnosprawnością. W poprzednim roku miał trzydziestu konfirmantów, o sześciu więcej niż dawniej. Sierot było czternaście. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_111_260208/page/n4) Chłopcy i dziewczęta przyjeżdżali osobno. Kurs dla chłopców miał trwać od 8 października do 16 grudnia 1900 roku, a dla dziewcząt od 7 stycznia do 17 marca 1901 roku. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_123_260230/page/n4)
+
 ### „Kto podaruje nam wózek?”
 
 W grudniu 1896 roku do domu chciał się dostać trzydziestopięcioletni mężczyzna. Od urodzenia nie wstał z łóżka. Chciał uczyć się religii i pójść do konfirmacji. „Dom, tak jak chory, jest za biedny”, żeby kupić wózek, napisał pastor Endemann w gazecie. „Dlatego prosimy i pytamy: kto podaruje nam wózek?” [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_305_257875/page/n3/mode/1up) Czy ktoś odpowiedział, nie wiemy.
@@ -465,6 +467,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1897** — Proces o zalane łąki. [50](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_305_264846/page/n4/mode/1up)
 
 **25 VII 1899** — Płonie gospoda Hinza. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1)
+
+**V 1900** — Dom konfirmantów i sierot prosi o pomoc. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_111_260208/page/n4)
 
 **X 1901** — Krawiec Zuleck zdemaskowany. [52](https://www.digitale-sammlungen.de/de/view/bsb12042221?page=506)
 
@@ -1002,6 +1006,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 8/173 z 22 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) · PL  
    Notatka „Niespełnione marzenia” — Tekst rozpoznany maszynowo · XII 2026
+
+110. [„Der Gesellige”, Grudziądz, nr 111, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_111_260208/page/n4) · DE  
+   Prośba o pomoc dla domu konfirmantów i sierot w Sąpolnie — Odczyt ze skanu · XII 2026
+
+111. [„Der Gesellige”, Grudziądz, nr 123, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_123_260230/page/n4) · DE  
+   Terminy kursów dla konfirmantów w Sąpolnie — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
