@@ -364,6 +364,14 @@ W czerwcu 1930 roku niemiecka gazeta doniosła o polskim samolocie. W środ�
 
 6 maja 1934 roku poświęcono nowy kościół katolicki. Jego patronem został święty Wawrzyniec, tak jak w dawnym kościele. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html) [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464) [4](https://polona.pl/preview/4e93dac3-bdd9-4257-904d-fbe00ca51ec2) Kościół stoi do dziś.
 
+### Wspólna gorzelnia
+
+6 maja 1935 roku sąd w Człuchowie wpisał do rejestru spółdzielnię gorzelniczą z Sąpolna. Statut miała od 27 września 1934 roku. Miała prowadzić gorzelnię: przerabiać ziemniaki i zboże członków na spirytus i sprzedawać go na wspólny rachunek. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2T6ONNF3JBUVPIJZ2TMLOXHA7XSOW6NN?issuepage=25) W 1942 roku gorzelnia w Sąpolnie miała telefon. [63](https://archive.org/details/rtb-1-aach-berlichingen) Czy to ta sama i kto należał do spółdzielni, nie wiemy.
+
+![Spółdzielnia numer 64](assets/u_gorzelnia1935.webp)
+
+Cały wpis sądu w Człuchowie, urzędowa gazeta z 13 maja 1935 roku. „Sampohl” to Sąpolno. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2T6ONNF3JBUVPIJZ2TMLOXHA7XSOW6NN?issuepage=25)
+
 ### Dziewczyny z miast
 
 W kwietniu 1936 roku do Sąpolna miało przyjechać sześćdziesiąt dziewcząt, po dwadzieścia z Bielefeldu, Paderborn i Harburga. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JVLNYJZPMDONTTQW64NGTDIAPVU3Q5LT?issuepage=5) Czekał je „Landjahr”, czyli „rok na wsi”. Państwo nazistowskie wysyłało tak do obozów dzieci z miast, które skończyły szkołę. Kogo powołano, ten musiał jechać. W obozach uczono też nazistowskiej polityki. [126](https://de.wikipedia.org/wiki/Landjahr) Kierowniczka prowadziła obóz już trzeci raz, więc najpewniej działał od 1934 roku. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JVLNYJZPMDONTTQW64NGTDIAPVU3Q5LT?issuepage=5)
@@ -571,6 +579,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1930** — Polski samolot trzy razy nad wsią. [62](https://www.digitale-sammlungen.de/de/view/bsb00001168?page=1131)
 
 **6 V 1934** — Poświęcenie nowego kościoła katolickiego. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
+
+**6 V 1935** — Sąd wpisuje do rejestru spółdzielnię gorzelniczą. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2T6ONNF3JBUVPIJZ2TMLOXHA7XSOW6NN?issuepage=25)
 
 **IV 1936** — Sześćdziesiąt dziewcząt z miast ma przyjechać do obozu „Landjahr”. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JVLNYJZPMDONTTQW64NGTDIAPVU3Q5LT?issuepage=5)
 
@@ -1192,6 +1202,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 141. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 I 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82479) · PL  
    S. 13: otwarcie sali po remoncie. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Deutscher Reichsanzeiger, 13 V 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2T6ONNF3JBUVPIJZ2TMLOXHA7XSOW6NN?issuepage=25) · DE  
+   S. 25: sąd wpisał 6 maja spółdzielnię gorzelniczą w Sąpolnie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
