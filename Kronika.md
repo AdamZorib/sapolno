@@ -166,6 +166,8 @@ Od 10 sierpnia 1886 roku można było stąd wysłać telegram. [39](https://www
 
 We wrześniu 1892 roku piorun zabił w Sąpolnie siedemnastoletniego pasterza. Doniosła o tym nawet gazeta z Monachium. Imienia nie podała. [41](https://www.digitale-sammlungen.de/de/view/bsb11457756?page=268)
 
+Osiemnaście lat później było podobnie. Na początku lata 1910 roku piorun zabił na polu pod Sąpolnem dziewięcioletniego chłopca. Był synem gospodarza Bernharda Otta. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_155_165282/page/n4)
+
 ### Ulotki
 
 W sierpniu 1893 roku socjaldemokraci rozrzucali ulotki w Sąpolnie, Przechlewie i Konarzynach. Zapraszały na zebranie w Przechlewie. Księża ostrzegali z ambon, żeby tam nie iść. Mimo to po nabożeństwie setki robotników ruszyły do Przechlewa. Zebrania według urzędnika nie było. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273)
@@ -233,6 +235,8 @@ Okolica była biedna, a niektóre dzieci już zarabiały. Z początku trudno b
 Początek akapitu o domu dla konfirmantów w Sąpolnie. [87](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
 
 W 1911 roku pastor Endemann szukał ogrodnika. Miał uprawiać owoce i warzywa dla domu, ale także wychowywać dzieci. Dawano mieszkanie, jedzenie i 720 marek rocznie. [88](https://archive.org/details/DOZ1911Anzeigen)
+
+Na początku 1912 roku w domu mieszkało już 56 dzieci. Byli to konfirmanci z daleka, sieroty i dzieci z niepełnosprawnością. Potrzebna była jadalnia, a pieniędzy brakowało nawet na zwykłe wydatki. Ewangelickie dzieci w całych Niemczech co roku zbierały pieniądze na jeden wybrany cel. Na 1912 rok miał nim być dom w Sąpolnie. Rok wcześniej zebrały dla innego miasta ponad 24 000 marek. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) Ile dostało Sąpolno, nie wiemy.
 
 ### Przystanek
 
@@ -421,6 +425,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1903** — Dom dla konfirmantów ma być większy. [87](https://archive.org/details/die-christliche-welt_1903-11-05_17_45/page/n6)
 
 **21 V 1905** — W pociągu do Człuchowa łapią fałszywego detektywa. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
+
+**I 1912** — W domu dla konfirmantów i sierot mieszka 56 dzieci. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1)
 
 **28 VI 1919** — Traktat zostawia wieś w Niemczech. [58](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
@@ -897,6 +903,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [„Der Gesellige”, Grudziądz, nr 176, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_176_259421/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 27 lipca: spłonęła gospoda Hinza — Odczyt ze skanu · XII 2026
+
+97. [„Die Presse”, Toruń, nr 155, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_155_165282/page/n4) · DE  
+   Wiadomość z 3 lipca: piorun pod Sąpolnem — Odczyt ze skanu · XII 2026
+
+98. [„Die Presse”, Toruń, nr 3, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) · DE  
+   Dary dzieci ewangelickich na dom w Sąpolnie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
