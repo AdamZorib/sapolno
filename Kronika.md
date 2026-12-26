@@ -170,6 +170,10 @@ Kto miał za to zapłacić? Wieś odpowiadała za swoich ubogich jeszcze dwa lat
 
 Od 10 sierpnia 1886 roku można było stąd wysłać telegram. [40](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) W 1898 roku można też było zadzwonić, na przykład do Człuchowa. Trzy minuty kosztowały 25 fenigów. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) W 1887 roku do szkoły chodziło 161 dzieci. Uczyli je ewangelik Emil Dobberstein i katolik August Krüger. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Sąpolno połączono z [Konarzynami](https://adamzorib.github.io/konarzyny/), [Polnicą](https://adamzorib.github.io/polnica/#zwiazki1889) i [Mielnem](https://adamzorib.github.io/konarzyny/#tyfus1878). Przewodniczył Rühmer, dzierżawca majątku Chotzenmühl. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Pasterz
 
 We wrześniu 1892 roku piorun zabił w Sąpolnie siedemnastoletniego pasterza. Doniosła o tym nawet gazeta z Monachium. Imienia nie podała. [42](https://www.digitale-sammlungen.de/de/view/bsb11457756?page=268)
@@ -351,6 +355,8 @@ W maju 1931 roku gazeta spod Hamburga napisała, że majątki w tych stronach
 ### Mistrz młynarski
 
 W sierpniu 1929 roku gazeta wydrukowała listę nowych mistrzów młynarskich. Był na niej Willi Fischer z Sąpolna, uczeń szkoły młynarskiej w Dippoldiswalde w Saksonii. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JWGNC6YUXGOJAXPVFUCKKOCOTNPWOXHP?issuepage=1) W 1947 roku młyn Williego Fischera był na liście majątków przejętych przez państwo. [66](https://polona.pl/preview/6b1ef635-ed90-4285-bfc4-c1188c773a69) To najpewniej ten sam człowiek.
+
+W książce telefonicznej z 1942 roku przy młynie wodnym w Sąpolnie jest jednak Karl Fischer. [157](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) Czy był krewnym Williego, nie wiemy.
 
 ### Osiemnastu z południa
 
@@ -541,6 +547,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 IX 1886** — Wyrok w sprawie dwojga staruszków. [41](https://www.digitale-sammlungen.de/de/view/bsb11585163?page=49)
 
 **1887** — 161 uczniów i dwóch nauczycieli. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+
+**24 I 1889** — Rolnicy z Sąpolna, Konarzyn, Mielna i Polnicy mają razem kupować nawozy. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 **26 IX 1894** — Otwarcie domu dla konfirmantów i sierot. [43](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=91)
 
@@ -1275,6 +1283,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 156. [Pruska Izba Poselska, wykaz petycji, 1869](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) · DE  
    II. 2316: nauczyciel Weidemann z Damnitz prosi o zwrot pensji utraconej przez odłączenie Damerau od gminy szkolnej Sampohl. — Tekst rozpoznany maszynowo · XII 2026
+
+157. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) · DE  
+   S. 1326, centrala Prechlau: „Fischer, Karl, Wassermühle, Sampohl”. — Odczyt ze skanu · XII 2026
+
+158. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W ósmym Sąpolno, Konarzyny, Mellno i Polnica. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
