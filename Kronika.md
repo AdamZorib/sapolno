@@ -484,7 +484,7 @@ Jesienią 2007 roku remontowano przedwojenną salę gimnastyczną. Z dachu kap
 
 ### Dziś
 
-W 2010 roku gazeta chwaliła tutejszą hodowlę koni zimnokrwistych, czyli ciężkich koni pociągowych. Było ich ponad sto. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) W 2021 roku mieszkało tu 710 osób. [1](https://pl.wikipedia.org/wiki/S%C4%85polno) Pociągi osobowe przestały tu jeździć w 1991 roku. [56](https://de.wikipedia.org/wiki/Przechlewo) W kwietniu 2024 roku ktoś sfotografował jednak pociąg na moście nad Brdą. [9](https://commons.wikimedia.org/wiki/File:Most_kolejowy_w_S%C4%85p%C3%B3lnie.jpg)
+W 2010 roku gazeta chwaliła tutejszą hodowlę koni zimnokrwistych, czyli ciężkich koni pociągowych. Było ich ponad sto. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) W październiku 2014 roku kończono przykrywanie składowiska śmieci w Sąpolnie. Było jednym z piętnastu, o których pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/#smieci2009). [143](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) W 2021 roku mieszkało tu 710 osób. [1](https://pl.wikipedia.org/wiki/S%C4%85polno) Pociągi osobowe przestały tu jeździć w 1991 roku. [56](https://de.wikipedia.org/wiki/Przechlewo) W kwietniu 2024 roku ktoś sfotografował jednak pociąg na moście nad Brdą. [9](https://commons.wikimedia.org/wiki/File:Most_kolejowy_w_S%C4%85p%C3%B3lnie.jpg)
 
 ## Kalendarium
 
@@ -1205,6 +1205,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 142. [Deutscher Reichsanzeiger, 13 V 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2T6ONNF3JBUVPIJZ2TMLOXHA7XSOW6NN?issuepage=25) · DE  
    S. 25: sąd wpisał 6 maja spółdzielnię gorzelniczą w Sąpolnie. — Odczyt ze skanu · XII 2026
+
+143. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
+   Sąpolno: wykaz robót. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
