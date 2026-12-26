@@ -256,7 +256,7 @@ Początek akapitu o domu dla konfirmantów w Sąpolnie. [88](https://archive.o
 
 W 1911 roku pastor Endemann szukał ogrodnika. Miał uprawiać owoce i warzywa dla domu, ale także wychowywać dzieci. Dawano mieszkanie, jedzenie i 720 marek rocznie. [89](https://archive.org/details/DOZ1911Anzeigen)
 
-Na początku 1912 roku w domu mieszkało już 56 dzieci. Byli to konfirmanci z daleka, sieroty i dzieci z niepełnosprawnością. Potrzebna była jadalnia, a pieniędzy brakowało nawet na zwykłe wydatki. Ewangelickie dzieci w całych Niemczech co roku zbierały pieniądze na jeden wybrany cel. Na 1912 rok miał nim być dom w Sąpolnie. Rok wcześniej zebrały dla innego miasta ponad 24 000 marek. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) Dla Sąpolna zebrały 26 000 marek. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) Dar wręczono w 1912 roku na zjeździe Towarzystwa Gustawa Adolfa w Poznaniu. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_088_168334/page/n5) W kwietniu 1913 roku na dom miano jeszcze zbierać we wszystkich ewangelickich kościołach Prus Zachodnich. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_090_168336)
+Na początku 1912 roku w domu mieszkało już 56 dzieci. Byli to konfirmanci z daleka, sieroty i dzieci z niepełnosprawnością. Potrzebna była jadalnia, a pieniędzy brakowało nawet na zwykłe wydatki. Ewangelickie dzieci w całych Niemczech co roku zbierały pieniądze na jeden wybrany cel. Na 1912 rok miał nim być dom w Sąpolnie. Rok wcześniej zebrały dla innego miasta ponad 24 000 marek. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) Dla Sąpolna zebrały 26 000 marek. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) Dar wręczono w 1912 roku na zjeździe Towarzystwa Gustawa Adolfa w Poznaniu. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_248_166746/page/n1) [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_088_168334/page/n5) W kwietniu 1913 roku na dom miano jeszcze zbierać we wszystkich ewangelickich kościołach Prus Zachodnich. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_090_168336) Podobną zbiórkę zapowiadano w czasie wojny. Na niedzielę 21 maja 1916 roku miały ją dwa kościoły w Toruniu. [160](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_118_169753/page/n6/mode/1up)
 
 ![„26 000 Mark”](assets/u_dar1912.webp)
 
@@ -311,6 +311,8 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 Na listach z 1914 roku: Albert Strei, Hermann Gutzmann, Albert Zillka. Z 1915 roku: August Selke, Paul Lenz, Richard Bonnin, Paul Jarschewski, Paul Heyer, Otto Balkow, Gustav Senger. Z 1916 roku: Paul Braun, Georg Endemann. Z 1917 roku: Max Dobberstein, Paul Braun II, Jacob Gabriel, Fritz Rupp, Franz Senger, Max Witt, Hermann Rupp, Martin Werner, Eduard Dupik. Z 1918 roku: Albert Nickel, Friedrich Masloch, Georg Dallmer, Bernard Lipinski, Leo Taudetzki, Josef Jaschewski, Hermann Papke, Franz Ziemann. Z 1919 roku: Paul Reißte, Otto Wrobbel. Przy nazwisku Albert Zillka stoi „tot”, ale na liście z grudnia 1916 roku podano, że wrócił. Pułk jest ten sam, 61. pułk piechoty. Najpewniej przeżył. [100](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Paul Braun jest wśród nich dwa razy. Za drugim razem dodano mu rzymską dwójkę, najpewniej żeby odróżnić go od innego Paula Brauna. [100](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+Georg Endemann był synem pastora z Sąpolna. Studiował teologię, w wojsku był porucznikiem rezerwy. Gazeta podała w lipcu 1916 roku, że poległ. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_169_169805/page/n2/mode/1up) W lutym tego samego roku napisała o śmierci porucznika Waltera Hilgendorfa z Płaszczycy koło Sąpolna. [161](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_047_169613/page/n1/mode/1up)
 
 ## 1918–1945 · Wieś z traktatu
 
@@ -587,6 +589,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1914** — Rupp dostaje odznakę za długą służbę w majątku. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 31 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
+
+**VII 1916** — Gazeta: poległ Georg Endemann, syn pastora. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_169_169805/page/n2/mode/1up)
 
 **28 VI 1919** — Traktat zostawia wieś w Niemczech. [59](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
@@ -1289,6 +1293,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 158. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W ósmym Sąpolno, Konarzyny, Mellno i Polnica. — Odczyt ze skanu · XII 2026
+
+159. [„Die Presse”, Toruń, nr 169, 21 VII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_169_169805/page/n2/mode/1up) · DE  
+   Wiadomości miejscowe z 20 lipca: poległ student teologii, porucznik rezerwy Georg Endemann, syn pastora z Sąpolna. — Odczyt ze skanu · XII 2026
+
+160. [„Die Presse”, Toruń, nr 118, 20 V 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_118_169753/page/n6/mode/1up) · DE  
+   Porządek nabożeństw na 21 maja. W dwóch kościołach zbiórka na dom konfirmantów i sierot w Sąpolnie. — Odczyt ze skanu · XII 2026
+
+161. [„Die Presse”, Toruń, nr 47, 25 II 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_047_169613/page/n1/mode/1up) · DE  
+   Wiadomości miejscowe z 24 lutego: poległ porucznik rezerwy Walter Hilgendorf z Płaszczycy pod Sąpolnem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
