@@ -446,6 +446,14 @@ Latem 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy p
 
 W lutym 1966 roku młodzież z Sąpolna wygrała konkurs wojewódzki na zawody i wycieczki dla dziewcząt. Dostała proporczyk, piłkę i siatkę. Pucharu nie przyznano nikomu, bo ze 114 zarządów zgłosiły się tylko 34. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141)
 
+### Dwóje i piątki bez różnicy
+
+W czerwcu 1966 roku „Głos Koszaliński” wydrukował reportaż z Sąpolna pod tytułem „Wieś przyszłości”. Miał wieś chwalić. Reporter napisał też, skąd są tutejsi rolnicy. Niektórzy to Kaszubi z Chojnickiego. Według niego w czasie wojny przesiedlił ich niemiecki urząd pracy, „część karnie”, a część „o tak, profilaktycznie”. Po 1945 roku dołączyli do nich ludzie z Warszawskiego i zza Bugu. [164](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246) Innego źródła o tych przesiedleniach nie mamy.
+
+Według reportera najpierw zbliżyły się dzieci, bo w szkole „dwóje i piątki przydzielano bez różnicy”. Potem to samo zrobili dorośli. Kiedy szkołę podniesiono o piętro, kierownik namówił rolników, żeby ją ogrodzili. [164](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
+
+Jedną drogę mieszkańcy zbudowali sami. Chcieli jeszcze chodnika. Sekretarz partii żartował, że warto zrobić też drogę do stacji, „bo kobietom przecież w szpilkach niewygodnie”. [164](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
+
 ### Trzydzieści dwa budynki
 
 W maju 1969 roku gazeta opisała spotkanie posła z rolnikami w Sąpolnie. Było to przed wyborami. Podała przy tym, co się we wsi zmieniło. W ostatnich latach postawiono 32 budynki gospodarskie i 12 domów. Zrobiono też 72 remonty. Z każdego hektara zbierano o pięć i pół kwintala więcej, czyli o 550 kilogramów. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69855)
@@ -649,6 +657,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1953** — Wojsko zabiera ziemię pod lotnisko. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551)
 
 **II 1966** — Młodzież wygrywa konkurs wojewódzki. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141)
+
+**VI 1966** — Reportaż „Wieś przyszłości” o Sąpolnie. [164](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
 **V 1969** — Gazeta pisze o 32 nowych budynkach gospodarskich i 12 domach. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69855)
 
@@ -1322,6 +1332,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 163. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 VIII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259) · PL  
    S. 6: o pierwszej aukcji koni w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
+
+164. [„Głos Koszaliński”, nr 145 (4282), 18-19 VI 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246) · PL  
+   S. 5: „Wieś przyszłości”, reportaż z Sąpolna, w druku „Sąpólno”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
