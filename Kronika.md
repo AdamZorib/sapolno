@@ -410,7 +410,7 @@ W 1947 roku na liście majątków przejętych przez państwo był młyn Willie
 
 ### Ksiądz w kajaku
 
-Latem 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ ruszył 23 sierpnia z Nowej Brdy. Drugi etap prowadził z jeziora Szczytno Wielkie do Sąpolna, a trzeci stąd na Jezioro Charzykowskie. 1 września skończył się w Bydgoszczy. [77](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Ksiądz, który spisał dzieje parafii w Borowym Młynie, pisze o Nowej Brdzie: „to tu zaraził się pasją kajakarstwa”. [76](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) Czy kajakarze nocowali w Sąpolnie i gdzie, źródła nie mówią.
+Latem 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ zaczął się 23 sierpnia w Nowej Brdzie. Drugi etap prowadził z jeziora Szczytno Wielkie do Sąpolna, a trzeci stąd na Jezioro Charzykowskie. 1 września skończył się w Bydgoszczy. [77](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Ksiądz, który spisał dzieje parafii w Borowym Młynie, pisze o Nowej Brdzie: „to tu zaraził się pasją kajakarstwa”. [76](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) Gabriela Czarnik, która pisała o tych wyprawach, podała daty: 25 sierpnia jezioro Szczytno Wielkie, 26 sierpnia Sąpolno, 27 sierpnia Jezioro Charzykowskie. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565) Kajakarze spędzili więc w Sąpolnie najpewniej noc z 26 na 27 sierpnia. Tak samo podaje strona internetowa o spływach księdza. Pokazuje też miejsce: stanicę wodną nad Brdą, czyli postój kajakarzy. [128](https://przyjaciele.koszalin.pl/galerie/k-wojtyla/kskwojtyla-i-kajaki/) Wspomnień uczestników o tym noclegu nie znaleźliśmy. O pamiątce z 2003 roku piszemy niżej.
 
 ### Pierwsza nagroda
 
@@ -422,11 +422,15 @@ W maju 1969 roku gazeta opisała spotkanie posła z rolnikami w Sąpolnie. B
 
 Rolnicy pytali posła, co robi w sejmie. Rozmawiano też o Brdzie. Na innym spotkaniu proszono posła o pomoc w regulacji rzeki, żeby można było osuszyć łąki. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69855)
 
+### Asfalt i pawilon
+
+W listopadzie 1971 roku gazeta chwaliła władze powiatu, że spełniają prośby mieszkańców. W Sąpolnie i w [Nowej Wsi](https://adamzorib.github.io/nowa-wies/) położono na ulicach asfalt. W Sąpolnie zaczęto też budować pawilon handlowy. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378) Było to przed zjazdem partii, na który zbierano wnioski i zobowiązania. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378) Artykuł miał najpewniej pokazać sukcesy. Kiedy otwarto pawilon, nie ustaliliśmy.
+
 ### Lotnisko
 
 W 1953 roku wojsko zabrało ziemię na swoje potrzeby. Część pól stracił wtedy co najmniej jeden osadnik. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) W latach 1972–1973 wylano na lotnisku tyle asfaltu, że, jak wspominał sołtys, „można byłoby zrobić drogę z Sąpolna do Człuchowa”. Wylądowały „może 3–4 odrzutowce”. Gdy okolicę oglądał gość z Niemiec, „potraktowano go jak szpiega”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774)
 
-Na początku XXI wieku miały tu stanąć wiatraki. Potem mówiono o hotelach i małych samolotach. Tymczasem zniknęły zbiorniki na paliwo, brama i drzwi. Wiosną 2005 roku przetarg wygrała zagraniczna firma, ale się wycofała. Jesienią wygrał miejscowy hodowca koni. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774) [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
+W październiku 2000 roku gazeta pisała, że niemiecka firma chce postawić na lotnisku 25 wiatraków. Lotnisko miało około 390 hektarów. Większość, 354 hektary, leżała w gminie Przechlewo, reszta w gminie Konarzyny. Firma czekała jeszcze na zgodę ministerstwa na zakup ziemi. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) Potem mówiono o hotelach i małych samolotach. Tymczasem zniknęły zbiorniki na paliwo, brama i drzwi. Wiosną 2005 roku przetarg wygrała zagraniczna firma, ale się wycofała. Jesienią wygrał miejscowy hodowca koni. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774) [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965) W grudniu 2008 roku i on planował wiatraki, tym razem osiemnaście. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) Rok później jeszcze ich nie było. Brakowało zgody na podłączenie do sieci. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Czy stanęły potem, nie ustaliliśmy.
 
 ### Fundamenty
 
@@ -438,15 +442,37 @@ Stanisław Myzyk był księgowym w urzędzie. W 1982 roku kupił w Słupsku 
 
 Na pierwszy zjazd badaczy pojechał w 1988 roku pociągiem, do Krościenka nad Dunajcem. Niewiele zrozumiał. „Niech się Pan nie przejmuje. My na początku też niewiele rozumieliśmy”, usłyszał na koniec. Jeździł na te zjazdy jeszcze 24 lata. W 2015 roku uczeni zrobili go honorowym członkiem swojego stowarzyszenia. Zmarł w Sąpolnie w maju 2026 roku. [78](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
+### Najgroźniejszy czy najbezpieczniejszy?
+
+W Sąpolnie była rozlewnia gazu. W kwietniu 2001 roku gazeta napisała, że inspektorzy pracy z Gdańska uznali ją za jeden z ośmiu najniebezpieczniejszych zakładów w województwie. Liczyli tylko, ile paliwa się w niej trzyma. Strażacy ćwiczyli tam w listopadzie 2000 roku i byli innego zdania. Uważali, że należy do najbezpieczniejszych w Polsce. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67583)
+
+W grudniu 2003 roku gazeta opisała następne ćwiczenia, największe dotąd w okolicy. Przyjechało siedemdziesięciu strażaków z Człuchowa, Chojnic i Kościerzyny. Zastępca komendanta mówił, że rozlewnia spełnia wszystkie normy, ale „pewien stopień ryzyka zawsze jednak istnieje”. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596)
+
 ### Stacja z opowiadania
 
 W lutym 2002 roku pismo dla kobiet wydrukowało romantyczną opowieść „Stacja spełnionych marzeń”. Obok był rysunek stacji, a na budynku napis: Sąpolno Człuchowskie. W opowieści było małe miasteczko, do którego nie jeździły już pociągi. Byli też gangsterzy i podpalony dom. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
 Gazeta z Człuchowa wyjaśniła, że to fikcja. Sąpolno nigdy nie było miasteczkiem, a pociągi towarowe wtedy jeszcze tędy jeździły. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) Dlaczego rysownik wybrał właśnie tę nazwę, nie wiemy.
 
+### Kamień nad Brdą
+
+W lipcu 2003 roku zbliżało się pięćdziesiąt lat od spływu księdza Wojtyły. Gazeta napisała wtedy, że mieszkańcy Sąpolna już ustawili nad Brdą kamień na pamiątkę. Panie z Koła Miłośniczek Sąpolna opowiedziały, jak to się zaczęło. Sąsiadka miała książkę, a w niej wyczytały, że przyszły papież zatrzymał się właśnie tutaj. Poszły do księdza. Powiedział, że to doskonały pomysł. Złożyli się „niemalże wszyscy mieszkańcy wsi”. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565)
+
+Napis zaczyna się od słów: „Był taki czas, kiedy ludzie nie przestawali wędrować”. Jest na nim data 26 sierpnia 1953 roku i podpis „Mieszkańcy Sąpolna 2003”. Według gazety Sąpolno było pierwsze. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565) W Nowej Brdzie, gdzie spływ się zaczął, obelisk odsłonięto kilka tygodni później, 23 sierpnia. Przyjechało troje z dziewięciorga uczestników spływu. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74580)
+
+Mieszkańcy postawili tam też krzyż. [128](https://przyjaciele.koszalin.pl/galerie/k-wojtyla/kskwojtyla-i-kajaki/) W sierpniu 2006 roku przed krzyżem i kamieniem zatrzymało się kilkoro kajakarzy z „Beczki”, krakowskiego duszpasterstwa studentów. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630)
+
 ### „Zostań, Józek”
 
 W 2006 roku sołtys Józef Ginter miał dość. Zarzucał gminie, że zwleka z remontem mostu na Lipczynce i świetlicy, więc złożył urząd. Wójt odpowiadał, że Sąpolno i tak dostało więcej niż inne wsie. Mieszkańcy prosili, żeby został. Takiego sołtysa „nie było od wojny”, mówili. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635)
+
+W sierpniu 2006 roku reporter napisał o Sąpolnie, że to „Kilka wsi w jednej”. Uważał, że mieszkańcy są podzieleni. Były tu nawet dwie organizacje kobiet. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630) Pochwalił za to porządek przy domach. Sołtys wyjaśnił mu: „A zaczęło się od kosiarki”. Sąsiedzi zobaczyli skoszone podwórko i też zaczęli strzyc. Potem przyszła kolej na ściany domów i ogródki. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+
+### Mecz z rodzicami
+
+W grudniu 2002 roku gazeta podała, że do szkoły w Sąpolnie chodzi 112 uczniów. Na Dzień Matki chłopcy grali w piłkę nożną z ojcami, a uczennice w siatkówkę z mamami. Jak dotąd wygrywali rodzice. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
+
+Jesienią 2007 roku remontowano przedwojenną salę gimnastyczną. Z dachu kapała woda, a spod parkietu brzydko pachniało. Rodzice i mieszkańcy w trzy dni wywieźli ponad siedemdziesiąt metrów sześciennych gruzu. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) 4 stycznia 2008 roku otwarto ją na nowo. Były jasełka, a dwa dni później turniej siatkówki. Społeczną pracę rodziców i radnych wyceniono na ponad dziesięć tysięcy złotych. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82479)
 
 ### Dziś
 
@@ -558,7 +584,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1947** — 134 rodziny polskie i pięć ukraińskich. [65](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**VIII 1953** — Kajakiem przepływa tędy ksiądz Karol Wojtyła. [77](https://biogram.jp2online.pl/en/life-of-john-paul-ii/)
+**26 VIII 1953** — Kajakiem dopływa tu ksiądz Karol Wojtyła. [77](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565)
 
 **1953** — Wojsko zabiera ziemię pod lotnisko. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551)
 
@@ -566,15 +592,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1969** — Gazeta pisze o 32 nowych budynkach gospodarskich i 12 domach. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69855)
 
+**XI 1971** — Gazeta: na ulicach położono asfalt. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378)
+
 **1980** — Rozbiórka kościoła ewangelickiego. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
 **1981** — Stary młyn znowu pracuje. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630)
 
+**X 2000** — Gazeta: niemiecka firma chce postawić na lotnisku 25 wiatraków. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+
+**XI 2000** — Strażacy ćwiczą w rozlewni gazu. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67583)
+
 **II 2002** — Stacja Sąpolno Człuchowskie na rysunku w piśmie dla kobiet. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
+
+**VII 2003** — Gazeta pisze o kamieniu na pamiątkę spływu z 1953 roku. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565)
 
 **XI 2005** — Przetarg na lotnisko wygrywa hodowca koni. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
 
 **2006** — Odchodzi sołtys Józef Ginter. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635)
+
+**X 2007** — Gazeta: rodzice w trzy dni wywieźli gruz z sali gimnastycznej. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
 
 ## Liczby, nazwy, osoby
 
@@ -1114,6 +1150,48 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [„Deutscher Reichsanzeiger”, 29 V 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZWWTKHOCQYXNOWD6FE5A3ESDYOUP3WIO?issuepage=26) · DE  
    S. 26: rejestr handlowy, firma „Bienen-Gehrke” — Odczyt ze skanu · XII 2026
+
+128. [Stowarzyszenie Przyjaciół Koszalina, galeria „Ks. K. Wojtyła i kajaki”, 19 X 2010, z późniejszymi uzupełnieniami](https://przyjaciele.koszalin.pl/galerie/k-wojtyla/kskwojtyla-i-kajaki/) · PL  
+   Podpisy zdjęć: nocleg w Sąpolnie z 26 na 27 sierpnia 1953 roku, krzyż i tablica od mieszkańców. Kalendarium wypraw autor wziął z książki „Zapis drogi”, Kraków 2005. Skąd zna miejsce noclegu, nie pisze. — Opracowanie wtórne · odczyt XII 2026
+
+129. [Głos Koszaliński / Głos Słupski, 10 XI 1971, nr 314 (6070)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378) · PL  
+   S. 2: asfalt w Sąpolnie i Nowej Wsi, początek budowy pawilonu handlowego w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
+
+130. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000, nr 41 (102)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
+   S. 1: „Niemiecki pomysł z wiatrakami”. W kopii tekstu brakuje polskich liter. — Tekst rozpoznany maszynowo · XII 2026
+
+131. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) · PL  
+   S. 4: plan osiemnastu wiatraków na części lotniska. — Tekst rozpoznany maszynowo · XII 2026
+
+132. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   S. 6: wiatraki w Sąpolnie czekają na warunki przyłączenia do sieci. — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 IV 2001, nr 16 (129)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67583) · PL  
+   S. 2: „Bezpieczna czy nie”, rozlewnia gazu w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
+
+134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 XII 2003, nr 51 (273)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596) · PL  
+   S. 7: „Nie tylko ćwiczenia”, siedemdziesięciu strażaków w rozlewni gazu. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565) · PL  
+   S. 6: „Rzeka imienia Karola Wojtyły”, kamień w Sąpolnie i jego napis. Dni spływu za Gabrielą Czarnik (w druku pomyłka: „25 lipca” zamiast sierpnia). — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 VIII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74580) · PL  
+   S. 8: odsłonięcie obelisku w Nowej Brdzie w sobotę, 23 sierpnia. Kilka tygodni wcześniej inny stanął w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630) · PL  
+   S. 4: „Kilka wsi w jednej”, reportaż z Sąpolna. Obok notatka o kajakarzach z „Beczki”. — Tekst rozpoznany maszynowo · XII 2026
+
+138. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) · PL  
+   S. 4: „Co boli sołtysa”, rozmowa z sołtysem Sąpolna. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 XII 2002, nr 51 (216)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450) · PL  
+   S. 6: „Uczniowie mali i wielcy”, o szkole w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) · PL  
+   S. 7: „Spadł kamień z serca”, remont sali gimnastycznej w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 I 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82479) · PL  
+   S. 13: otwarcie sali po remoncie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
