@@ -32,7 +32,7 @@ Na polach Sąpolna był też stary wał, zwany Sommetsch. Miał sto osiemdziesi�
 
 ### Wierny Mirosław
 
-Jesienią 1326 roku wielki mistrz Werner von Orseln wystawił w Malborku dokument dla „wiernego nam Mirosława” i jego braci. Nie zakładał nowej wsi. Nadał im Sąpolno i [Konarzyny](https://adamzorib.github.io/konarzyny/), które ich przodkowie mieli „od dawna”. Ojciec braci już nie żył. Zaopatrzenie sióstr załatwiono osobno. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Jesienią 1326 roku wielki mistrz Werner von Orseln wystawił w Malborku dokument dla „wiernego nam Mirosława” i jego braci. Nie zakładał nowej wsi. Nadał im Sąpolno i Konarzyny, które ich przodkowie mieli „od dawna”. Ojciec braci już nie żył. Zaopatrzenie sióstr załatwiono osobno. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Nie musieli pracować jak chłopi ani dawać świni i krowy. Mogli sądzić swoich ludzi i wskazywać księdza. W zamian stawali na wyprawy z jednym koniem bojowym. Co roku na świętego Marcina oddawali wosk ważący dwie grzywny. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -266,7 +266,7 @@ Najpierw mówiono o małej, taniej kolejce. Jesienią 1892 roku sejmik powiato
 
 Po polsku: Polnica, Sąpolno, Nowa Wieś, Przechlewko. Tędy miała iść mała kolejka. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4)
 
-W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [54](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, dziś Ciecholewy, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Całą linię otwarto jeszcze w tym samym roku. [56](https://de.wikipedia.org/wiki/Przechlewo) Pociągi przez Sąpolno ruszyły 1 listopada, od razu także dla pasażerów. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
+W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Neuguth. [54](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) 1 września 1902 roku kolej z Człuchowa dotarła do stacji Zechlau, później Ulrichsdorf, ostatniej przed Sąpolnem. Woziła na razie tylko towary. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Całą linię otwarto jeszcze w tym samym roku. [56](https://de.wikipedia.org/wiki/Przechlewo) Pociągi przez Sąpolno ruszyły 1 listopada, od razu także dla pasażerów. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
 ![Kto zbuduje przystanek?](assets/przystanek1901.webp)
 
@@ -344,7 +344,7 @@ Okolica Sąpolna z lotu, październik 1940 roku. Długie, wąskie pasy to pola
 
 ### Wieś od nazwiska
 
-Na południe od Sąpolna leżał majątek Zechlau, dziś Ciecholewy, ze stacją kolejową i folwarkiem Zoßnow. Właściciel, August Ulrich, chciał zmienić ich nazwę. 5 stycznia 1928 roku stały się Ulrichsdorf, czyli wsią Ulricha. W tym samym roku dołączono je do Sąpolna. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+Wieś Zechlau, dziś Ciecholewy, przypadła w 1920 roku Polsce. [151](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Po niemieckiej stronie, na południowy wschód od Sąpolna, został majątek o tej samej nazwie. Miał stację kolejową i folwark Zoßnow. Właściciel, August Ulrich, poprosił o nową nazwę. 5 stycznia 1928 roku majątek, stacja i folwark stały się Ulrichsdorf, czyli wsią Ulricha. W tym samym roku dołączono je do Sąpolna. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Na mapie z 1940 roku Ulrichsdorf i Zechlau to dwa różne miejsca. [7](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Dawny Ulrichsdorf to dziś Czosnowo. [152](https://www.openstreetmap.org/node/692621591)
 
 W maju 1931 roku gazeta spod Hamburga napisała, że majątki w tych stronach idą za bezcen. Dała dwa przykłady. Jednym było [Stołczno](https://adamzorib.github.io/stolczno/#licytacja1931), drugim Ulrichsdorf. Za ponad 1000 mórg ziemi, w tym 180 mórg łąk, zapłacono tylko 22 000 marek. Kupił ją człowiek z Gdańska, szef straży, która pilnowała wałów przeciwpowodziowych. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYGMRFHKOVXS23STMNIFL2IUCHVTKBLA?issuepage=7) Czy sprzedał ją jeszcze Ulrich, gazeta nie napisała.
 
@@ -412,6 +412,8 @@ Opowiedział o tym w 2002 roku jeden z więźniów. Wyczerpani wpadali w za
 
 Nie znaleźliśmy relacji o tym, jak front przeszedł przez Sąpolno i co stało się z jego mieszkańcami. Jeśli ktoś ją ma, prosimy o wiadomość.
 
+Wiemy, co działo się obok. 28 lutego 1945 roku radziecka 70 Armia zajęła [Konarzyny](https://adamzorib.github.io/konarzyny/#rok1945) i [Przechlewo](https://adamzorib.github.io/przechlewo/). [153](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Sąpolno leży między nimi. Front przeszedł więc przez wieś najpewniej w tych samych dniach.
+
 Znamy jedno nazwisko z listy zaginionych, którą po wojnie wydał Niemiecki Czerwony Krzyż. Drogowiec Bernhard Zoppa z Sąpolna na początku 1945 roku miał 51 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Gdzie i kiedy zaginął, lista nie podaje. [82](https://archive.org/details/vc-vermiss/page/n5)
 
 ## Od 1945 · Trzy odrzutowce i jeden mikroskop
@@ -421,6 +423,8 @@ Znamy jedno nazwisko z listy zaginionych, którą po wojnie wydał Niemiecki Cz
 25 maja 1945 roku, dwa tygodnie po końcu wojny, Ludwika Tesmer otworzyła w Sąpolnie szkołę. Była to pierwsza szkoła w powiecie, jak podała po latach gazeta. Poczta działała tu już od kwietnia. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 We wrześniu 1947 roku we wsi mieszkały 134 rodziny polskie i pięć ukraińskich. [65](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+W 1948 roku do Sąpolna należały urzędowo także dwa dawne majątki. Kornlage nazwano Konarzynki, dziś to [Korne](https://adamzorib.github.io/konarzyny/#korne). Ulrichsdorf wydrukowano jako „Czpośnowo”. [155](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n18) Dziś to Czosnowo. [152](https://www.openstreetmap.org/node/692621591)
 
 ### Młyn wraca do życia
 
@@ -584,7 +588,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1924** — Bajka z Sąpolna ukazuje się drukiem. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
-**5 I 1928** — Zechlau, dziś Ciecholewy, dostaje nazwę Ulrichsdorf. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+**5 I 1928** — Majątek i stacja Zechlau dostają nazwę Ulrichsdorf. Dziś to Czosnowo. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) [152](https://www.openstreetmap.org/node/692621591)
 
 **1928** — Podział dworu, przyjeżdżają osadnicy z Nadrenii. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
@@ -610,9 +614,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1945** — Esesmani pędzą przez śnieg do Sąpolna więźniów z Dziemian. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68175)
 
+**28 II 1945** — Radziecka 70 Armia zajmuje sąsiednie Konarzyny i Przechlewo. [153](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
 **25 V 1945** — Pierwsza szkoła w powiecie po wojnie. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 **IX 1947** — 134 rodziny polskie i pięć ukraińskich. [65](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**5 VIII 1948** — Urzędowy spis: do Sąpolna należą Konarzynki i Czosnowo. [155](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n18)
 
 **26 VIII 1953** — Kajakiem dopływa tu ksiądz Karol Wojtyła. [77](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565)
 
@@ -744,7 +752,7 @@ Szlachcic Feliks Damerau miał w 1570 roku sześć łanów w Sąpolnie. Czy p
 
 W 1570 roku należała do parafii w Sąpolnie. [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
 
-### Zychce (Sichts)
+### Żychce (Sichts)
 
 W 1887 roku miała własną szkołę. Jej patronem był właściciel Sąpolna. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
@@ -1248,7 +1256,22 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
 
 150. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
-   S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli Ciecholewy–Nowa Brda: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
+   S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli od stacji Zechlau (później Ulrichsdorf) do Nowej Brdy: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
+
+151. [Konarzyny (powiat chojnicki), Wikipedia](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) · PL  
+   Granica z 1920 roku: „W granicach Polski zostały Konarzyny, Żychce i Ciecholewy”. Za pracą Tyborskiego i Szutowicza z 2017 roku. — Opracowanie wtórne · odczyt XII 2026
+
+152. [OpenStreetMap, Czosnowo, gmina Przechlewo](https://www.openstreetmap.org/node/692621591) · PL  
+   Osada na południowy wschód od Sąpolna, w miejscu, gdzie mapa z 1940 roku ma „Ulrichsdorf Gut”. — Sprawdzono ze źródłem · XII 2026
+
+153. [Konarzyny (powiat chojnicki), Wikipedia](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) · PL  
+   28 lutego 1945 roku Konarzyny zajęły oddziały radzieckiej 70 Armii. — Opracowanie wtórne · odczyt XII 2026
+
+154. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku: Przechlewo 28 lutego, 70 Armia. Sąpolna na liście nie ma. — Tekst rozpoznany maszynowo · XII 2026
+
+155. [Szczeciński Dziennik Wojewódzki, nr 13 z 5 VIII 1948, poz. 103](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n18) · PL  
+   S. 183: gromada Sąpolno w gminie Przechlewo. Kornlage nazwano Konarzynki, Ulrichsdorf „Czpośnowo”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
