@@ -96,7 +96,7 @@ W 1789 roku był tu folwark szlachecki i wieś, razem 28 domów z kominami. 
 
 Mapa Schroettera. Na południe od wsi, za rzeką, stoi „Kalk Bude”. [6](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
-Józef Skórzewski zostawił pięciu synów. W 1818 roku podzielili majątek na pięć części i ciągnęli losy. Józef Rajmund wolał pieniądze. Dostał 26 851 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), a swój los oddał Ignacemu. Ignacy ciągnął więc dwa razy i wyciągnął Sąpolno z całym kluczem giemelskim. Około 1830 roku dobra i tak poszły na licytację. Kupił je Jan Leberecht von Joeden. [24](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [25](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=257)
+Józef Skórzewski zostawił pięciu synów. W 1818 roku podzielili majątek na pięć części i ciągnęli losy. Józef Rajmund wolał pieniądze. Dostał 26 851 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), a swój los oddał Ignacemu. Ignacy ciągnął więc dwa razy i wyciągnął Sąpolno z całym kluczem giemelskim. Około 1830 roku dobra i tak poszły na licytację. Kupił je Jan Leberecht von Joeden. [24](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [25](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=257)
 
 ### Książka z Królewca
 
@@ -236,7 +236,7 @@ Początek akapitu o domu dla konfirmantów w Sąpolnie. [87](https://archive.o
 
 W 1911 roku pastor Endemann szukał ogrodnika. Miał uprawiać owoce i warzywa dla domu, ale także wychowywać dzieci. Dawano mieszkanie, jedzenie i 720 marek rocznie. [88](https://archive.org/details/DOZ1911Anzeigen)
 
-Na początku 1912 roku w domu mieszkało już 56 dzieci. Byli to konfirmanci z daleka, sieroty i dzieci z niepełnosprawnością. Potrzebna była jadalnia, a pieniędzy brakowało nawet na zwykłe wydatki. Ewangelickie dzieci w całych Niemczech co roku zbierały pieniądze na jeden wybrany cel. Na 1912 rok miał nim być dom w Sąpolnie. Rok wcześniej zebrały dla innego miasta ponad 24 000 marek. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) Ile dostało Sąpolno, nie wiemy.
+Na początku 1912 roku w domu mieszkało już 56 dzieci. Byli to konfirmanci z daleka, sieroty i dzieci z niepełnosprawnością. Potrzebna była jadalnia, a pieniędzy brakowało nawet na zwykłe wydatki. Ewangelickie dzieci w całych Niemczech co roku zbierały pieniądze na jeden wybrany cel. Na 1912 rok miał nim być dom w Sąpolnie. Rok wcześniej zebrały dla innego miasta ponad 24 000 marek. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) Ile dostało Sąpolno, nie wiemy.
 
 ### Przystanek
 
@@ -269,6 +269,14 @@ Friedrich Lorentz zapisywał mowę Kaszubów głoska po głosce. W Sąpolnie op
 Pewien człowiek rozumiał mowę zwierząt. Przyszedł do zamku i chciał przenocować. Wszystkie izby były zajęte, bo w gości przyjechał król. Wolna była tylko stara wieża. Pan ostrzegał, że są tam dzikie psy i rozerwą każdego. „Dajcie mi chleba i mięsa”, poprosił człowiek. [79](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 Psy najadły się i nic mu nie zrobiły. Potem zaczęły wyć, a on zrozumiał, że w wieży zakopano pieniądze. Muszą ich pilnować, dopóki ktoś ich nie wykopie. Pokazały mu miejsce. Wykopał nożem pełny worek i wtedy psy przepadły. Rano oddał wszystko panu, a pan podarował mu połowę. [79](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 109 wpisów z miejscem Sampohl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Lampohl. To 97 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 31 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Albert Strei, Hermann Gutzmann, Albert Zillka. Z 1915 roku: August Selke, Paul Lenz, Richard Bonnin, Paul Jarschewski, Paul Heyer, Otto Balkow, Gustav Senger. Z 1916 roku: Paul Braun, Georg Endemann. Z 1917 roku: Max Dobberstein, Paul Braun II, Jacob Gabriel, Fritz Rupp, Franz Senger, Max Witt, Hermann Rupp, Martin Werner, Eduard Dupik. Z 1918 roku: Albert Nickel, Friedrich Masloch, Georg Dallmer, Bernard Lipinski, Leo Taudetzki, Josef Jaschewski, Hermann Papke, Franz Ziemann. Z 1919 roku: Paul Reißte, Otto Wrobbel. [99](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Paul Braun jest wśród nich dwa razy. Za drugim razem dodano mu rzymską dwójkę, najpewniej żeby odróżnić go od innego Paula Brauna. [99](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Wieś z traktatu
 
@@ -427,6 +435,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 V 1905** — W pociągu do Człuchowa łapią fałszywego detektywa. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
 
 **I 1912** — W domu dla konfirmantów i sierot mieszka 56 dzieci. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 31 nazwiskach słowo „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
 
 **28 VI 1919** — Traktat zostawia wieś w Niemczech. [58](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
@@ -632,7 +642,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Parcelacja dworu w 1928 r., osadnicy z Nadrenii, karnawał, Ulrichsdorf, liczby z 1939 r. — Opracowanie wtórne · odczyt XII 2026
 
 6. [F. L. von Schroetter, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000: Sampohl nad Brdą, Damerau, oba Konarzyny, „Kalk Bude” na południe od wsi. Zbiór Davida Rumseya w serwisie Mapster. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000: Sampohl nad Brdą, Damerau, oba Konarzyny, „Kalk Bude” na południe od wsi. Zbiór Davida Rumseya w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
 7. [Meßtischblatt 1:25 000, arkusz 2170 Sampohl, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) · MAPA  
    Arkusz nosi nazwę wsi: „Waisenhaus” przy cmentarzu, rząd zagród osadników, „Ulrichsdorf”, „Zollamt” na dawnej granicy, kolej. Egzemplarz McMaster University w serwisie Mapster. — Odczyt ze skanu · XII 2026
@@ -680,7 +690,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 127–132 (obrazy 135–140): Zofia Powalska, Wąglikowscy, Tuchołkowie, działy 1696 r., kolejni dziedzice Sąpolna. — Tekst rozpoznany maszynowo · XII 2026
 
 22. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, sprzedaż dóbr giemelskich](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
-   S. 131 (obraz 139): kontrakt z Grubna, 13 IV 1764, 123 000 złotych pruskich, razem z poddanymi, także zbiegłymi. — Odczyt ze skanu · XII 2026
+   S. 131 (obraz 139): kontrakt z Grubna, 13 IV 1764, 123 000 złotych pruskich, razem z poddanymi, także zbiegłymi. — Odczyt ze skanu · XII 2026
 
 23. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, Marienwerder 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=345) · DE  
    S. 197 (obraz 345): szlachecki folwark i wieś, katolicki kościół filialny Konarzyn, karczma i młyn „am See Glinno”, 28 dymów. — Odczyt ze skanu · XII 2026
@@ -909,6 +919,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [„Die Presse”, Toruń, nr 3, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1) · DE  
    Dary dzieci ewangelickich na dom w Sąpolnie — Odczyt ze skanu · XII 2026
+
+99. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 109 wpisów z miejscem Sampohl, Kreis Schlochau, 97 różnych nazwisk z imieniem, 31 ze słowem „tot”. Także z przekręconą nazwą, na przykład Lampohl. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
