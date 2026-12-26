@@ -492,11 +492,21 @@ Napis zaczyna się od słów: „Był taki czas, kiedy ludzie nie przestawali w�
 
 Mieszkańcy postawili tam też krzyż. [128](https://przyjaciele.koszalin.pl/galerie/k-wojtyla/kskwojtyla-i-kajaki/) W sierpniu 2006 roku przed krzyżem i kamieniem zatrzymało się kilkoro kajakarzy z „Beczki”, krakowskiego duszpasterstwa studentów. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630)
 
+### Sześciu na jednego
+
+We wrześniu 2005 roku gazeta opisała dożynki w Sąpolnie. Sołtys Józef Ginter podzielił między gości bochen chleba z nowego zboża. Dzieci jeździły bryczką. Ciągnął ją belgijski ogier, ciężki prawie na tonę. Potem sześciu ochotników przeciągało z nim linę. Kto wygrał, gazeta nie napisała. [162](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
+
+Dorośli cofali ciągnikiem, zbierali ziemniaki i rzucali kapeluszem. Sołtysi ścigali się, kto szybciej wbije gwóźdź w pieniek. [162](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
+
 ### „Zostań, Józek”
 
 W 2006 roku sołtys Józef Ginter miał dość. Zarzucał gminie, że zwleka z remontem mostu na Lipczynce i świetlicy, więc złożył urząd. Wójt odpowiadał, że Sąpolno i tak dostało więcej niż inne wsie. Mieszkańcy prosili, żeby został. Takiego sołtysa „nie było od wojny”, mówili. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635)
 
 W sierpniu 2006 roku reporter napisał o Sąpolnie, że to „Kilka wsi w jednej”. Uważał, że mieszkańcy są podzieleni. Były tu nawet dwie organizacje kobiet. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630) Pochwalił za to porządek przy domach. Sołtys wyjaśnił mu: „A zaczęło się od kosiarki”. Sąsiedzi zobaczyli skoszone podwórko i też zaczęli strzyc. Potem przyszła kolej na ściany domów i ogródki. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+
+### Dwadzieścia sześć koni
+
+W sierpniu 2007 roku gazeta opisała aukcję koni w Sąpolnie. Była to, jak podała, pierwsza taka aukcja w okolicach Człuchowa. Urządził ją miejscowy hodowca, który na „końskie potrzeby” kupił dawne lotnisko. Kupcy przyjechali z całej Polski. Wystawiono 26 koni, a sprzedano czternaście, głównie klacze. Najdroższa nazywała się Duchesse du Champs du Moulin i kosztowała czternaście i pół tysiąca złotych. Hodowca mówił, że takie aukcje mogłyby się odbywać dwa razy w roku. [163](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259)
 
 ### Mecz z rodzicami
 
@@ -656,9 +666,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 2003** — Gazeta pisze o kamieniu na pamiątkę spływu z 1953 roku. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565)
 
+**IX 2005** — Gazeta pisze o dożynkach, na których sześciu ludzi przeciągało linę z koniem. [162](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
+
 **XI 2005** — Przetarg na lotnisko wygrywa hodowca koni. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
 
 **2006** — Odchodzi sołtys Józef Ginter. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635)
+
+**VIII 2007** — Gazeta pisze o pierwszej aukcji koni. [163](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259)
 
 **X 2007** — Gazeta: rodzice w trzy dni wywieźli gruz z sali gimnastycznej. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
 
@@ -1302,6 +1316,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 161. [„Die Presse”, Toruń, nr 47, 25 II 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_047_169613/page/n1/mode/1up) · DE  
    Wiadomości miejscowe z 24 lutego: poległ porucznik rezerwy Walter Hilgendorf z Płaszczycy pod Sąpolnem. — Odczyt ze skanu · XII 2026
+
+162. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) · PL  
+   S. 7: „Aby chleba nie zabrakło”, relacja z wiejskich dożynek. — Tekst rozpoznany maszynowo · XII 2026
+
+163. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 VIII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259) · PL  
+   S. 6: o pierwszej aukcji koni w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
