@@ -1011,7 +1011,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Prośba o pomoc dla domu konfirmantów i sierot w Sąpolnie — Odczyt ze skanu · XII 2026
 
 111. [„Der Gesellige”, Grudziądz, nr 123, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_123_260230/page/n4) · DE  
-   Terminy kursów dla konfirmantów w Sąpolnie — Tekst rozpoznany maszynowo · XII 2026
+   Terminy kursów dla konfirmantów w Sąpolnie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
