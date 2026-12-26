@@ -280,6 +280,10 @@ W 1905 roku 106 katolików ze wsi podało, że mówi po polsku. Na dworze dwó
 
 W czasie pierwszej wojny kościół oddał trzy dzwony. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/sapolno.html)
 
+### Medal dla Ruppa
+
+W styczniu 1914 roku gazeta wydrukowała listę odznaczonych. Był na niej Rupp z Sąpolna. Pilnował majątku, lasu i pól. Dostał brązową Powszechną Odznakę Honorową, bo przez wiele lat bez przerwy wiernie służył w jednym dworze. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5) Imienia gazeta nie podała. Na listach strat z 1917 roku są Fritz i Hermann Rupp z Sąpolna. [100](https://doi.org/10.5281/zenodo.18330751) Czy byli jego krewnymi, nie wiemy.
+
 ### Psy w starej wieży
 
 Friedrich Lorentz zapisywał mowę Kaszubów głoska po głosce. W Sąpolnie opowiadała mu kobieta, która miała około sześćdziesięciu lat. Jej nazwiska nie podał. Bajka wyszła drukiem w 1924 roku. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
@@ -291,10 +295,6 @@ Friedrich Lorentz zapisywał mowę Kaszubów głoska po głosce. W Sąpolnie op
 Pewien człowiek rozumiał mowę zwierząt. Przyszedł do zamku i chciał przenocować. Wszystkie izby były zajęte, bo w gości przyjechał król. Wolna była tylko stara wieża. Pan ostrzegał, że są tam dzikie psy i rozerwą każdego. „Dajcie mi chleba i mięsa”, poprosił człowiek. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 Psy najadły się i nic mu nie zrobiły. Potem zaczęły wyć, a on zrozumiał, że w wieży zakopano pieniądze. Muszą ich pilnować, dopóki ktoś ich nie wykopie. Pokazały mu miejsce. Wykopał nożem pełny worek i wtedy psy przepadły. Rano oddał wszystko panu, a pan podarował mu połowę. [80](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
-
-### Medal dla Ruppa
-
-W styczniu 1914 roku gazeta wydrukowała listę odznaczonych. Był na niej Rupp z Sąpolna. Pilnował majątku, lasu i pól. Dostał brązową Powszechną Odznakę Honorową, bo przez wiele lat bez przerwy wiernie służył w jednym dworze. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5) Imienia gazeta nie podała. Na listach strat z 1917 roku są Fritz i Hermann Rupp z Sąpolna. [100](https://doi.org/10.5281/zenodo.18330751) Czy byli jego krewnymi, nie wiemy.
 
 ### Listy strat
 
@@ -412,15 +412,15 @@ W 1947 roku na liście majątków przejętych przez państwo był młyn Willie
 
 W lutym 1966 roku młodzież z Sąpolna wygrała konkurs wojewódzki na zawody i wycieczki dla dziewcząt. Dostała proporczyk, piłkę i siatkę. Pucharu nie przyznano nikomu, bo ze 114 zarządów zgłosiły się tylko 34. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141)
 
+### Ksiądz w kajaku
+
+Latem 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ ruszył 23 sierpnia z Nowej Brdy. Drugi etap prowadził z jeziora Szczytno Wielkie do Sąpolna, a trzeci stąd na Jezioro Charzykowskie. 1 września skończył się w Bydgoszczy. [77](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Ksiądz, który spisał dzieje parafii w Borowym Młynie, pisze o Nowej Brdzie: „to tu zaraził się pasją kajakarstwa”. [76](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) Czy kajakarze nocowali w Sąpolnie i gdzie, źródła nie mówią.
+
 ### Trzydzieści dwa budynki
 
 W maju 1969 roku gazeta opisała spotkanie posła z rolnikami w Sąpolnie. Było to przed wyborami. Podała przy tym, co się we wsi zmieniło. W ostatnich latach postawiono 32 budynki gospodarskie i 12 domów. Zrobiono też 72 remonty. Z każdego hektara zbierano o pięć i pół kwintala więcej, czyli o 550 kilogramów. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69855)
 
 Rolnicy pytali posła, co robi w sejmie. Rozmawiano też o Brdzie. Na innym spotkaniu proszono posła o pomoc w regulacji rzeki, żeby można było osuszyć łąki. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69855)
-
-### Ksiądz w kajaku
-
-Latem 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ ruszył 23 sierpnia z Nowej Brdy. Drugi etap prowadził z jeziora Szczytno Wielkie do Sąpolna, a trzeci stąd na Jezioro Charzykowskie. 1 września skończył się w Bydgoszczy. [77](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Ksiądz, który spisał dzieje parafii w Borowym Młynie, pisze o Nowej Brdzie: „to tu zaraził się pasją kajakarstwa”. [76](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) Czy kajakarze nocowali w Sąpolnie i gdzie, źródła nie mówią.
 
 ### Lotnisko
 
