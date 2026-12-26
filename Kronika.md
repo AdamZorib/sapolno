@@ -270,6 +270,10 @@ Pewien człowiek rozumiał mowę zwierząt. Przyszedł do zamku i chciał przen
 
 Psy najadły się i nic mu nie zrobiły. Potem zaczęły wyć, a on zrozumiał, że w wieży zakopano pieniądze. Muszą ich pilnować, dopóki ktoś ich nie wykopie. Pokazały mu miejsce. Wykopał nożem pełny worek i wtedy psy przepadły. Rano oddał wszystko panu, a pan podarował mu połowę. [79](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
+### Medal dla Ruppa
+
+W styczniu 1914 roku gazeta wydrukowała listę odznaczonych. Był na niej Rupp z Sąpolna. Pilnował majątku, lasu i pól. Dostał brązową Powszechną Odznakę Honorową, bo przez wiele lat bez przerwy wiernie służył w jednym dworze. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5) Imienia gazeta nie podała. Na listach strat z 1917 roku są Fritz i Hermann Rupp z Sąpolna. [99](https://doi.org/10.5281/zenodo.18330751) Czy byli jego krewnymi, nie wiemy.
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 109 wpisów z miejscem Sampohl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Lampohl. To 97 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 31 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
@@ -435,6 +439,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 V 1905** — W pociągu do Człuchowa łapią fałszywego detektywa. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
 
 **I 1912** — W domu dla konfirmantów i sierot mieszka 56 dzieci. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_003_166471/page/n1)
+
+**I 1914** — Rupp dostaje odznakę za długą służbę w majątku. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 31 nazwiskach słowo „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
 
@@ -922,6 +928,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks pruskich list strat: 109 wpisów z miejscem Sampohl, Kreis Schlochau, 97 różnych nazwisk z imieniem, 31 ze słowem „tot”. Także z przekręconą nazwą, na przykład Lampohl. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+100. [„Die Presse”, Toruń, nr 4, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_004_168556/page/n5) · DE  
+   Lista odznaczonych, wśród nich Rupp z Sąpolna — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
