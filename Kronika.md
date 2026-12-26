@@ -408,13 +408,13 @@ We wrześniu 1947 roku we wsi mieszkały 134 rodziny polskie i pięć ukraińs
 
 W 1947 roku na liście majątków przejętych przez państwo był młyn Williego Fischera. [66](https://polona.pl/preview/6b1ef635-ed90-4285-bfc4-c1188c773a69) W 1976 roku przyjechał z Chorzowa Andrzej Szwedowski. Po dziadkach zostało kilka hektarów i zrujnowany młyn. „Padło na mnie, choć nie miałem żadnego pojęcia o rolnictwie”. Naprawiał go pięć lat. W 1981 roku młyn ruszył. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630) To najpewniej ten sam, który miał Fischer.
 
-### Pierwsza nagroda
-
-W lutym 1966 roku młodzież z Sąpolna wygrała konkurs wojewódzki na zawody i wycieczki dla dziewcząt. Dostała proporczyk, piłkę i siatkę. Pucharu nie przyznano nikomu, bo ze 114 zarządów zgłosiły się tylko 34. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141)
-
 ### Ksiądz w kajaku
 
 Latem 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ ruszył 23 sierpnia z Nowej Brdy. Drugi etap prowadził z jeziora Szczytno Wielkie do Sąpolna, a trzeci stąd na Jezioro Charzykowskie. 1 września skończył się w Bydgoszczy. [77](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Ksiądz, który spisał dzieje parafii w Borowym Młynie, pisze o Nowej Brdzie: „to tu zaraził się pasją kajakarstwa”. [76](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-23-2026-3.pdf) Czy kajakarze nocowali w Sąpolnie i gdzie, źródła nie mówią.
+
+### Pierwsza nagroda
+
+W lutym 1966 roku młodzież z Sąpolna wygrała konkurs wojewódzki na zawody i wycieczki dla dziewcząt. Dostała proporczyk, piłkę i siatkę. Pucharu nie przyznano nikomu, bo ze 114 zarządów zgłosiły się tylko 34. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66141)
 
 ### Trzydzieści dwa budynki
 
