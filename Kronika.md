@@ -34,6 +34,8 @@ Na polach Sąpolna był też stary wał, zwany Sommetsch. Miał sto osiemdziesi�
 
 Jesienią 1326 roku wielki mistrz Werner von Orseln wystawił w Malborku dokument dla „wiernego nam Mirosława” i jego braci. Nie zakładał nowej wsi. Nadał im Sąpolno i Konarzyny, które ich przodkowie mieli „od dawna”. Ojciec braci już nie żył. Zaopatrzenie sióstr załatwiono osobno. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-4)
+
 Nie musieli pracować jak chłopi ani dawać świni i krowy. Mogli sądzić swoich ludzi i wskazywać księdza. W zamian stawali na wyprawy z jednym koniem bojowym. Co roku na świętego Marcina oddawali wosk ważący dwie grzywny. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Dobra w Sampoln i Cunerzin”](assets/przywilej1326.webp)
@@ -46,7 +48,7 @@ Pisarz opisał granicę po łacinie, ale nazwy wstawił takie, jakie usłyszał.
 
 ![„Glynno”](assets/jezioroglinno2011.webp)
 
-Jezioro Glinno leży na zachód od wsi. Tak samo, przez „y”, zapisano je w 1326 roku. Fot. geo573 (Panoramio), CC BY 3.0, Wikimedia Commons. [10](https://commons.wikimedia.org/wiki/File:Jezioro_Glina_-_panoramio.jpg)
+Jezioro Glina leży na zachód od wsi. W 1326 roku zapisano je jako „Glynno”. Fot. geo573 (Panoramio), CC BY 3.0, Wikimedia Commons. [10](https://commons.wikimedia.org/wiki/File:Jezioro_Glina_-_panoramio.jpg)
 
 Dokument Mirosława znamy z odpisów. Jeden wydano w Warszawie w 1764 roku z ksiąg królewskich. Na początku XX wieku leżał w kościele w Konarzynach. [16](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
@@ -96,7 +98,7 @@ Mapa Schroettera. Na południe od wsi, za rzeką, stoi „Kalk Bude”. [6](http
 
 ### Pięciu braci
 
-Józef Skórzewski zostawił pięciu synów. W 1818 roku podzielili majątek na pięć części i ciągnęli losy. Józef Rajmund wolał pieniądze. Dostał 26 851 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), a swój los oddał Ignacemu. Ignacy ciągnął więc dwa razy i wyciągnął Sąpolno z całym kluczem giemelskim. Należały do niego też [Konarzyny](https://adamzorib.github.io/konarzyny/#kosci). Około 1830 roku dobra i tak poszły na licytację. Kupił je Jan Leberecht von Joeden. [24](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [25](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=257)
+Józef Skórzewski zostawił pięciu synów. W 1818 roku podzielili majątek na pięć części i ciągnęli losy. Józef Rajmund wolał pieniądze. Dostał 26 851 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), a swój los oddał Ignacemu. Ignacy ciągnął więc dwa razy i wyciągnął Sąpolno z całym kluczem giemelskim. Należały do niego też [Konarzyny](https://adamzorib.github.io/konarzyny/#kosci). Dobra i tak poszły na licytację. Cztery terminy minęły bez skutku, piąty wyznaczono na 20 listopada 1833 roku. [171](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536) W końcu kupił je Jan Leberecht von Joeden. [24](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [25](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=257)
 
 ### Opuszczony kościół
 
@@ -354,7 +356,7 @@ W 1928 roku dwór kupiła spółka i podzieliła na 37 gospodarstw chłopskic
 
 ![Pasy osadników](assets/zlotu1940.webp)
 
-Okolica Sąpolna z lotu, październik 1940 roku. Długie, wąskie pasy to pola z podziału dworu. Bundesarchiv, Bild 196-02170, autor nieznany, CC BY-SA 3.0 de. [8](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02170,_Sampohl.jpg)
+Okolica Sąpolna z lotu, październik 1940 roku. Sąpolno leży w lewym dolnym rogu, koło napisu Sampohl. Długie, wąskie pasy przy nim to najpewniej pola z podziału dworu. Na środku widać okolice Konarzyn. Bundesarchiv, Bild 196-02170, autor nieznany, CC BY-SA 3.0 de. [8](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02170,_Sampohl.jpg)
 
 ### Wieś od nazwiska
 
@@ -544,7 +546,7 @@ W 2010 roku gazeta chwaliła tutejszą hodowlę koni zimnokrwistych, czyli ci�
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**1326** — Dokument dla Mirosława i jego braci. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**31 X 1326** — Dokument dla Mirosława i jego braci. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1570** — Wieś z kościołem, młynem i karczmą. [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
 
@@ -563,6 +565,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1823** — Szkoła w Sąpolnie zamawia kronikę wydaną w Królewcu. [85](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
 **1831** — Pali się młyn wodny. [27](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=102)
+
+**20 XI 1833** — Piąty termin licytacji dóbr. [171](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536)
 
 **1842** — W Sąpolnie zatrudniono ewangelickiego duchownego. [102](https://www.digitale-sammlungen.de/de/view/bsb11621521?page=81)
 
@@ -790,7 +794,7 @@ W 1887 roku miała własną szkołę. Jej patronem był właściciel Sąpolna.
 
 Dwór, od którego całe dobra nazywano giemelskimi. Tu w 1629 roku podpisano spis pól. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-### Jezioro Glinno (Glino-See)
+### Jezioro Glina (Glino-See)
 
 W dokumencie z 1326 roku „Glynno”. [15](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -883,13 +887,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 15. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
    S. 4–6 (obrazy 26–28): wielki mistrz Werner nadaje Mirosławowi i braciom „bona in Sampoln et Cunerzin”, Malbork 1326; granice, powinności, świadkowie. — Odczyt ze skanu · XII 2026
 
-16. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+16. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 84–88 (obrazy 92–96): droga dokumentu z 1326 r. przez metrykę koronną, wypis z 15 XII 1764 r. w Konarzynach, spór o ród Mirosława, r. 1275. — Tekst rozpoznany maszynowo · XII 2026
 
 17. [I. T. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up) · ŁAC  
    S. 233, „Szanpolnieii villa in qua templum”: 54 łany, młyn o jednym kole, karczma, Michał Konarski i Feliks Dąbrowa; niżej Nowa Wieś „ad parochiam Szampolin”. — Odczyt ze skanu · XII 2026
 
-18. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, „Erekcja kościoła konarzyńskiego”, Giemły 4 VI 1629](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+18. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, „Erekcja kościoła konarzyńskiego”, Giemły 4 VI 1629](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 89–93 (obrazy 97–101; s. 90–92 obejrzane): role księdza między rolami gburów, nazwy pól, meszne z Sąpolna, młynarze. — Odczyt ze skanu · XII 2026
 
 19. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 74](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
@@ -898,16 +902,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 20. [Wypisy z ksiąg sądowych Chojnic i Człuchowa, Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder, 1896](https://www.digitale-sammlungen.de/de/view/bsb11734569?page=107) · DE  
    S. 101: Johann Garczinski skarży wdowę po Christophie Powalskim, że w dzień św. Wawrzyńca wypędziła go z działów w Sampohl. — Odczyt ze skanu · XII 2026
 
-21. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, regesty i dzieje dóbr giemelskich](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+21. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, regesty i dzieje dóbr giemelskich](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 127–132 (obrazy 135–140): Zofia Powalska, Wąglikowscy, Tuchołkowie, działy 1696 r., kolejni dziedzice Sąpolna. — Tekst rozpoznany maszynowo · XII 2026
 
-22. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, sprzedaż dóbr giemelskich](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+22. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, sprzedaż dóbr giemelskich](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 131 (obraz 139): kontrakt z Grubna, 13 IV 1764, 123 000 złotych pruskich, razem z poddanymi, także zbiegłymi. — Odczyt ze skanu · XII 2026
 
 23. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, Marienwerder 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=345) · DE  
    S. 197 (obraz 345): szlachecki folwark i wieś, katolicki kościół filialny Konarzyn, karczma i młyn „am See Glinno”, 28 dymów. — Odczyt ze skanu · XII 2026
 
-24. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, podział spadku po Józefie Skórzewskim](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+24. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, podział spadku po Józefie Skórzewskim](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 132–134 (obrazy 140–142): pięciu synów, pięć działów, losowanie w 1818 r., potem licytacja i Jan Leberecht von Joeden. — Tekst rozpoznany maszynowo · XII 2026
 
 25. [Handbuch des Preußischen Adels, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=257) · DE  
@@ -1348,6 +1352,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 170. [„Rynek Kolejowy”, 16 IV 2024](https://www.rynek-kolejowy.pl/wiadomosci/polregio-dojechalo-do-przechlewa-zdjecia-118446.html) · PL  
    Przejazdy promocyjne Polregio z Człuchowa do Przechlewa. — Odczyt 27 XII 2026
 
+171. [Amtsblatt der Regierung zu Marienwerder, 1833](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536) · DE  
+   Obraz 536: przymusowa sprzedaż dóbr Gemel, w tym Sampolno. Piąty termin 20 XI 1833. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1326, 1570, 1629 i 1764 znamy z wydań drukowanych, nie z oryginałów. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1326, 1570, 1629 i 1764 znamy z wydań drukowanych, nie z oryginałów. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Sąpolna, w: Ziemia Czarne, https://adamzorib.github.io/sapolno/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
