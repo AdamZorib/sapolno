@@ -488,6 +488,12 @@ Stanisław Myzyk był księgowym w urzędzie. W 1982 roku kupił w Słupsku 
 
 Na pierwszy zjazd badaczy pojechał w 1988 roku pociągiem, do Krościenka nad Dunajcem. Niewiele zrozumiał. „Niech się Pan nie przejmuje. My na początku też niewiele rozumieliśmy”, usłyszał na koniec. Jeździł na te zjazdy jeszcze 24 lata. W 2015 roku uczeni zrobili go honorowym członkiem swojego stowarzyszenia. Zmarł w Sąpolnie w maju 2026 roku. [78](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
+### Żeń-szeń i boczniaki
+
+W maju i czerwcu 2000 roku gazeta opisała dwie niezwykłe uprawy w Sąpolnie. Od 1995 roku rósł tu żeń-szeń, roślina, której korzeń uchodzi za leczniczy. Plantacja miała cztery ary i według gazety była jedyna w województwie. Żeń-szeń nie lubi słońca, więc osłaniała go drewniana konstrukcja. Na zimę wszystko trzeba było przykryć słomą. Korzeń zbiera się po pięciu latach. Na miejscu można było kupić sadzonki i miód z żeń-szenia. [167](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857)
+
+Pewna rodzina hodowała boczniaki. To grzyby, które rosną na drewnie i na słomie. Pierwsze próby zrobiła w 1986 roku, kiedy w Polsce mało kto je znał. Większą uprawę założyła osiem lat później. Słomę podgrzewano i mieszano z grzybnią w [Przechlewie](https://adamzorib.github.io/przechlewo/). Po dwóch tygodniach worki przewożono do foliowych namiotów w Sąpolnie. W 2000 roku wszystkie grzyby trafiały przez pośredników za granicę, na Zachód. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868)
+
 ### Rozlewnia gazu
 
 W Sąpolnie była rozlewnia gazu. W kwietniu 2001 roku gazeta napisała, że inspektorzy pracy z Gdańska uznali ją za jeden z ośmiu najniebezpieczniejszych zakładów w województwie. Liczyli tylko, ile paliwa się w niej trzyma. Strażacy ćwiczyli tam w listopadzie 2000 roku i byli innego zdania. Uważali, że należy do najbezpieczniejszych w Polsce. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67583)
@@ -663,6 +669,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1981** — Stary młyn znowu pracuje. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630)
 
 **1991** — Przestają jeździć pociągi osobowe. [56](https://de.wikipedia.org/wiki/Przechlewo)
+
+**V–VI 2000** — Gazeta o żeń-szeniu i boczniakach. [167](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857) [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868)
 
 **VII 2003** — Nad Brdą stoi już kamień na pamiątkę spływu z 1953 roku. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565)
 
@@ -1327,6 +1335,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 166. [„Die Presse”, Toruń, nr 187, sierpień 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_187_170492/page/n1) · DE  
    Wiadomość z Chojnic z 9 sierpnia: „Einen Posträuber”. — Odczyt ze skanu · XII 2026
+
+167. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 V 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857) · PL  
+   S. 7: „Lecznicza uprawa”, plantacja żeń-szenia w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
+
+168. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 VI 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868) · PL  
+   S. 8: „Hodowla grzyba kapryśnego”, boczniaki w Sąpolnie i Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
