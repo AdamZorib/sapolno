@@ -96,7 +96,7 @@ Mapa Schroettera. Na południe od wsi, za rzeką, stoi „Kalk Bude”. [6](http
 
 ### Pięciu braci
 
-Józef Skórzewski zostawił pięciu synów. W 1818 roku podzielili majątek na pięć części i ciągnęli losy. Józef Rajmund wolał pieniądze. Dostał 26 851 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), a swój los oddał Ignacemu. Ignacy ciągnął więc dwa razy i wyciągnął Sąpolno z całym kluczem giemelskim. Około 1830 roku dobra i tak poszły na licytację. Kupił je Jan Leberecht von Joeden. [24](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [25](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=257)
+Józef Skórzewski zostawił pięciu synów. W 1818 roku podzielili majątek na pięć części i ciągnęli losy. Józef Rajmund wolał pieniądze. Dostał 26 851 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), a swój los oddał Ignacemu. Ignacy ciągnął więc dwa razy i wyciągnął Sąpolno z całym kluczem giemelskim. Należały do niego też [Konarzyny](https://adamzorib.github.io/konarzyny/#kosci). Około 1830 roku dobra i tak poszły na licytację. Kupił je Jan Leberecht von Joeden. [24](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [25](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=257)
 
 ### Opuszczony kościół
 
@@ -346,7 +346,7 @@ W 1927 roku do szkoły chodziło 112 dzieci: 78 katolickich i 34 ewangelickie
 
 ### Długi we dworze
 
-Najpewniej w 1871 roku majątek kupił Konrad Hönig z Gralewa, z rodziny właścicieli ziemskich. Zapłacił 131 tysięcy talarów. Heros von Borcke z [Żychc](https://adamzorib.github.io/zychce/) żenił się po kolei z dwiema jego siostrami, najpierw z Magdaleną, potem z Tony. Ostatnim właścicielem był Arnold, syn Konrada. Miał wielkie długi i w 1928 roku sprzedał majątek za 600 tysięcy marek. Oddał go w maju 1929 roku. We wsi mówiono półgłosem, że przyczyniły się do tego długi z hazardu. To tylko pogłoska. [75](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-12-2024.pdf)
+Najpewniej w 1871 roku majątek kupił Konrad Hönig z Gralewa, z rodziny właścicieli ziemskich. W drukach z tamtych lat pisano go Honig. Zapłacił 131 tysięcy talarów. Heros von Borcke z [Żychc](https://adamzorib.github.io/zychce/) żenił się po kolei z dwiema jego siostrami, najpierw z Magdaleną, potem z Tony. Ostatnim właścicielem był Arnold, syn Konrada. Miał wielkie długi i w 1928 roku sprzedał majątek za 600 tysięcy marek. Oddał go w maju 1929 roku. We wsi mówiono półgłosem, że przyczyniły się do tego długi z hazardu. To tylko pogłoska. [75](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-12-2024.pdf)
 
 ### Karnawał z Nadrenii
 
