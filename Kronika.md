@@ -538,7 +538,7 @@ Jesienią 2007 roku remontowano przedwojenną salę gimnastyczną. Z dachu kap
 
 ### Dziś
 
-W 2010 roku gazeta chwaliła tutejszą hodowlę koni zimnokrwistych, czyli ciężkich koni pociągowych. Było ich ponad sto. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) W październiku 2014 roku kończono przykrywanie składowiska śmieci w Sąpolnie. Było jednym z piętnastu, o których pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/#smieci2009). [143](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) W 2021 roku mieszkało tu 710 osób. [1](https://pl.wikipedia.org/wiki/S%C4%85polno) Pociągi osobowe przestały tu jeździć w 1991 roku. [56](https://de.wikipedia.org/wiki/Przechlewo) W kwietniu 2024 roku ktoś sfotografował jednak pociąg na moście nad Brdą. [9](https://commons.wikimedia.org/wiki/File:Most_kolejowy_w_S%C4%85p%C3%B3lnie.jpg)
+W 2010 roku gazeta chwaliła tutejszą hodowlę koni zimnokrwistych, czyli ciężkich koni pociągowych. Było ich ponad sto. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) W październiku 2014 roku kończono przykrywanie składowiska śmieci w Sąpolnie. Było jednym z piętnastu, o których pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/#smieci2009). [143](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) W 2021 roku mieszkało tu 710 osób. [1](https://pl.wikipedia.org/wiki/S%C4%85polno) Pociągi osobowe przestały tu jeździć w 1991 roku. [56](https://de.wikipedia.org/wiki/Przechlewo) W lipcu 2023 roku wróciły pociągi towarowe, z cysternami na boczny tor w Sąpolnie. [169](https://www.rynek-kolejowy.pl/wiadomosci/pociagi-towarowe-wrocily-na-linie-czluchow--przechlewo-film-114493.html) W kwietniu 2024 roku ktoś sfotografował pociąg na moście nad Brdą. [9](https://commons.wikimedia.org/wiki/File:Most_kolejowy_w_S%C4%85p%C3%B3lnie.jpg) Był to najpewniej pokazowy przejazd z podróżnymi z Człuchowa do Przechlewa. [170](https://www.rynek-kolejowy.pl/wiadomosci/polregio-dojechalo-do-przechlewa-zdjecia-118446.html)
 
 ## Kalendarium
 
@@ -1341,6 +1341,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 168. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 VI 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868) · PL  
    S. 8: „Hodowla grzyba kapryśnego”, boczniaki w Sąpolnie i Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+169. [„Rynek Kolejowy”, 28 VII 2023](https://www.rynek-kolejowy.pl/wiadomosci/pociagi-towarowe-wrocily-na-linie-czluchow--przechlewo-film-114493.html) · PL  
+   Pierwsze wagony-cysterny dotarły do Sąpolna 25 lipca 2023 roku, na bocznicę prywatnej firmy. — Odczyt 27 XII 2026
+
+170. [„Rynek Kolejowy”, 16 IV 2024](https://www.rynek-kolejowy.pl/wiadomosci/polregio-dojechalo-do-przechlewa-zdjecia-118446.html) · PL  
+   Przejazdy promocyjne Polregio z Człuchowa do Przechlewa. — Odczyt 27 XII 2026
 
 ## O opracowaniu
 
