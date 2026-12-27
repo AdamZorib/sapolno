@@ -168,7 +168,7 @@ Kto miał za to zapłacić? Wieś odpowiadała za swoich ubogich jeszcze dwa lat
 
 ### Telegraf, szkoła i telefon
 
-Od 10 sierpnia 1886 roku można było stąd wysłać telegram. [40](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) W 1887 roku do szkoły chodziło 161 dzieci. Uczyli je ewangelik Emil Dobberstein i katolik August Krüger. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up) Od 1898 roku można też było stąd zadzwonić, na przykład do Człuchowa. Trzy minuty kosztowały 25 fenigów. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+Od 10 sierpnia 1886 roku można było stąd wysłać telegram. Telegraf działał przy agencji pocztowej, czyli małej poczcie. [40](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=434) W 1887 roku do szkoły chodziło 161 dzieci. Uczyli je ewangelik Emil Dobberstein i katolik August Krüger. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up) Od 1898 roku można też było stąd zadzwonić, na przykład do Człuchowa. Trzy minuty kosztowały 25 fenigów. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 ### Nawóz na spółkę
 
