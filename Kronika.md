@@ -350,7 +350,7 @@ Najpewniej w 1871 roku majątek kupił Konrad Hönig z Gralewa, z rodziny w�
 
 ### Karnawał z Nadrenii
 
-W 1928 roku dwór kupiła spółka i podzieliła na 37 gospodarstw chłopskich, dwa rzemieślnicze i dziesięć robotniczych. Przyjechali do nich głównie katolicy z Nadrenii, z drugiego końca Niemiec. „I tak na północnym wschodzie powiatu człuchowskiego świętowano nadreński karnawał”, wspominano po latach. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Na mapie ich zagrody stoją równym rzędem. [7](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+W 1928 roku dwór kupiła spółka i podzieliła na 37 gospodarstw chłopskich, dwa rzemieślnicze i dziesięć robotniczych. Przyjechali do nich głównie katolicy z Nadrenii, z drugiego końca Niemiec. „I tak na północnym wschodzie powiatu człuchowskiego świętowano nadreński karnawał”, wspominano po latach. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Na mapie ich zagrody stoją równym rzędem. [7](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Dawny dwór zamieniono na mieszkania dla nauczycieli. [75](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-12-2024.pdf)
 
 ![Pasy osadników](assets/zlotu1940.webp)
 
